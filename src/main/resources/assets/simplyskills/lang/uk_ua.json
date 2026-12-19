@@ -1,0 +1,1631 @@
+{
+  "key.category.simplyskills":                          "Simply Skills",
+  "key.simplyskills.ability1":                          "Фірмова здібність",
+  "key.simplyskills.ability2":                          "Здібність піднесення",
+  "system.simplyskills.unlock":                         "§6Ви відкрили спеціалізацію. Відкрийте дерево навичок повторно, щоб побачити вкладку спеціалізації.",
+
+
+  "effect.simplyskills.berserking":                     "Шаленство",
+  "effect.simplyskills.berserking.desc":                "Надає наступальні підсилення, що накопичуються, за кожне влучання по ворогу.",
+  "effect.simplyskills.berserking.description":      "Надає наступальні підсилення, що накопичуються, за кожне влучання по ворогу.",
+
+  "effect.simplyskills.bloodthirsty":                   "Кровожерливість",
+  "effect.simplyskills.bloodthirsty.desc":              "Відновлює ОЗ після перемоги над ворогом.",
+  "effect.simplyskills.bloodthirsty.description":              "Відновлює ОЗ після перемоги над ворогом.",
+
+  "effect.simplyskills.elemental_arrows":               "Стихійні стріли",
+  "effect.simplyskills.elemental_arrows.desc":          "Ваша наступна повністю натягнута атака з лука випускає самонавідні стріли, насичені стихійною магією.",
+  "effect.simplyskills.elemental_arrows.description":          "Ваша наступна повністю натягнута атака з лука випускає самонавідні стріли, насичені стихійною магією.",
+
+  "effect.simplyskills.evasion":                        "Ухилення",
+  "effect.simplyskills.evasion.desc":                   "Шанс уникнути вхідної шкоди.",
+  "effect.simplyskills.evasion.description":                   "Шанс уникнути вхідної шкоди.",
+
+  "effect.simplyskills.rampage":                        "Нестямність",
+  "effect.simplyskills.rampage.desc":                   "Надає випадкові підсилення, коли ви отримуєте шкоду.",
+  "effect.simplyskills.rampage.description":                   "Надає випадкові підсилення, коли ви отримуєте шкоду.",
+
+  "effect.simplyskills.siphoning_strikes":              "Висмоктувальні удари",
+  "effect.simplyskills.arrow_rain":                     "Злива стріл",
+  "effect.simplyskills.arrow_rain.desc":                "Ваша наступна повністю натягнута атака з лука викликає зливу стріл у вказаній точці.",
+  "effect.simplyskills.arrow_rain.description":                "Ваша наступна повністю натягнута атака з лука викликає зливу стріл у вказаній точці.",
+
+  "effect.simplyskills.arcane_volley":                  "Таємний залп",
+  "effect.simplyskills.arcane_volley.desc":             "Періодично випускає таємні снаряди у вашу ціль.",
+  "effect.simplyskills.arcane_volley.description":             "Періодично випускає таємні снаряди у вашу ціль.",
+
+  "effect.simplyskills.frost_volley":                   "Крижаний залп",
+  "effect.simplyskills.frost_volley.desc":              "Періодично випускає крижані снаряди у вашу ціль.",
+  "effect.simplyskills.frost_volley.description":              "Періодично випускає крижані снаряди у вашу ціль.",
+
+  "effect.simplyskills.meteoric_wrath":                 "Метеоритний гнів",
+  "effect.simplyskills.meteoric_wrath.desc":            "Періодично прикликає метеори над ворогами поруч.",
+  "effect.simplyskills.meteoric_wrath.description":            "Періодично прикликає метеори над ворогами поруч.",
+
+  "effect.simplyskills.static_charge":                  "Статичний заряд",
+  "effect.simplyskills.disenchantment":                 "Розвіювання чарів",
+  "effect.simplyskills.disenchantment.desc":            "Періодично знімає підсилення.",
+  "effect.simplyskills.disenchantment.description":            "Періодично знімає підсилення.",
+
+  "effect.simplyskills.leapslam":                       "Стрибковий удар",
+  "effect.simplyskills.elemental_impact":               "Стихійний натиск",
+  "effect.simplyskills.fanofblades":                    "Віяло клинків",
+  "effect.simplyskills.bullrush":                       "Бичачий ривок",
+  "effect.simplyskills.immobilize":                     "Знерухомлення",
+  "effect.simplyskills.immobilize.desc":                "Завдає шкоди та накладає Сповільнення при спробі рухатися.",
+  "effect.simplyskills.immobilize.description":                "Завдає шкоди та накладає Сповільнення при спробі рухатися.",
+
+  "effect.simplyskills.elemental_surge":                "Стихійний сплеск",
+  "effect.simplyskills.spellweaver":                    "Ткач заклять",
+  "effect.simplyskills.spellweaver.desc":               "Підвищений шанс спрацювання Плетіння заклять.",
+  "effect.simplyskills.spellweaver.description":               "Підвищений шанс спрацювання Плетіння заклять.",
+
+  "effect.simplyskills.immobilizing_aura":              "Аура знерухомлення",
+  "effect.simplyskills.immobilizing_aura.desc":         "Накладає Знерухомлення на ворогів поруч.",
+  "effect.simplyskills.immobilizing_aura.description":         "Накладає Знерухомлення на ворогів поруч.",
+
+  "effect.simplyskills.spellbreaking":                  "Руйнування заклять",
+  "effect.simplyskills.spellbreaking_desc":             "Підриває вхідні снаряди заклять.",
+  "effect.simplyskills.spellbreaking_description":             "Підриває вхідні снаряди заклять.",
+
+  "effect.simplyskills.earthshaker":                    "Струс землі",
+  "effect.simplyskills.earthshaker.desc":               "Завдає шкоди по площі під час приземлення.",
+  "effect.simplyskills.earthshaker.description":               "Завдає шкоди по площі під час приземлення.",
+
+  "effect.simplyskills.arcane_attunement":              "Таємне налаштування",
+  "effect.simplyskills.arcane_attunement.desc":         "Надає 2% Сили таємних заклять за заряд.",
+  "effect.simplyskills.arcane_attunement.description":         "Надає 2% Сили таємних заклять за заряд.",
+
+  "effect.simplyskills.soul_attunement":                "Налаштування душ",
+  "effect.simplyskills.soul_attunement.desc":           "Надає 2% Сили заклять душ за заряд.",
+  "effect.simplyskills.soul_attunement.description":           "Надає 2% Сили заклять душ за заряд.",
+
+  "effect.simplyskills.holy_attunement":                "Святе налаштування",
+  "effect.simplyskills.holy_attunement.desc":           "Надає 2% Сили лікувальних заклять за заряд.",
+  "effect.simplyskills.holy_attunement.description":           "Надає 2% Сили лікувальних заклять за заряд.",
+
+  "effect.simplyskills.fire_attunement":                "Вогняне налаштування",
+  "effect.simplyskills.fire_attunement.desc":           "Надає 2% Сили вогняних заклять за заряд.",
+  "effect.simplyskills.fire_attunement.description":           "Надає 2% Сили вогняних заклять за заряд.",
+
+  "effect.simplyskills.frost_attunement":               "Крижане налаштування",
+  "effect.simplyskills.frost_attunement.desc":          "Надає 2% Сили крижаних заклять за заряд.",
+  "effect.simplyskills.frost_attunement.description":          "Надає 2% Сили крижаних заклять за заряд.",
+
+  "effect.simplyskills.lightning_attunement":           "Налаштування блискавки",
+  "effect.simplyskills.lightning_attunement.desc":      "Надає 2% Сили заклять блискавки за заряд.",
+  "effect.simplyskills.lightning_attunement.description":      "Надає 2% Сили заклять блискавки за заряд.",
+
+  "effect.simplyskills.precision":                      "Влучність",
+  "effect.simplyskills.precision.desc":                 "Надає 2% критичної шкоди та шансу критичного закляття за заряд.",
+  "effect.simplyskills.precision.description":                 "Надає 2% критичної шкоди та шансу критичного закляття за заряд.",
+
+  "effect.simplyskills.death_mark":                     "Мітка смерті",
+  "effect.simplyskills.death_mark.desc":                "Зменшує зцілення та Стійкість на 25% за заряд.",
+  "effect.simplyskills.death_mark.description":                "Зменшує зцілення та Стійкість на 25% за заряд.",
+
+  "effect.simplyskills.marksman":                       "Стрілець",
+  "effect.simplyskills.marksman.desc":                  "Ваша наступна повністю натягнута атака з лука випускає влучну стрілу стрільця.",
+  "effect.simplyskills.marksman.description":                  "Ваша наступна повністю натягнута атака з лука випускає влучну стрілу стрільця.",
+
+  "effect.simplyskills.stealth":                        "Непомітність",
+  "effect.simplyskills.stealth.desc":                   "Надає повну невидимість. Ефект зникає при отриманні або завданні шкоди.",
+  "effect.simplyskills.stealth.description":                   "Надає повну невидимість. Ефект зникає при отриманні або завданні шкоди.",
+
+  "effect.simplyskills.might":                          "Могутність",
+  "effect.simplyskills.might.desc":                     "Збільшує шкоду в ближньому бою на 10% за заряд.",
+  "effect.simplyskills.might.description":                     "Збільшує шкоду в ближньому бою на 10% за заряд.",
+
+  "effect.simplyskills.exhaustion":                     "Виснаження",
+  "effect.simplyskills.exhaustion.desc":                "Зменшує шкоду атаки, швидкість атаки та швидкість руху на 1% за заряд.",
+  "effect.simplyskills.exhaustion.description":                "Зменшує шкоду атаки, швидкість атаки та швидкість руху на 1% за заряд.",
+
+  "effect.simplyskills.revealed":                       "Викриття",
+  "effect.simplyskills.revealed.desc":                  "Ви не можете увійти в стан Непомітності.",
+  "effect.simplyskills.revealed.description":                  "Ви не можете увійти в стан Непомітності.",
+
+  "effect.simplyskills.barrier":                        "Бар'єр",
+  "effect.simplyskills.barrier.desc":                   "Повністю поглинає наступну отриману шкоду.",
+  "effect.simplyskills.barrier.description":                   "Повністю поглинає наступну отриману шкоду.",
+
+  "effect.simplyskills.soulshock":                      "Шок душ",
+  "effect.simplyskills.soulshock.desc":                 "Надає +1 до Сили заклять душ та блискавки за заряд.",
+  "effect.simplyskills.soulshock.description":                 "Надає +1 до Сили заклять душ та блискавки за заряд.",
+
+  "effect.simplyskills.spellforged":                    "Загартований магією",
+  "effect.simplyskills.spellforged.desc":               "Надає +0.25 до всієї Сили заклять за заряд.",
+  "effect.simplyskills.spellforged.description":               "Надає +0.25 до всієї Сили заклять за заряд.",
+
+  "effect.simplyskills.divine_adjudication":            "Божественний вирок",
+  "effect.simplyskills.divine_adjudication.desc":       "Періодично накладає Суд на ворогів поруч.",
+  "effect.simplyskills.divine_adjudication.description":       "Періодично накладає Суд на ворогів поруч.",
+
+  "effect.simplyskills.sacred_onslaught":               "Священний натиск",
+  "effect.simplyskills.consecration":                   "Освячення",
+  "effect.simplyskills.consecration.desc":              "Освячує землю під вашими ногами.",
+  "effect.simplyskills.consecration.description":              "Освячує землю під вашими ногами.",
+
+  "effect.simplyskills.taunted":                        "Спровокований",
+  "effect.simplyskills.taunted.desc":                   "Може атакувати лише ту істоту, яка спровокувала.",
+  "effect.simplyskills.taunted.description":                   "Може атакувати лише ту істоту, яка спровокувала.",
+
+  "effect.simplyskills.undying":                        "Безсмертя",
+  "effect.simplyskills.undying.desc":                   "Ваше здоров'я не може опуститися нижче 1 ОЗ. Якщо після завершення ефекту у вас менше 65% ОЗ, ви отримаєте смертельну шкоду.",
+  "effect.simplyskills.undying.description":                   "Ваше здоров'я не може опуститися нижче 1 ОЗ. Якщо після завершення ефекту у вас менше 65% ОЗ, ви отримаєте смертельну шкоду.",
+
+  "effect.simplyskills.rage":                           "Лють",
+  "effect.simplyskills.rage.desc":                      "Збільшує шкоду атаки, швидкість атаки та отримувану шкоду на 0.5% за заряд.",
+  "effect.simplyskills.rage.description":                      "Збільшує шкоду атаки, швидкість атаки та отримувану шкоду на 0.5% за заряд.",
+
+  "effect.simplyskills.overload":                       "Перевантаження",
+  "effect.simplyskills.overload.desc":                  "Надає +75% до критичної шкоди заклять і +10% до шансу критичного закляття за заряд.\nПеревищивши 5 зарядів, ви перевантажуєтесь і завдаєте значної шкоди собі та ворогам поруч.\n\nШкода, завдана ворогам, залежить від вашого макс. ОЗ та Сили заклять душ.",
+  "effect.simplyskills.overload.description":                  "Надає +75% до критичної шкоди заклять і +10% до шансу критичного закляття за заряд.\nПеревищивши 5 зарядів, ви перевантажуєтесь і завдаєте значної шкоди собі та ворогам поруч.\n\nШкода, завдана ворогам, залежить від вашого макс. ОЗ та Сили заклять душ.",
+
+  "effect.simplyskills.bladestorm":                     "Буря клинків",
+  "effect.simplyskills.bladestorm.desc":                "Навколо вас обертаються кинджали, завдаючи шкоди ворогам поруч. Кожен заряд Бурі клинків підвищує частоту їхніх атак і надає +1% додаткового шансу ухилення.",
+  "effect.simplyskills.bladestorm.description":                "Навколо вас обертаються кинджали, завдаючи шкоди ворогам поруч. Кожен заряд Бурі клинків підвищує частоту їхніх атак і надає +1% додаткового шансу ухилення.",
+
+  "effect.simplyskills.anointed":                       "Помазаний",
+  "effect.simplyskills.anointed.desc":                  "Атаки в ближньому бою лікують союзників поруч і завдають шкоди по площі залежно від Сили лікувальних заклять.",
+  "effect.simplyskills.anointed.description":                  "Атаки в ближньому бою лікують союзників поруч і завдають шкоди по площі залежно від Сили лікувальних заклять.",
+
+  "effect.simplyskills.vitality_bond":                  "Узи життя",
+  "effect.simplyskills.vitality_bond.desc":             "ОЗ синхронізовано з іншою істотою під дією цього ефекту.",
+  "effect.simplyskills.vitality_bond.description":             "ОЗ синхронізовано з іншою істотою під дією цього ефекту.",
+
+  "effect.simplyskills.marksmanship":                   "Влучна стрільба",
+  "effect.simplyskills.marksmanship.desc":              "Збільшує шкоду в дальньому бою на 10% за заряд.",
+  "effect.simplyskills.marksmanship.description":              "Збільшує шкоду в дальньому бою на 10% за заряд.",
+
+  "effect.simplyskills.agile":                          "Спритність",
+  "effect.simplyskills.agile.desc":                     "Збільшує швидкість атаки, швидкість руху, прискорення заклять і шкоду в дальньому бою на 5% за заряд.",
+  "effect.simplyskills.agile.description":                     "Збільшує швидкість атаки, швидкість руху, прискорення заклять і шкоду в дальньому бою на 5% за заряд.",
+
+  "effect.simplyskills.bone_armor":                     "Кістяна броня",
+  "effect.simplyskills.bone_armor.desc":                "Надає +1 броні та +10% міцності броні за кожну кістку. Одна кістка втрачається при отриманні удару",
+  "effect.simplyskills.bone_armor.description":                "Надає +1 броні та +10% міцності броні за кожну кістку. Одна кістка втрачається при отриманні удару",
+
+  "effect.simplyskills.righteous_hammers":              "Праведні молоти",
+  "effect.simplyskills.righteous_hammers.desc":         "Збільшує шкоду в ближньому бою на 2% за кожен молот і завдає шкоди ворогам поруч.",
+  "effect.simplyskills.righteous_hammers.description":         "Збільшує шкоду в ближньому бою на 2% за кожен молот і завдає шкоди ворогам поруч.",
+
+  "effect.simplyskills.cyclonic_cleave":                "Циклонний розмах",
+  "effect.simplyskills.cyclonic_cleave.desc":           "Виконується Циклонний розмах.",
+  "effect.simplyskills.cyclonic_cleave.description":           "Виконується Циклонний розмах.",
+
+  "effect.simplyskills.cataclysm":                      "Катаклізм",
+  "effect.simplyskills.cataclysm.desc":                 "Накладається могутнє закляття.",
+  "effect.simplyskills.cataclysm.description":                 "Накладається могутнє закляття.",
+
+  "effect.simplyskills.rapidfire":                      "Швидкостріл",
+  "effect.simplyskills.rapidfire.desc":                 "Виконується Швидкостріл.",
+  "effect.simplyskills.rapidfire.description":                 "Виконується Швидкостріл.",
+
+  "effect.simplyskills.torment":                        "Мука",
+  "effect.simplyskills.torment.desc":                   "Проклято Мукою.",
+  "effect.simplyskills.torment.description":                   "Проклято Мукою.",
+
+  "effect.simplyskills.agony":                          "Агонія",
+  "effect.simplyskills.agony.desc":                     "Проклято Агонією.",
+  "effect.simplyskills.agony.description":                     "Проклято Агонією.",
+
+  "effect.simplyskills.arcane_slash":                   "Таємний розріз",
+  "effect.simplyskills.arcane_slash.desc":              "Виконується Таємний розріз.",
+  "effect.simplyskills.arcane_slash.description":              "Виконується Таємний розріз.",
+
+  "effect.simplyskills.magic_circle":                   "Магічне коло",
+  "effect.simplyskills.magic_circle.desc":              "Підсилено магічним колом.",
+  "effect.simplyskills.magic_circle.description":              "Підсилено магічним колом.",
+
+  "effect.simplyskills.golden_aegis":                   "Золота егіда",
+  "effect.simplyskills.golden_aegis.desc":              "Накопичує священну силу.",
+  "effect.simplyskills.golden_aegis.description":              "Накопичує священну силу.",
+
+  "effect.simplyskills.righteous_shield":               "Праведний щит",
+  "effect.simplyskills.righteous_shield.desc":          "Виконується Праведний щит.",
+  "effect.simplyskills.righteous_shield.description":          "Виконується Праведний щит.",
+
+  "effect.simplyskills.shadow_aura":                    "Тіньова аура",
+  "effect.simplyskills.shadow_aura.desc":               "Вражає ворогів поруч, але виснажує ОЗ носія.",
+  "effect.simplyskills.shadow_aura.description":               "Вражає ворогів поруч, але виснажує ОЗ носія.",
+
+  "effect.simplyskills.focus":                          "Зосередження",
+  "effect.simplyskills.focus.desc":                     "Ваша наступна атака з лука натягується повільніше, але завдає більше шкоди.",
+  "effect.simplyskills.focus.description":                     "Ваша наступна атака з лука натягується повільніше, але завдає більше шкоди.",
+
+  "effect.simplyskills.titans_grip":              "Хватка титана",
+  "effect.simplyskills.titans_grip.desc":         "Коли ви тримаєте одну зброю, атаки повільніші, але завдають підвищеної шкоди.",
+  "effect.simplyskills.titans_grip.description":         "Коли ви тримаєте одну зброю, атаки повільніші, але завдають підвищеної шкоди.",
+
+  "effect.simplyskills.melody_of_war":              "Мелодія війни",
+  "effect.simplyskills.melody_of_war.desc":         "Підвищує шкоду та надає Регенерацію.",
+  "effect.simplyskills.melody_of_war.description":         "Підвищує шкоду та надає Регенерацію.",
+
+  "effect.simplyskills.melody_of_swiftness":              "Мелодія прудкого кроку",
+  "effect.simplyskills.melody_of_swiftness.desc":         "Підвищує швидкість руху та надає Грацію дельфіна.",
+  "effect.simplyskills.melody_of_swiftness.description":         "Підвищує швидкість руху та надає Грацію дельфіна.",
+
+  "effect.simplyskills.melody_of_protection":              "Мелодія захисту",
+  "effect.simplyskills.melody_of_protection.desc":         "Надає Силу та зменшує отримувану шкоду на 10%.",
+  "effect.simplyskills.melody_of_protection.description":         "Надає Силу та зменшує отримувану шкоду на 10%.",
+
+  "effect.simplyskills.melody_of_safety":              "Мелодія безпеки",
+  "effect.simplyskills.melody_of_safety.desc":         "Відновлює 10% від макс. ОЗ щосекунди.",
+  "effect.simplyskills.melody_of_safety.description":         "Відновлює 10% від макс. ОЗ щосекунди.",
+
+  "effect.simplyskills.melody_of_concentration":              "Мелодія зосередженості",
+  "effect.simplyskills.melody_of_concentration.desc":         "Підвищує швидкість атаки та швидкість руху.",
+  "effect.simplyskills.melody_of_concentration.description":         "Підвищує швидкість атаки та швидкість руху.",
+
+  "effect.simplyskills.melody_of_bloodlust":              "Мелодія жаги крові",
+  "effect.simplyskills.melody_of_bloodlust.desc":         "Підвищує швидкість атаки та шкоду.",
+  "effect.simplyskills.melody_of_bloodlust.description":         "Підвищує швидкість атаки та шкоду.",
+
+  "effect.simplyskills.raging_javelin":                          "Шалений спис",
+  "effect.simplyskills.raging_javelin.desc":                     "Періодично кидає предмет із вашої руки у ворогів.",
+  "effect.simplyskills.raging_javelin.description":                     "Періодично кидає предмет із вашої руки у ворогів.",
+
+
+
+  "item.simplyskills.malevolent_manuscript":            "Лиховісний рукопис",
+  "item.simplyskills.gracious_manuscript":              "Благодатний рукопис",
+  "item.simplyskills.skill_chronicle":                  "Хроніка навичок",
+
+  "entity.simplyskills.dreadglare":                     "Жахозор",
+  "entity.simplyskills.greater_dreadglare":             "Великий жахозор",
+  "entity.simplyskills.wraith":                         "Примара",
+
+  "item.simplyskills.malevolent_manuscript.tooltip1":   "Повертає всі очки, вкладені ",
+  "item.simplyskills.malevolent_manuscript.tooltip2":   "у базове дерево навичок, ",
+  "item.simplyskills.malevolent_manuscript.tooltip3":   "дозволяючи обрати іншу спеціалізацію.",
+  "item.simplyskills.malevolent_manuscript.tooltip4":   "Також поглинає всі знання ",
+  "item.simplyskills.malevolent_manuscript.tooltip5":   "про ваші спеціалізації, ",
+  "item.simplyskills.malevolent_manuscript.tooltip6":   "знищуючи весь вкладений досвід.",
+  "item.simplyskills.malevolent_manuscript.tooltip7":   "Цю дію неможливо скасувати.",
+
+  "item.simplyskills.gracious_manuscript.tooltip1":   "Відкриває всі спеціалізації ",
+  "item.simplyskills.gracious_manuscript.tooltip2":   "та надає вам велику кількість ",
+  "item.simplyskills.gracious_manuscript.tooltip3":   "досвіду в кожній із них.",
+  "item.simplyskills.gracious_manuscript.tooltip4":   "Можна отримати лише в творчому режимі.",
+
+  "item.simplyskills.skill_chronicle.tooltip1":       "§7Здатна зберігати витрачені вами",
+  "item.simplyskills.skill_chronicle.tooltip2":       "§7очки навичок та відкриті",
+  "item.simplyskills.skill_chronicle.tooltip3":       "§7спеціалізації.",
+  "item.simplyskills.skill_chronicle.tooltip4":       "§7Ви можете вільно відновити",
+  "item.simplyskills.skill_chronicle.tooltip5":       "§7збережений білд, якщо у ваших",
+  "item.simplyskills.skill_chronicle.tooltip6":       "§7деревах навичок не витрачено очок.",
+  "item.simplyskills.skill_chronicle.tooltip7":       "§f◇ §7Порожня§f",
+  "item.simplyskills.skill_chronicle.tooltip8":       "§f◆ §6Заповнена§f",
+  "item.simplyskills.skill_chronicle.tooltip9":       "§7Утримуйте ПКМ, щоб зберегти.",
+  "item.simplyskills.skill_chronicle.tooltip10":      "§7Утримуйте ПКМ, щоб відновити.",
+  "item.simplyskills.skill_chronicle.tooltip11":      "§fВи втратите §c◇ %d §f невитрачених",
+  "item.simplyskills.skill_chronicle.tooltip12":      "§fочок, відновивши цей білд.",
+  "item.simplyskills.skill_chronicle.tooltip13":      "§fочок, зберігши цей білд.",
+  "item.simplyskills.skill_chronicle.tooltip14":      "§6Спеціалізації",
+  "item.simplyskills.skill_chronicle.tooltip15":      "§bУсього очок навичок",
+  "item.simplyskills.skill_chronicle.tooltip16":      "§7- Утримуйте §2ALT§7 для деталей -",
+
+  "text.autoconfig.simplyskills.title" :                "Simply Skills",
+  "text.autoconfig.simplyskills.category.general" :     "Загальні",
+  "text.autoconfig.simplyskills.category.wayfarer" :    "Мандрівник",
+  "text.autoconfig.simplyskills.category.warrior" :     "Воїн",
+  "text.autoconfig.simplyskills.category.initiate" :    "Послушник",
+  "text.autoconfig.simplyskills.category.berserker" :   "Берсерк",
+  "text.autoconfig.simplyskills.category.wizard" :      "Чарівник",
+  "text.autoconfig.simplyskills.category.spellblade" :  "Чароклинок",
+  "text.autoconfig.simplyskills.category.rogue" :       "Розбійник",
+  "text.autoconfig.simplyskills.category.ranger" :      "Слідопит",
+  "text.autoconfig.simplyskills.category.crusader" :    "Хрестоносець",
+  "text.autoconfig.simplyskills.category.cleric" :      "Клірик",
+  "text.autoconfig.simplyskills.category.necromancer" : "Некромант",
+  "text.autoconfig.simplyskills.category.misc" : "Різне",
+
+
+  "text.autoconfig.simplyskills.option.client.enableAscendancy" :                                             "Увімкнути дерево навичок піднесення",
+  "text.autoconfig.simplyskills.option.client.enableAscendancy.@Tooltip" :                                    "Увімкнено за замовчуванням: дерево піднесення\nвідкривається після витрачання максимуму очок у\nбазовому дереві навичок і забезпечує довготривалий прогрес.",
+  "text.autoconfig.simplyskills.option.client.treeResetOnDeath" :                                             "Скидати дерева навичок при смерті",
+  "text.autoconfig.simplyskills.option.client.treeResetOnDeath.@Tooltip" :                                    "Скидає всі дерева навичок Simply Skills після смерті.\nЦе стирає всі вкладені очки та досвід.",
+  "text.autoconfig.simplyskills.option.client.treeExpLossOnDeath" :                                             "Втрачати досвід дерева навичок при смерті",
+  "text.autoconfig.simplyskills.option.client.treeExpLossOnDeath.@Tooltip" :                                    "Віднімає відсоток поточного досвіду після смерті з усіх дерев навичок.\nЗначення віднімається від поточного досвіду й ніколи не падає нижче 0.",
+  "text.autoconfig.simplyskills.option.client.disableDefaultPuffishTrees" :                                   "Вимкнути стандартні дерева Puffish Skills",
+  "text.autoconfig.simplyskills.option.client.disableDefaultPuffishTrees.@Tooltip" :                          "Вимикає стандартні дерева «Mining» та «Combat», які\nпостачаються разом із Puffish Skills.",
+  "text.autoconfig.simplyskills.option.client.enableBuildSharing" :                                           "Увімкнути обмін білдами",
+  "text.autoconfig.simplyskills.option.client.enableBuildSharing.@Tooltip" :                                  "Дозволяє гравцям використовувати Хроніки навичок,\nстворені іншими гравцями.",
+  "text.autoconfig.simplyskills.option.client.skillChronicleCooldown":                                        "Перезарядка Хроніки навичок",
+  "text.autoconfig.simplyskills.option.client.skillChronicleCooldown.@Tooltip":                               "Час перезарядки предмета «Хроніка навичок» у тіках (20 тіків = 1 секунда).",
+  "text.autoconfig.simplyskills.option.client.removeUnlockRestrictions" :                                     "Зняти обмеження на відкриття",
+  "text.autoconfig.simplyskills.option.client.removeUnlockRestrictions.@Tooltip" :                            "Дозволяє відкривати спеціалізації без прокладання\nшляху до них у дереві навичок.\nТакож дозволяє відкривати більше однієї спеціалізації.\n\nНе рекомендується, окрім дуже специфічних випадків.",
+  "text.autoconfig.simplyskills.option.client.spellHasteCooldownReductionModifier" :                          "Модифікатор зменшення перезарядки від прискорення заклять",
+  "text.autoconfig.simplyskills.option.client.spellHasteCooldownReductionModifier.@Tooltip" :                 "Визначає, наскільки сильно прискорення заклять впливає на перезарядку.\nВище значення означає сильніше зменшення часу перезарядки.",
+  "text.autoconfig.simplyskills.option.client.minimumAchievableCooldown" :                                    "Мінімально досяжна перезарядка (у секундах)",
+  "text.autoconfig.simplyskills.option.client.minimumAchievableCooldown.@Tooltip" :                           "Обмежує, наскільки короткою може бути перезарядка завдяки прискоренню заклять.",
+  "text.autoconfig.simplyskills.option.client.minimumTimeBetweenAbilityUse" :                                 "Мінімальний час між використанням здібностей (у секундах)",
+  "text.autoconfig.simplyskills.option.client.minimumTimeBetweenAbilityUse.@Tooltip" :                        "Обмежує, як часто клієнт може запитувати використання здібності в сервера.\nНадто низьке значення може спричинити спам пакетами й знизити продуктивність сервера.",
+  "text.autoconfig.simplyskills.option.client.signatureHudX" :                                                "Зміщення HUD по осі X",
+  "text.autoconfig.simplyskills.option.client.signatureHudX.@Tooltip" :                                       "Зміщення HUD фірмової здібності по осі X у пікселях.",
+  "text.autoconfig.simplyskills.option.client.signatureHudY" :                                                "Зміщення HUD по осі Y",
+  "text.autoconfig.simplyskills.option.client.signatureHudY.@Tooltip" :                                       "Зміщення HUD фірмової здібності по осі Y у пікселях.",
+  "text.autoconfig.simplyskills.option.client.enableDDR" :                                                    "Увімкнути динамічний опір шкоді (DDR)",
+  "text.autoconfig.simplyskills.option.client.enableDDR.@Tooltip" :                                           "Динамічний опір шкоді (DDR) використовується для стримування надмірного зростання сили гравців\nу збірках, де взаємодія багатьох модів може призводити до абсурдних чисел шкоди.\n\nDDR працює, зменшуючи шкоду, яку отримує істота, коли DPS відносно її макс. ОЗ\nперевищує певний поріг.",
+  "text.autoconfig.simplyskills.option.client.enableDDRDebugLog" :                                            "Увімкнути журнал налагодження DDR",
+  "text.autoconfig.simplyskills.option.client.enableDDRDebugLog.@Tooltip" :                                   "Записує аналітику DDR у журнал.",
+  "text.autoconfig.simplyskills.option.client.DDRHealthRequirement" :                                         "Вимога здоров'я для DDR",
+  "text.autoconfig.simplyskills.option.client.DDRHealthRequirement.@Tooltip" :                                "Мінімальне макс. ОЗ, яке повинна мати істота, щоб отримувати перевагу від DDR.",
+  "text.autoconfig.simplyskills.option.client.DDRHealthThreshold" :                                           "Поріг здоров'я для DDR",
+  "text.autoconfig.simplyskills.option.client.DDRHealthThreshold.@Tooltip" :                                  "Відсоток макс. ОЗ, який істота має втратити від шкоди, щоб спрацював DDR.",
+  "text.autoconfig.simplyskills.option.client.DDRAmount" :                                                    "Сила DDR",
+  "text.autoconfig.simplyskills.option.client.DDRAmount.@Tooltip" :                                           "Базовий обсяг зменшення шкоди від DDR (що вище, то сильніше зменшення).",
+  "text.autoconfig.simplyskills.option.client.DDRAttackSpeedWeight" :                                         "Вага швидкості атаки для DDR",
+  "text.autoconfig.simplyskills.option.client.DDRAttackSpeedWeight.@Tooltip" :                                "Вплив високої швидкості атаки на DDR (що вище, то сильніше зменшення шкоди).",
+  "text.autoconfig.simplyskills.option.client.DDRAffectsPlayers" :                                            "DDR також впливає на гравців",
+  "text.autoconfig.simplyskills.option.client.DDRAffectsPlayers.@Tooltip" :                                   "Дозволяє DDR діяти на гравців. Корисно для балансування PvP.",
+  "text.autoconfig.simplyskills.option.client.enableDAS" :                                                    "Увімкнути динамічне масштабування атрибутів (DAS)",
+  "text.autoconfig.simplyskills.option.client.enableDAS.@Tooltip" :                                           "Динамічне масштабування атрибутів підсилює атрибути істот залежно\nвід кількості гравців поруч та їхніх сумарно вкладених очок навичок.\nDAS можна використовувати окремо або разом із динамічним опором шкоді.\n\nЗНАЧЕННЯ ДУЖЕ ЧУТЛИВІ!",
+  "text.autoconfig.simplyskills.option.client.enableDASDebugLog" :                                            "Увімкнути журнал налагодження DAS",
+  "text.autoconfig.simplyskills.option.client.enableDASDebugLog.@Tooltip" :                                   "Записує аналітику DAS у журнал.",
+  "text.autoconfig.simplyskills.option.client.DASHealth" :                                                    "DAS: макс. здоров'я",
+  "text.autoconfig.simplyskills.option.client.DASHealth.@Tooltip" :                                           "Кількість здоров'я, що додається (множиться на витрачені очки навичок)",
+  "text.autoconfig.simplyskills.option.client.DASHealthAddMulti" :                                                    "DAS: додатковий множник макс. здоров'я",
+  "text.autoconfig.simplyskills.option.client.DASHealthAddMulti.@Tooltip" :                                           "Додатковий множник, який діє лише якщо базове здоров'я істоти перевищує значення «DAS: вимога ОЗ для додаткових множників»",
+  "text.autoconfig.simplyskills.option.client.DASRadius" :                                                    "DAS: радіус",
+  "text.autoconfig.simplyskills.option.client.DASRadius.@Tooltip" :                                           "Максимальний радіус від істоти, у межах якого DAS шукатиме гравців. (Високі значення можуть впливати на продуктивність)",
+  "text.autoconfig.simplyskills.option.client.DASUpdateFrequency" :                                           "DAS: частота оновлення (у секундах)",
+  "text.autoconfig.simplyskills.option.client.DASUpdateFrequency.@Tooltip" :                                  "Частота оновлення DAS у секундах. (Нижчі значення можуть впливати на продуктивність)",
+  "text.autoconfig.simplyskills.option.client.DASPlayerScalingWeight" :                                       "DAS: вага масштабування за гравцями",
+  "text.autoconfig.simplyskills.option.client.DASPlayerScalingWeight.@Tooltip" :                              "Керує впливом кожного наступного гравця на масштабування атрибутів. Що нижче це число, то менше впливає кожен наступний гравець.",
+  "text.autoconfig.simplyskills.option.client.DASScaleWithPointsSpent" :                                       "DAS: масштабування від витрачених очок",
+  "text.autoconfig.simplyskills.option.client.DASScaleWithPointsSpent.@Tooltip" :                              "Якщо true, DAS масштабується від витрачених очок. Якщо false — від усіх очок (і витрачених, і невитрачених).",
+  "text.autoconfig.simplyskills.option.client.DASPassiveEntityModifier" :                                     "DAS: модифікатор для пасивних істот",
+  "text.autoconfig.simplyskills.option.client.DASPassiveEntityModifier.@Tooltip" :                            "Змінює загальне масштабування DAS для пасивних істот (корів, курей, овець тощо). Нижче значення означає менше масштабування. Діапазон: 0.0 -> 1.0",
+  "text.autoconfig.simplyskills.option.client.addMultiHealthRequirement" :                                                    "DAS: вимога ОЗ для додаткових множників",
+  "text.autoconfig.simplyskills.option.client.addMultiHealthRequirement.@Tooltip" :                                           "Якщо базове здоров'я істоти перевищує це значення, вмикаються додаткові множники атрибутів. Це дозволяє масштабувати босів сильніше за звичайних мобів.",
+  "text.autoconfig.simplyskills.option.client.DASAttack" :                                                    "DAS: атака",
+  "text.autoconfig.simplyskills.option.client.DASAttack.@Tooltip" :                                           "Кількість шкоди атаки, що додається (множиться на витрачені очки навичок)",
+  "text.autoconfig.simplyskills.option.client.DASAttackAddMulti" :                                                    "DAS: додатковий множник атаки",
+  "text.autoconfig.simplyskills.option.client.DASAttackAddMulti.@Tooltip" :                                           "Додатковий множник, який діє лише якщо базове здоров'я істоти перевищує значення «DAS: вимога ОЗ для додаткових множників»",
+  "text.autoconfig.simplyskills.option.client.DASArmor" :                                                     "DAS: броня",
+  "text.autoconfig.simplyskills.option.client.DASArmor.@Tooltip" :                                            "Кількість броні, що додається (множиться на витрачені очки навичок)",
+  "text.autoconfig.simplyskills.option.client.DASArmorAddMulti" :                                                    "DAS: додатковий множник броні",
+  "text.autoconfig.simplyskills.option.client.DASArmorAddMulti.@Tooltip" :                                           "Додатковий множник, який діє лише якщо базове здоров'я істоти перевищує значення «DAS: вимога ОЗ для додаткових множників»",
+  "text.autoconfig.simplyskills.option.client.DASArmorToughness" :                                            "DAS: міцність броні",
+  "text.autoconfig.simplyskills.option.client.DASArmorToughness.@Tooltip" :                                   "Кількість міцності броні, що додається (множиться на витрачені очки навичок)",
+  "text.autoconfig.simplyskills.option.client.DASToughnessAddMulti" :                                                    "DAS: додатковий множник міцності броні",
+  "text.autoconfig.simplyskills.option.client.DASToughnessAddMulti.@Tooltip" :                                           "Додатковий множник, який діє лише якщо базове здоров'я істоти перевищує значення «DAS: вимога ОЗ для додаткових множників»",
+  "text.autoconfig.simplyskills.option.client.DASSpeed" :                                                     "DAS: швидкість руху",
+  "text.autoconfig.simplyskills.option.client.DASSpeed.@Tooltip" :                                            "Кількість швидкості руху, що додається (множиться на витрачені очки навичок)",
+  "text.autoconfig.simplyskills.option.client.DASSpeedAddMulti" :                                                    "DAS: додатковий множник швидкості руху",
+  "text.autoconfig.simplyskills.option.client.DASSpeedAddMulti.@Tooltip" :                                           "Додатковий множник, який діє лише якщо базове здоров'я істоти перевищує значення «DAS: вимога ОЗ для додаткових множників»",
+  "text.autoconfig.simplyskills.option.client.DASKnockbackResist" :                                           "DAS: стійкість до відкидання",
+  "text.autoconfig.simplyskills.option.client.DASKnockbackResist.@Tooltip" :                                  "Кількість стійкості до відкидання, що додається (множиться на витрачені очки навичок)",
+  "text.autoconfig.simplyskills.option.client.DASResistAddMulti" :                                                    "DAS: додатковий множник стійкості до відкидання",
+  "text.autoconfig.simplyskills.option.client.DASResistAddMulti.@Tooltip" :                                           "Додатковий множник, який діє лише якщо базове здоров'я істоти перевищує значення «DAS: вимога ОЗ для додаткових множників»",
+
+  "text.autoconfig.simplyskills.option.client.innerLineR" :                                                   "Внутрішній колір зв'язку: ЧЕРВОНИЙ",
+  "text.autoconfig.simplyskills.option.client.innerLineR.@Tooltip" :                                          "ЧЕРВОНИЙ компонент внутрішнього кольору лінії зв'язку між вузлами навичок. Значення у форматі RGB.",
+  "text.autoconfig.simplyskills.option.client.innerLineR.@PrefixText" :                                       "§aКлієнтські налаштування рендерингу§7",
+  "text.autoconfig.simplyskills.option.client.innerLineG" :                                                   "Внутрішній колір зв'язку: ЗЕЛЕНИЙ",
+  "text.autoconfig.simplyskills.option.client.innerLineG.@Tooltip" :                                          "ЗЕЛЕНИЙ компонент внутрішнього кольору лінії зв'язку між вузлами навичок. Значення у форматі RGB.",
+  "text.autoconfig.simplyskills.option.client.innerLineB" :                                                   "Внутрішній колір зв'язку: СИНІЙ",
+  "text.autoconfig.simplyskills.option.client.innerLineB.@Tooltip" :                                          "СИНІЙ компонент внутрішнього кольору лінії зв'язку між вузлами навичок. Значення у форматі RGB.",
+  "text.autoconfig.simplyskills.option.client.innerLineA" :                                                   "Внутрішня прозорість зв'язку (Alpha)",
+  "text.autoconfig.simplyskills.option.client.innerLineA.@Tooltip" :                                          "Значення Alpha для внутрішньої лінії зв'язку між вузлами навичок. 0.0 -> 1.0",
+
+  "text.autoconfig.simplyskills.option.client.outerLineR" :                                                   "Зовнішній колір зв'язку: ЧЕРВОНИЙ",
+  "text.autoconfig.simplyskills.option.client.outerLineR.@Tooltip" :                                          "ЧЕРВОНИЙ компонент зовнішнього кольору лінії зв'язку між вузлами навичок. Значення у форматі RGB.",
+  "text.autoconfig.simplyskills.option.client.outerLineG" :                                                   "Зовнішній колір зв'язку: ЗЕЛЕНИЙ",
+  "text.autoconfig.simplyskills.option.client.outerLineG.@Tooltip" :                                          "ЗЕЛЕНИЙ компонент зовнішнього кольору лінії зв'язку між вузлами навичок. Значення у форматі RGB.",
+  "text.autoconfig.simplyskills.option.client.outerLineB" :                                                   "Зовнішній колір зв'язку: СИНІЙ",
+  "text.autoconfig.simplyskills.option.client.outerLineB.@Tooltip" :                                          "СИНІЙ компонент зовнішнього кольору лінії зв'язку між вузлами навичок. Значення у форматі RGB.",
+  "text.autoconfig.simplyskills.option.client.outerLineA" :                                                   "Зовнішня прозорість зв'язку (Alpha)",
+  "text.autoconfig.simplyskills.option.client.outerLineA.@Tooltip" :                                          "Значення Alpha для зовнішньої лінії зв'язку між вузлами навичок. 0.0 -> 1.0",
+
+  "text.autoconfig.simplyskills.option.warrior.passiveWarriorArmorMasteryArmorThreshold.@PrefixText" :        "§aЗміна цих значень може спричинити нестабільність або збої гри. Використовуйте на власний ризик.§7",
+  "text.autoconfig.simplyskills.option.warrior.passiveWarriorArmorMasteryArmorThreshold" :                    "§a[Пасивна]§7 Поріг Майстерності броні",
+  "text.autoconfig.simplyskills.option.warrior.passiveWarriorArmorMasteryChance" :                            "§a[Пасивна]§7 Шанс Майстерності броні",
+  "text.autoconfig.simplyskills.option.warrior.passiveWarriorHeavyArmorMasteryDuration" :                     "§a[Пасивна]§7 Тривалість Майстерності важкої броні",
+  "text.autoconfig.simplyskills.option.warrior.passiveWarriorHeavyArmorMasteryAmplifier" :                    "§a[Пасивна]§7 Сила Майстерності важкої броні",
+  "text.autoconfig.simplyskills.option.warrior.passiveWarriorMediumArmorMasteryDuration" :                    "§a[Пасивна]§7 Тривалість Майстерності середньої броні",
+  "text.autoconfig.simplyskills.option.warrior.passiveWarriorMediumArmorMasteryAmplifier" :                   "§a[Пасивна]§7 Сила Майстерності середньої броні",
+  "text.autoconfig.simplyskills.option.warrior.passiveWarriorShieldMasteryFrequency" :                        "§a[Пасивна]§7 Частота Майстерності щита",
+  "text.autoconfig.simplyskills.option.warrior.passiveWarriorShieldMasteryWeaknessAmplifier" :                "§a[Пасивна]§7 Сила Слабкості Майстерності щита",
+  "text.autoconfig.simplyskills.option.warrior.passiveWarriorShieldMasteryResistanceAmplifier" :              "§a[Пасивна]§7 Сила Стійкості Майстерності щита",
+  "text.autoconfig.simplyskills.option.warrior.passiveWarriorShieldMasteryResistanceAmplifierPerTier" :       "§a[Пасивна]§7 Сила Стійкості Майстерності щита за рівень",
+  "text.autoconfig.simplyskills.option.warrior.passiveWarriorRebukeChance" :                                  "§a[Пасивна]§7 Шанс Відсічі",
+  "text.autoconfig.simplyskills.option.warrior.passiveWarriorRebukeWeaknessDuration" :                        "§a[Пасивна]§7 Тривалість Відсічі",
+  "text.autoconfig.simplyskills.option.warrior.passiveWarriorRebukeWeaknessAmplifier" :                       "§a[Пасивна]§7 Сила Відсічі",
+  "text.autoconfig.simplyskills.option.warrior.passiveWarriorSpellbreakerChance" :                            "§a[Пасивна]§7 Шанс Руйнівника заклять",
+  "text.autoconfig.simplyskills.option.warrior.passiveWarriorSpellbreakerDuration" :                          "§a[Пасивна]§7 Тривалість Руйнівника заклять",
+  "text.autoconfig.simplyskills.option.warrior.passiveWarriorSpellbreakerRadius" :                            "§a[Пасивна]§7 Радіус Руйнівника заклять",
+  "text.autoconfig.simplyskills.option.warrior.passiveWarriorSpellbreakerFrequency" :                         "§a[Пасивна]§7 Частота Руйнівника заклять",
+  "text.autoconfig.simplyskills.option.warrior.passiveWarriorGoliathFallDistance" :                           "§a[Пасивна]§7 Висота падіння для Голіафа",
+  "text.autoconfig.simplyskills.option.warrior.passiveWarriorHeavyWeightDamageIncreasePerTick" :              "§a[Пасивна]§7 Приріст шкоди Важкої ваги за тік",
+  "text.autoconfig.simplyskills.option.warrior.passiveWarriorDeathDefyFrequency" :                            "§a[Пасивна]§7 Частота Подолання смерті",
+  "text.autoconfig.simplyskills.option.warrior.passiveWarriorDeathDefyHealthThreshold" :                      "§a[Пасивна]§7 Поріг здоров'я Подолання смерті",
+  "text.autoconfig.simplyskills.option.warrior.passiveWarriorDeathDefyAmplifierPerTenPercentHealth" :         "§a[Пасивна]§7 Сила Подолання смерті за кожні 10% здоров'я",
+  "text.autoconfig.simplyskills.option.warrior.passiveWarriorFrenzyExhaustionDuration" :                      "§a[Пасивна]§7 Тривалість Виснаження від Несамовитості",
+  "text.autoconfig.simplyskills.option.warrior.passiveWarriorFrenzyExhaustionStacks" :                        "§a[Пасивна]§7 Заряди Виснаження від Несамовитості",
+  "text.autoconfig.simplyskills.option.warrior.passiveWarriorTwinstrikeChance":                               "§a[Пасивна]§7Шанс Подвійного удару",
+  "text.autoconfig.simplyskills.option.warrior.passiveWarriorTwinstrikeChance.@Tooltip":                      "Шанс спрацювання ефекту Подвійного удару.",
+  "text.autoconfig.simplyskills.option.warrior.passiveWarriorSwordfallChance":                                "§a[Пасивна]§7Шанс Мечепаду",
+  "text.autoconfig.simplyskills.option.warrior.passiveWarriorSwordfallChance.@Tooltip":                       "Шанс спрацювання ефекту Мечепаду.",
+
+  "text.autoconfig.simplyskills.option.wayfarer.passiveWayfarerSlenderArmorThreshold.@PrefixText" :           "§aЗміна цих значень може спричинити нестабільність або збої гри. Використовуйте на власний ризик.§7",
+  "text.autoconfig.simplyskills.option.wayfarer.passiveWayfarerSlenderArmorThreshold" :                       "§a[Пасивна]§7 Поріг броні Витонченого",
+  "text.autoconfig.simplyskills.option.wayfarer.passiveWayfarerSneakSpeedAmplifier" :                         "§a[Пасивна]§7 Сила Швидкості Підкрадання",
+  "text.autoconfig.simplyskills.option.wayfarer.passiveWayfarerReflexiveEvasionDuration" :                    "§a[Пасивна]§7 Тривалість Рефлексивного ухилення",
+  "text.autoconfig.simplyskills.option.wayfarer.passiveWayfarerReflexiveChance" :                             "§a[Пасивна]§7 Шанс Рефлексу",
+  "text.autoconfig.simplyskills.option.wayfarer.passiveWayfarerGuardingBarrierFrequency" :                    "§a[Пасивна]§7 Частота Бар'єра Варти",
+  "text.autoconfig.simplyskills.option.wayfarer.passiveWayfarerGuardingBarrierDuration" :                     "§a[Пасивна]§7 Тривалість Бар'єра Варти",
+  "text.autoconfig.simplyskills.option.wayfarer.passiveWayfarerGuardingBarrierStacks" :                       "§a[Пасивна]§7 Заряди Бар'єра Варти",
+  "text.autoconfig.simplyskills.option.wayfarer.passiveWayfarerGuardingBarrierMaxStacks" :                    "§a[Пасивна]§7 Макс. зарядів Бар'єра Варти",
+
+  "text.autoconfig.simplyskills.option.initiate.passiveInitiateFrailArmorThreshold.@PrefixText" :             "§aЗміна цих значень може спричинити нестабільність або збої гри. Використовуйте на власний ризик.§7",
+  "text.autoconfig.simplyskills.option.initiate.passiveInitiateFrailArmorThreshold" :                         "§a[Пасивна]§7 Поріг броні Тендітного",
+  "text.autoconfig.simplyskills.option.initiate.passiveInitiateFrailAttackThreshold" :                        "§a[Пасивна]§7 Поріг атаки Тендітного",
+  "text.autoconfig.simplyskills.option.initiate.passiveInitiateFrailWeaknessAmplifier" :                      "§a[Пасивна]§7 Сила Слабкості Тендітного",
+  "text.autoconfig.simplyskills.option.initiate.passiveInitiateFrailMiningFatigueAmplifier" :                 "§a[Пасивна]§7 Сила Утоми Тендітного",
+  "text.autoconfig.simplyskills.option.initiate.passiveInitiateNullificationFrequency" :                      "§a[Пасивна]§7 Частота Нейтралізації",
+  "text.autoconfig.simplyskills.option.initiate.passiveInitiateNullificationRadius" :                         "§a[Пасивна]§7 Радіус Нейтралізації",
+  "text.autoconfig.simplyskills.option.initiate.passiveInitiateSlowFallDistanceToActivate" :                  "§a[Пасивна]§7 Висота активації Плавного падіння",
+  "text.autoconfig.simplyskills.option.initiate.passiveInitiateEmpowerChance" :                               "§a[Пасивна]§7 Шанс Підсилення",
+  "text.autoconfig.simplyskills.option.initiate.passiveInitiateEmpowerDuration" :                             "§a[Пасивна]§7 Тривалість Підсилення",
+  "text.autoconfig.simplyskills.option.initiate.passiveInitiateEmpowerStacks" :                               "§a[Пасивна]§7 Заряди Підсилення",
+  "text.autoconfig.simplyskills.option.initiate.passiveInitiateEmpowerMaxStacks" :                            "§a[Пасивна]§7 Макс. зарядів Підсилення",
+  "text.autoconfig.simplyskills.option.initiate.passiveInitiateAttunedDuration" :                             "§a[Пасивна]§7 Тривалість Налаштованого",
+  "text.autoconfig.simplyskills.option.initiate.passiveInitiateAttunedStackThreshold" :                       "§a[Пасивна]§7 Поріг зарядів Налаштованого",
+  "text.autoconfig.simplyskills.option.initiate.passiveInitiateAttunedStacks" :                               "§a[Пасивна]§7 Заряди Налаштованого",
+  "text.autoconfig.simplyskills.option.initiate.passiveInitiateAttunedMaxStacks" :                            "§a[Пасивна]§7 Макс. зарядів Налаштованого",
+  "text.autoconfig.simplyskills.option.initiate.passiveInitiateAttunedFrequency" :                            "§a[Пасивна]§7 Частота Налаштованого",
+  "text.autoconfig.simplyskills.option.initiate.passiveInitiateLightningRodDuration" :                        "§a[Пасивна]§7 Тривалість Громовідводу",
+  "text.autoconfig.simplyskills.option.initiate.passiveInitiateLightningRodStacks" :                          "§a[Пасивна]§7 Заряди Громовідводу",
+  "text.autoconfig.simplyskills.option.initiate.passiveInitiateLightningRodMaxStacks" :                       "§a[Пасивна]§7 Макс. зарядів Громовідводу",
+  "text.autoconfig.simplyskills.option.initiate.passiveInitiateLightningRodFrequency" :                       "§a[Пасивна]§7 Частота Громовідводу",
+  "text.autoconfig.simplyskills.option.initiate.passiveInitiateHastyStacks" :                                 "§a[Пасивна]§7 Заряди Сповільнення Поквапливого",
+  "text.autoconfig.simplyskills.option.initiate.passiveInitiateHastyDuration" :                               "§a[Пасивна]§7 Тривалість Сповільнення Поквапливого",
+
+
+
+
+  "text.autoconfig.simplyskills.option.ranger.enableRangerSpecialisation" :                                   "Увімкнути спеціалізацію Слідопита",
+  "text.autoconfig.simplyskills.option.ranger.enableRangerSpecialisation.@Tooltip" :                          "Увімкнути/вимкнути можливість відкрити цю спеціалізацію.\nНе блокує спеціалізацію заднім числом, якщо вона вже відкрита.",
+  "text.autoconfig.simplyskills.option.ranger.enableRangerSpecialisation.@PrefixText" :                       "§aЗміна цих значень може спричинити нестабільність або збої гри. Використовуйте на власний ризик.§7",
+
+  "text.autoconfig.simplyskills.option.ranger.passiveRangerRevealRadius" :                                    "§a[Пасивна]§7 Радіус Викриття",
+  "text.autoconfig.simplyskills.option.ranger.passiveRangerRevealFrequency" :                                 "§a[Пасивна]§7 Частота Викриття",
+  "text.autoconfig.simplyskills.option.ranger.passiveRangerTamerRadius" :                                     "§a[Пасивна]§7 Радіус Приборкувача",
+  "text.autoconfig.simplyskills.option.ranger.passiveRangerTamerFrequency" :                                  "§a[Пасивна]§7 Частота Приборкувача",
+  "text.autoconfig.simplyskills.option.ranger.passiveRangerTamerResistanceAmplifier" :                        "§a[Пасивна]§7 Сила Стійкості Приборкувача",
+  "text.autoconfig.simplyskills.option.ranger.passiveRangerTamerRegenerationAmplifier" :                      "§a[Пасивна]§7 Сила Регенерації Приборкувача",
+  "text.autoconfig.simplyskills.option.ranger.passiveRangerBondedRadius" :                                    "§a[Пасивна]§7 Радіус Спорідненості",
+  "text.autoconfig.simplyskills.option.ranger.passiveRangerBondedFrequency" :                                 "§a[Пасивна]§7 Частота Спорідненості",
+  "text.autoconfig.simplyskills.option.ranger.passiveRangerBondedPetMinimumHealthPercent" :                   "§a[Пасивна]§7 Мін. відсоток здоров'я улюбленця для Спорідненості",
+  "text.autoconfig.simplyskills.option.ranger.passiveRangerBondedHealthTransferAmount" :                      "§a[Пасивна]§7 Обсяг передачі здоров'я Спорідненості",
+  "text.autoconfig.simplyskills.option.ranger.passiveRangerTrainedRadius" :                                   "§a[Пасивна]§7 Радіус Натренованого",
+  "text.autoconfig.simplyskills.option.ranger.passiveRangerTrainedFrequency" :                                "§a[Пасивна]§7 Частота Натренованого",
+  "text.autoconfig.simplyskills.option.ranger.passiveRangerTrainedStrengthAmplifier" :                        "§a[Пасивна]§7 Сила Сили Натренованого",
+  "text.autoconfig.simplyskills.option.ranger.passiveRangerTrainedSpeedAmplifier" :                           "§a[Пасивна]§7 Сила Швидкості Натренованого",
+  "text.autoconfig.simplyskills.option.ranger.passiveRangerTrainedMinimumHealthPercent" :                     "§a[Пасивна]§7 Мін. відсоток здоров'я Натренованого",
+  "text.autoconfig.simplyskills.option.ranger.passiveRangerIncognitoRadius" :                                 "§a[Пасивна]§7 Радіус Інкогніто",
+  "text.autoconfig.simplyskills.option.ranger.passiveRangerIncognitoFrequency" :                              "§a[Пасивна]§7 Частота Інкогніто",
+  "text.autoconfig.simplyskills.option.ranger.passiveRangerElementalArrowsRenewalChance" :                    "§a[Пасивна]§7 Шанс Оновлення стихійних стріл",
+  "text.autoconfig.simplyskills.option.ranger.passiveRangerElementalArrowsRenewalDuration" :                  "§a[Пасивна]§7 Тривалість Оновлення стихійних стріл",
+  "text.autoconfig.simplyskills.option.ranger.passiveRangerElementalArrowsRenewalStacks" :                    "§a[Пасивна]§7 Заряди Оновлення стихійних стріл",
+  "text.autoconfig.simplyskills.option.ranger.passiveRangerElementalArrowsRenewalMaximumStacks" :             "§a[Пасивна]§7 Макс. зарядів Оновлення стихійних стріл",
+
+  "text.autoconfig.simplyskills.option.ranger.signatureRangerDisengageRadius" :                               "§6[Фірмова]§7 Радіус Відскоку",
+  "text.autoconfig.simplyskills.option.ranger.signatureRangerDisengageCooldown" :                             "§6[Фірмова]§7 Базова перезарядка Відскоку (у секундах)",
+  "text.autoconfig.simplyskills.option.ranger.signatureRangerDisengageVelocity" :                             "§6[Фірмова]§7 Швидкість Відскоку",
+  "text.autoconfig.simplyskills.option.ranger.signatureRangerDisengageHeight" :                               "§6[Фірмова]§7 Висота Відскоку",
+  "text.autoconfig.simplyskills.option.ranger.signatureRangerDisengageSlownessDuration" :                     "§6[Фірмова]§7 Тривалість Сповільнення Відскоку",
+  "text.autoconfig.simplyskills.option.ranger.signatureRangerDisengageSlownessAmplifier" :                    "§6[Фірмова]§7 Сила Сповільнення Відскоку",
+  "text.autoconfig.simplyskills.option.ranger.signatureRangerDisengageSlowFallDuration" :                     "§6[Фірмова]§7 Тривалість Плавного падіння Відскоку",
+  "text.autoconfig.simplyskills.option.ranger.signatureRangerDisengageSlowFallAmplifier" :                    "§6[Фірмова]§7 Сила Плавного падіння Відскоку",
+  "text.autoconfig.simplyskills.option.ranger.signatureRangerDisengageRecuperateRadius" :                     "§6[Фірмова]§7 Радіус Зцілення Відскоку",
+  "text.autoconfig.simplyskills.option.ranger.signatureRangerDisengageExploitationRadius" :                   "§6[Фірмова]§7 Радіус Аури Відскоку",
+  "text.autoconfig.simplyskills.option.ranger.signatureRangerDisengageExploitationDuration" :                 "§6[Фірмова]§7 Тривалість Аури Відскоку",
+  "text.autoconfig.simplyskills.option.ranger.signatureRangerDisengageMarksmanDuration" :                     "§6[Фірмова]§7 Тривалість Стрільця Відскоку",
+  "text.autoconfig.simplyskills.option.ranger.signatureRangerDisengageMarksmanStacks" :                       "§6[Фірмова]§7 Заряди Стрільця Відскоку",
+  "text.autoconfig.simplyskills.option.ranger.effectRangerElementalArrowsRadius" :                            "§6[Фірмова]§7 Радіус Стихійних стріл",
+  "text.autoconfig.simplyskills.option.ranger.effectRangerElementalArrowsCooldown" :                          "§6[Фірмова]§7 Базова перезарядка Стихійних стріл (у секундах)",
+  "text.autoconfig.simplyskills.option.ranger.effectRangerElementalArrowsDuration" :                          "§6[Фірмова]§7 Тривалість Стихійних стріл",
+  "text.autoconfig.simplyskills.option.ranger.effectRangerElementalArrowsStacks" :                            "§6[Фірмова]§7 Заряди Стихійних стріл",
+  "text.autoconfig.simplyskills.option.ranger.effectRangerElementalArrowsStacksIncreasePerTier" :             "§6[Фірмова]§7 Приріст зарядів Стихійних стріл за рівень",
+  "text.autoconfig.simplyskills.option.ranger.effectRangerElementalArrowsRadiusIncreasePerTier" :             "§6[Фірмова]§7 Приріст радіуса Стихійних стріл за рівень",
+  "text.autoconfig.simplyskills.option.ranger.effectRangerElementalArrowsTargetingRange" :                    "§6[Фірмова]§7 Дальність наведення Стихійних стріл",
+  "text.autoconfig.simplyskills.option.ranger.effectRangerArrowRainRadius" :                                  "§6[Фірмова]§7 Радіус Зливи стріл",
+  "text.autoconfig.simplyskills.option.ranger.effectRangerArrowRainCooldown" :                                "§6[Фірмова]§7 Базова перезарядка Зливи стріл (у секундах)",
+  "text.autoconfig.simplyskills.option.ranger.effectRangerArrowRainDuration" :                                "§6[Фірмова]§7 Тривалість Зливи стріл",
+  "text.autoconfig.simplyskills.option.ranger.effectRangerArrowRainRadiusIncreasePerTier" :                   "§6[Фірмова]§7 Приріст радіуса Зливи стріл за рівень",
+  "text.autoconfig.simplyskills.option.ranger.effectRangerArrowRainArrowDensity" :                            "§6[Фірмова]§7 Щільність Зливи стріл",
+  "text.autoconfig.simplyskills.option.ranger.effectRangerArrowRainVolleys" :                                 "§6[Фірмова]§7 Залпи Зливи стріл",
+  "text.autoconfig.simplyskills.option.ranger.effectRangerArrowRainVolleyIncreasePerTier" :                   "§6[Фірмова]§7 Приріст залпів Зливи стріл за рівень",
+  "text.autoconfig.simplyskills.option.ranger.effectRangerArrowRainRange" :                                   "§6[Фірмова]§7 Дальність Зливи стріл",
+
+  "text.autoconfig.simplyskills.option.rogue.enableRogueSpecialisation" :                                     "Увімкнути спеціалізацію Розбійника",
+  "text.autoconfig.simplyskills.option.rogue.enableRogueSpecialisation.@Tooltip" :                            "Увімкнути/вимкнути можливість відкрити цю спеціалізацію.\nНе блокує спеціалізацію заднім числом, якщо вона вже відкрита.",
+  "text.autoconfig.simplyskills.option.rogue.enableRogueSpecialisation.@PrefixText" :                         "§aЗміна цих значень може спричинити нестабільність або збої гри. Використовуйте на власний ризик.§7",
+
+  "text.autoconfig.simplyskills.option.rogue.passiveRogueBackstabWeaknessDuration" :                          "§a[Пасивна]§7 Тривалість Слабкості Удару у спину",
+  "text.autoconfig.simplyskills.option.rogue.passiveRogueBackstabWeaknessAmplifier" :                         "§a[Пасивна]§7 Сила Слабкості Удару у спину",
+  "text.autoconfig.simplyskills.option.rogue.passiveRogueBackstabStealthChancePerEnemy" :                     "§a[Пасивна]§7 Шанс Непомітності Удару у спину за ослабленого ворога поруч",
+  "text.autoconfig.simplyskills.option.rogue.passiveRogueBackstabStealthDuration" :                           "§a[Пасивна]§7 Тривалість Непомітності Удару у спину",
+  "text.autoconfig.simplyskills.option.rogue.passiveRogueSmokeBombRadius" :                                   "§a[Пасивна]§7 Радіус Димової бомби",
+  "text.autoconfig.simplyskills.option.rogue.passiveRogueSmokeBombChance" :                                   "§a[Пасивна]§7 Шанс Димової бомби",
+  "text.autoconfig.simplyskills.option.rogue.passiveRogueSmokeBombAuraDuration" :                             "§a[Пасивна]§7 Тривалість Аури знерухомлення Димової бомби",
+  "text.autoconfig.simplyskills.option.rogue.passiveRogueSmokeBombBlindnessDuration" :                        "§a[Пасивна]§7 Тривалість Сліпоти Димової бомби",
+  "text.autoconfig.simplyskills.option.rogue.passiveRogueSmokeBombBlindnessAmplifier" :                       "§a[Пасивна]§7 Сила Сліпоти Димової бомби",
+  "text.autoconfig.simplyskills.option.rogue.passiveRogueEvasionMasteryChance" :                              "§a[Пасивна]§7 Шанс Майстерності ухилення",
+  "text.autoconfig.simplyskills.option.rogue.passiveRogueEvasionMasteryChanceIncreasePerTier" :               "§a[Пасивна]§7 Приріст шансу Майстерності ухилення за рівень",
+  "text.autoconfig.simplyskills.option.rogue.passiveRogueEvasionMasterySignatureMultiplier" :                 "§a[Пасивна]§7 Множник шансу фірмової здібності Майстерності ухилення",
+  "text.autoconfig.simplyskills.option.rogue.passiveRogueOpportunisticMasteryPoisonDuration" :                "§a[Пасивна]§7 Тривалість Отруєння Майстерності підступності",
+  "text.autoconfig.simplyskills.option.rogue.passiveRogueOpportunisticMasteryPoisonAmplifier" :               "§a[Пасивна]§7 Сила Отруєння Майстерності підступності",
+  "text.autoconfig.simplyskills.option.rogue.passiveRogueOpportunisticMasteryPoisonDurationIncreasePerTier" : "§a[Пасивна]§7 Приріст тривалості Майстерності підступності за рівень",
+  "text.autoconfig.simplyskills.option.rogue.passiveRogueDeflectionIncreasedChance" :                         "§a[Пасивна]§7 Підвищений шанс Відбиття (%)",
+  "text.autoconfig.simplyskills.option.rogue.passiveRogueRecoveryRegenerationFrequency" :                     "§a[Пасивна]§7 Частота Регенерації Відновлення",
+  "text.autoconfig.simplyskills.option.rogue.passiveRogueRecoveryRegenerationAmplifier" :                     "§a[Пасивна]§7 Сила Регенерації Відновлення",
+  "text.autoconfig.simplyskills.option.rogue.passiveRogueShadowVeilResistanceFrequency" :                     "§a[Пасивна]§7 Частота Стійкості Тіньової завіси",
+  "text.autoconfig.simplyskills.option.rogue.passiveRogueShadowVeilResistanceStacks" :                        "§a[Пасивна]§7 Заряди Стійкості Тіньової завіси",
+  "text.autoconfig.simplyskills.option.rogue.passiveRogueShadowVeilResistanceMaxStacks" :                     "§a[Пасивна]§7 Макс. зарядів Стійкості Тіньової завіси",
+  "text.autoconfig.simplyskills.option.rogue.passiveRogueExploitationDeathMarkDuration" :                     "§a[Пасивна]§7 Тривалість Мітки смерті Експлуатації",
+  "text.autoconfig.simplyskills.option.rogue.passiveRogueExploitationDeathMarkStacks" :                       "§a[Пасивна]§7 Заряди Мітки смерті Експлуатації",
+  "text.autoconfig.simplyskills.option.rogue.passiveRogueFleetfootedSpeedDuration" :                          "§a[Пасивна]§7 Тривалість Швидкості Прудконогого",
+  "text.autoconfig.simplyskills.option.rogue.passiveRogueFleetfootedSpeedStacks" :                            "§a[Пасивна]§7 Заряди Швидкості Прудконогого",
+  "text.autoconfig.simplyskills.option.rogue.passiveRogueFleetfootedSpeedMaxStacks" :                         "§a[Пасивна]§7 Макс. зарядів Швидкості Прудконогого",
+
+
+  "text.autoconfig.simplyskills.option.rogue.signatureRoguePreparationDuration" :                             "§6[Фірмова]§7 Тривалість Підготовки",
+  "text.autoconfig.simplyskills.option.rogue.signatureRoguePreparationCooldown" :                             "§6[Фірмова]§7 Базова перезарядка Підготовки (у секундах)",
+  "text.autoconfig.simplyskills.option.rogue.signatureRoguePreparationSpeedAmplifier" :                       "§6[Фірмова]§7 Сила Швидкості Підготовки",
+  "text.autoconfig.simplyskills.option.rogue.signatureRoguePreparationShadowstrikeRange" :                    "§6[Фірмова]§7 Дальність Тіньового удару Підготовки",
+  "text.autoconfig.simplyskills.option.rogue.signatureRoguePreparationShadowstrikeRadius" :                   "§6[Фірмова]§7 Радіус Тіньового удару Підготовки",
+  "text.autoconfig.simplyskills.option.rogue.signatureRoguePreparationShadowstrikeDamageModifier" :           "§6[Фірмова]§7 Модифікатор шкоди Тіньового удару Підготовки",
+  "text.autoconfig.simplyskills.option.rogue.signatureRogueSiphoningStrikesDuration" :                        "§6[Фірмова]§7 Тривалість Висмоктувальних ударів",
+  "text.autoconfig.simplyskills.option.rogue.signatureRogueSiphoningStrikesCooldown" :                        "§6[Фірмова]§7 Базова перезарядка Висмоктувальних ударів (у секундах)",
+  "text.autoconfig.simplyskills.option.rogue.signatureRogueSiphoningStrikesStacks" :                          "§6[Фірмова]§7 Заряди Висмоктувальних ударів",
+  "text.autoconfig.simplyskills.option.rogue.signatureRogueSiphoningStrikesLeechMultiplier" :                 "§6[Фірмова]§7 Множник крадіжки здоров'я Висмоктувальних ударів",
+  "text.autoconfig.simplyskills.option.rogue.signatureRogueSiphoningStrikesMightyStacks" :                    "§6[Фірмова]§7 Заряди Могутності Висмоктувальних ударів",
+  "text.autoconfig.simplyskills.option.rogue.signatureRogueEvasionDuration" :                                 "§6[Фірмова]§7 Тривалість Ухилення",
+  "text.autoconfig.simplyskills.option.rogue.signatureRogueEvasionCooldown" :                                 "§6[Фірмова]§7 Базова перезарядка Ухилення (у секундах)",
+  "text.autoconfig.simplyskills.option.rogue.signatureRogueFanOfBladesDuration" :                             "§6[Фірмова]§7 Тривалість Віяла клинків",
+  "text.autoconfig.simplyskills.option.rogue.signatureRogueFanOfBladesStacks" :                               "§6[Фірмова]§7 Заряди Віяла клинків",
+  "text.autoconfig.simplyskills.option.rogue.signatureRogueFanOfBladesBaseFrequency" :                        "§6[Фірмова]§7 Частота Віяла клинків",
+  "text.autoconfig.simplyskills.option.rogue.signatureRogueFanOfBladesEnhancedFrequency" :                    "§6[Фірмова]§7 Посилена частота Віяла клинків",
+  "text.autoconfig.simplyskills.option.rogue.signatureRogueFanOfBladesRange" :                                "§6[Фірмова]§7 Дальність Віяла клинків",
+  "text.autoconfig.simplyskills.option.rogue.signatureRogueFanOfBladesRadius" :                               "§6[Фірмова]§7 Радіус Віяла клинків",
+  "text.autoconfig.simplyskills.option.rogue.signatureRogueFanOfBladesDisenchantDuration" :                   "§6[Фірмова]§7 Тривалість Розвіювання чарів Віяла клинків",
+
+  "text.autoconfig.simplyskills.option.spellblade.enableSpellbladeSpecialisation" :                           "Увімкнути спеціалізацію Чароклинка",
+  "text.autoconfig.simplyskills.option.spellblade.enableSpellbladeSpecialisation.@Tooltip" :                  "Увімкнути/вимкнути можливість відкрити цю спеціалізацію.\nНе блокує спеціалізацію заднім числом, якщо вона вже відкрита.",
+  "text.autoconfig.simplyskills.option.spellblade.enableSpellbladeSpecialisation.@PrefixText" :               "§aЗміна цих значень може спричинити нестабільність або збої гри. Використовуйте на власний ризик.§7",
+
+  "text.autoconfig.simplyskills.option.spellblade.passiveSpellbladeSpellweavingChance" :                      "§a[Пасивна]§7 Шанс Плетіння заклять",
+
+  "text.autoconfig.simplyskills.option.spellblade.signatureSpellbladeElementalSurgeDuration" :                "§6[Фірмова]§7 Тривалість Стихійного сплеску",
+  "text.autoconfig.simplyskills.option.spellblade.signatureSpellbladeElementalSurgeCooldown" :                "§6[Фірмова]§7 Базова перезарядка Стихійного сплеску (у секундах)",
+  "text.autoconfig.simplyskills.option.spellblade.signatureSpellbladeElementalSurgeFrequency" :               "§6[Фірмова]§7 Частота Стихійного сплеску",
+  "text.autoconfig.simplyskills.option.spellblade.signatureSpellbladeElementalSurgeRadius" :                  "§6[Фірмова]§7 Радіус Стихійного сплеску",
+  "text.autoconfig.simplyskills.option.spellblade.signatureSpellbladeElementalSurgeChance" :                  "§6[Фірмова]§7 Шанс Стихійного сплеску",
+  "text.autoconfig.simplyskills.option.spellblade.signatureSpellbladeElementalImpactDuration" :               "§6[Фірмова]§7 Тривалість Стихійного натиску",
+  "text.autoconfig.simplyskills.option.spellblade.signatureSpellbladeElementalImpactCooldown" :               "§6[Фірмова]§7 Базова перезарядка Стихійного натиску (у секундах)",
+  "text.autoconfig.simplyskills.option.spellblade.signatureSpellbladeElementalImpactResistanceAmplifier" :    "§6[Фірмова]§7 Сила Стійкості Стихійного натиску",
+  "text.autoconfig.simplyskills.option.spellblade.signatureSpellbladeElementalImpactRadius" :                 "§6[Фірмова]§7 Радіус Стихійного натиску",
+  "text.autoconfig.simplyskills.option.spellblade.signatureSpellbladeElementalImpactVelocity" :               "§6[Фірмова]§7 Швидкість Стихійного натиску",
+  "text.autoconfig.simplyskills.option.spellblade.signatureSpellbladeElementalImpactSlownessDuration" :       "§6[Фірмова]§7 Тривалість Сповільнення Стихійного натиску",
+  "text.autoconfig.simplyskills.option.spellblade.signatureSpellbladeElementalImpactSlownessAmplifier" :      "§6[Фірмова]§7 Сила Сповільнення Стихійного натиску",
+  "text.autoconfig.simplyskills.option.spellblade.signatureSpellbladeElementalImpactChance" :                 "§6[Фірмова]§7 Шанс Стихійного натиску",
+  "text.autoconfig.simplyskills.option.spellblade.signatureSpellbladeSpellweaverChance" :                     "§6[Фірмова]§7 Шанс Ткача заклять",
+  "text.autoconfig.simplyskills.option.spellblade.signatureSpellbladeSpellweaverCooldown" :                   "§6[Фірмова]§7 Базова перезарядка Ткача заклять (у секундах)",
+  "text.autoconfig.simplyskills.option.spellblade.signatureSpellbladeSpellweaverDuration" :                   "§6[Фірмова]§7 Тривалість Ткача заклять",
+  "text.autoconfig.simplyskills.option.spellblade.signatureSpellbladeSpellweaverStacks" :                     "§6[Фірмова]§7 Заряди Ткача заклять",
+  "text.autoconfig.simplyskills.option.spellblade.signatureSpellbladeSpellweaverHasteDuration" :              "§6[Фірмова]§7 Тривалість Квапливості Ткача заклять",
+  "text.autoconfig.simplyskills.option.spellblade.signatureSpellbladeSpellweaverHasteStacks" :                "§6[Фірмова]§7 Заряди Квапливості Ткача заклять",
+  "text.autoconfig.simplyskills.option.spellblade.signatureSpellbladeSpellweaverHasteMaxStacks" :             "§6[Фірмова]§7 Макс. зарядів Квапливості Ткача заклять",
+  "text.autoconfig.simplyskills.option.spellblade.signatureSpellbladeSpellweaverRegenerationDuration" :       "§6[Фірмова]§7 Тривалість Регенерації Ткача заклять",
+  "text.autoconfig.simplyskills.option.spellblade.signatureSpellbladeSpellweaverRegenerationChance" :         "§6[Фірмова]§7 Шанс Регенерації Ткача заклять",
+  "text.autoconfig.simplyskills.option.spellblade.signatureSpellbladeSpellweaverRegenerationStacks" :         "§6[Фірмова]§7 Заряди Регенерації Ткача заклять",
+  "text.autoconfig.simplyskills.option.spellblade.signatureSpellbladeSpellweaverRegenerationMaxStacks" :      "§6[Фірмова]§7 Макс. зарядів Регенерації Ткача заклять",
+
+  "text.autoconfig.simplyskills.option.wizard.enableWizardSpecialisation" :                                   "Увімкнути спеціалізацію Чарівника",
+  "text.autoconfig.simplyskills.option.wizard.enableWizardSpecialisation.@Tooltip" :                          "Увімкнути/вимкнути можливість відкрити цю спеціалізацію.\nНе блокує спеціалізацію заднім числом, якщо вона вже відкрита.",
+  "text.autoconfig.simplyskills.option.wizard.enableWizardSpecialisation.@PrefixText" :                       "§aЗміна цих значень може спричинити нестабільність або збої гри. Використовуйте на власний ризик.§7",
+
+  "text.autoconfig.simplyskills.option.wizard.passiveWizardSpellEchoChance" :                                 "§a[Пасивна]§7 Шанс Відлуння заклять",
+  "text.autoconfig.simplyskills.option.wizard.signatureWizardMeteorShowerRange" :                             "§6[Фірмова]§7 Дальність Метеоритного дощу",
+  "text.autoconfig.simplyskills.option.wizard.signatureWizardMeteorShowerCooldown" :                          "§6[Фірмова]§7 Базова перезарядка Метеоритного дощу (у секундах)",
+  "text.autoconfig.simplyskills.option.wizard.signatureWizardMeteoricWrathDuration" :                         "§6[Фірмова]§7 Тривалість Метеоритного гніву",
+  "text.autoconfig.simplyskills.option.wizard.signatureWizardMeteoricWrathStacks" :                           "§6[Фірмова]§7 Заряди Метеоритного гніву",
+  "text.autoconfig.simplyskills.option.wizard.signatureWizardMeteoricWrathFrequency" :                        "§6[Фірмова]§7 Частота Метеоритного гніву",
+  "text.autoconfig.simplyskills.option.wizard.signatureWizardMeteoricWrathChance" :                           "§6[Фірмова]§7 Шанс Метеоритного гніву",
+  "text.autoconfig.simplyskills.option.wizard.signatureWizardMeteoricWrathRadius" :                           "§6[Фірмова]§7 Радіус Метеоритного гніву",
+  "text.autoconfig.simplyskills.option.wizard.signatureWizardMeteoricWrathRenewalBaseChance" :                "§6[Фірмова]§7 Шанс Оновлення Метеоритного гніву",
+  "text.autoconfig.simplyskills.option.wizard.signatureWizardMeteoricWrathRenewalChanceIncreasePerTier" :     "§6[Фірмова]§7 Приріст шансу Оновлення Метеоритного гніву за рівень",
+  "text.autoconfig.simplyskills.option.wizard.signatureWizardIceCometRange" :                                 "§6[Фірмова]§7 Дальність Крижаної комети",
+  "text.autoconfig.simplyskills.option.wizard.signatureWizardIceCometCooldown" :                              "§6[Фірмова]§7 Базова перезарядка Крижаної комети (у секундах)",
+  "text.autoconfig.simplyskills.option.wizard.signatureWizardIceCometLeapVelocity" :                          "§6[Фірмова]§7 Швидкість Стрибка Крижаної комети",
+  "text.autoconfig.simplyskills.option.wizard.signatureWizardIceCometLeapHeight" :                            "§6[Фірмова]§7 Висота Стрибка Крижаної комети",
+  "text.autoconfig.simplyskills.option.wizard.signatureWizardIceCometLeapSlowfallDuration" :                  "§6[Фірмова]§7 Тривалість Плавного падіння Стрибка Крижаної комети",
+  "text.autoconfig.simplyskills.option.wizard.signatureWizardIceCometVolleyDuration" :                        "§6[Фірмова]§7 Тривалість Залпу Крижаної комети",
+  "text.autoconfig.simplyskills.option.wizard.signatureWizardIceCometVolleyStacks" :                          "§6[Фірмова]§7 Заряди Залпу Крижаної комети",
+  "text.autoconfig.simplyskills.option.wizard.signatureWizardIceCometVolleyFrequency" :                       "§6[Фірмова]§7 Частота Залпу Крижаної комети",
+  "text.autoconfig.simplyskills.option.wizard.signatureWizardIceCometVolleyRange" :                           "§6[Фірмова]§7 Дальність Залпу Крижаної комети",
+  "text.autoconfig.simplyskills.option.wizard.signatureWizardStaticDischargeRange" :                          "§6[Фірмова]§7 Дальність Статичного розряду",
+  "text.autoconfig.simplyskills.option.wizard.signatureWizardStaticDischargeCooldown" :                       "§6[Фірмова]§7 Базова перезарядка Статичного розряду (у секундах)",
+  "text.autoconfig.simplyskills.option.wizard.signatureWizardStaticDischargeBaseLeaps" :                      "§6[Фірмова]§7 Відскоки Статичного розряду",
+  "text.autoconfig.simplyskills.option.wizard.signatureWizardStaticDischargeLeapsPerTier" :                   "§6[Фірмова]§7 Відскоки Статичного розряду за рівень",
+  "text.autoconfig.simplyskills.option.wizard.signatureWizardStaticDischargeBaseSpeedChance" :                "§6[Фірмова]§7 Шанс Швидкості Статичного розряду",
+  "text.autoconfig.simplyskills.option.wizard.signatureWizardStaticDischargeSpeedChancePerTier" :             "§6[Фірмова]§7 Шанс Швидкості Статичного розряду за рівень",
+  "text.autoconfig.simplyskills.option.wizard.signatureWizardStaticDischargeSpeedDuration" :                  "§6[Фірмова]§7 Тривалість Статичного розряду",
+  "text.autoconfig.simplyskills.option.wizard.signatureWizardStaticDischargeSpeedStacks" :                    "§6[Фірмова]§7 Заряди Статичного розряду",
+  "text.autoconfig.simplyskills.option.wizard.signatureWizardStaticDischargeSpeedMaxAmplifier" :              "§6[Фірмова]§7 Макс. сила Статичного розряду",
+  "text.autoconfig.simplyskills.option.wizard.signatureWizardStaticChargeDuration" :                          "§6[Фірмова]§7 Тривалість Статичного заряду",
+  "text.autoconfig.simplyskills.option.wizard.signatureWizardStaticChargeLeapFrequency" :                     "§6[Фірмова]§7 Частота перескакування Статичного заряду",
+  "text.autoconfig.simplyskills.option.wizard.signatureWizardStaticChargeLeapChance" :                        "§6[Фірмова]§7 Шанс перескакування Статичного заряду",
+  "text.autoconfig.simplyskills.option.wizard.signatureWizardStaticChargeWeaknessDuration" :                  "§6[Фірмова]§7 Тривалість Слабкості Статичного заряду",
+  "text.autoconfig.simplyskills.option.wizard.signatureWizardStaticChargeWeaknessAmplifier" :                 "§6[Фірмова]§7 Сила Слабкості Статичного заряду",
+  "text.autoconfig.simplyskills.option.wizard.signatureWizardLightningOrbBuffRadius":                         "§6[Фірмова]§7 Радіус підсилення Сфери блискавки",
+  "text.autoconfig.simplyskills.option.wizard.signatureWizardLightningOrbBuffRadius.@Tooltip":                "Радіус дії підсилення від Сфери блискавки.",
+  "text.autoconfig.simplyskills.option.wizard.signatureWizardLightningOrbBuffFrequency":                      "§6[Фірмова]§7 Частота підсилення Сфери блискавки",
+  "text.autoconfig.simplyskills.option.wizard.signatureWizardLightningOrbBuffFrequency.@Tooltip":             "Частота спрацювання підсилення від Сфери блискавки.",
+  "text.autoconfig.simplyskills.option.wizard.signatureWizardLightningOrbBuffChance":                         "§6[Фірмова]§7 Шанс підсилення Сфери блискавки",
+  "text.autoconfig.simplyskills.option.wizard.signatureWizardLightningOrbBuffChance.@Tooltip":                "Шанс спрацювання підсилення від Сфери блискавки.",
+  "text.autoconfig.simplyskills.option.wizard.signatureWizardArcaneBoltRange" :                               "§6[Фірмова]§7 Дальність Таємного снаряда",
+  "text.autoconfig.simplyskills.option.wizard.signatureWizardArcaneBoltCooldown" :                            "§6[Фірмова]§7 Базова перезарядка Таємного снаряда (у секундах)",
+  "text.autoconfig.simplyskills.option.wizard.signatureWizardLesserArcaneBoltRadius" :                        "§6[Фірмова]§7 Радіус Таємного снаряда",
+  "text.autoconfig.simplyskills.option.wizard.signatureWizardArcaneBoltVolleyDuration" :                      "§6[Фірмова]§7 Тривалість Залпу Таємного снаряда",
+  "text.autoconfig.simplyskills.option.wizard.signatureWizardArcaneBoltVolleyStacks" :                        "§6[Фірмова]§7 Заряди Залпу Таємного снаряда",
+  "text.autoconfig.simplyskills.option.wizard.signatureWizardArcaneBoltVolleyFrequency" :                     "§6[Фірмова]§7 Частота Залпу Таємного снаряда",
+  "text.autoconfig.simplyskills.option.wizard.signatureWizardArcaneBoltVolleyRange" :                         "§6[Фірмова]§7 Дальність Залпу Таємного снаряда",
+
+  "text.autoconfig.simplyskills.option.berserker.enableBerserkerSpecialisation" :                             "Увімкнути спеціалізацію Берсерка",
+  "text.autoconfig.simplyskills.option.berserker.enableBerserkerSpecialisation.@Tooltip" :                    "Увімкнути/вимкнути можливість відкрити цю спеціалізацію.\nНе блокує спеціалізацію заднім числом, якщо вона вже відкрита.",
+  "text.autoconfig.simplyskills.option.berserker.enableBerserkerSpecialisation.@PrefixText" :                 "§aЗміна цих значень може спричинити нестабільність або збої гри. Використовуйте на власний ризик.§7",
+
+  "text.autoconfig.simplyskills.option.berserker.passiveBerserkerSwordMasteryFrequency" :                     "§a[Пасивна]§7 Частота Майстерності меча",
+  "text.autoconfig.simplyskills.option.berserker.passiveBerserkerSwordMasteryBaseSpeedAmplifier" :            "§a[Пасивна]§7 Сила Швидкості Майстерності меча",
+  "text.autoconfig.simplyskills.option.berserker.passiveBerserkerSwordMasterySpeedAmplifierPerTier" :         "§a[Пасивна]§7 Сила Швидкості Майстерності меча за рівень",
+  "text.autoconfig.simplyskills.option.berserker.passiveBerserkerAxeMasteryFrequency" :                       "§a[Пасивна]§7 Частота Майстерності сокири",
+  "text.autoconfig.simplyskills.option.berserker.passiveBerserkerAxeMasteryBaseStrengthAmplifier" :           "§a[Пасивна]§7 Сила Сили Майстерності сокири",
+  "text.autoconfig.simplyskills.option.berserker.passiveBerserkerAxeMasteryStrengthAmplifierPerTier" :        "§a[Пасивна]§7 Сила Сили Майстерності сокири за рівень",
+  "text.autoconfig.simplyskills.option.berserker.passiveBerserkerIgnorePainFrequency" :                       "§a[Пасивна]§7 Частота Нечутливості до болю",
+  "text.autoconfig.simplyskills.option.berserker.passiveBerserkerIgnorePainHealthThreshold" :                 "§a[Пасивна]§7 Поріг здоров'я Нечутливості до болю",
+  "text.autoconfig.simplyskills.option.berserker.passiveBerserkerIgnorePainBaseResistanceAmplifier" :         "§a[Пасивна]§7 Сила Стійкості Нечутливості до болю",
+  "text.autoconfig.simplyskills.option.berserker.passiveBerserkerIgnorePainResistanceAmplifierPerTier" :      "§a[Пасивна]§7 Сила Стійкості Нечутливості до болю за рівень",
+  "text.autoconfig.simplyskills.option.berserker.passiveBerserkerRecklessnessFrequency" :                     "§a[Пасивна]§7 Частота Безрозсудності",
+  "text.autoconfig.simplyskills.option.berserker.passiveBerserkerRecklessnessHealthThreshold" :               "§a[Пасивна]§7 Поріг здоров'я Безрозсудності",
+  "text.autoconfig.simplyskills.option.berserker.passiveBerserkerRecklessnessWeaknessAmplifier" :             "§a[Пасивна]§7 Сила Слабкості Безрозсудності",
+  "text.autoconfig.simplyskills.option.berserker.passiveBerserkerChallengeFrequency" :                        "§a[Пасивна]§7 Частота Виклику",
+  "text.autoconfig.simplyskills.option.berserker.passiveBerserkerChallengeRadius" :                           "§a[Пасивна]§7 Радіус Виклику",
+  "text.autoconfig.simplyskills.option.berserker.passiveBerserkerChallengeMaxAmplifier" :                     "§a[Пасивна]§7 Макс. сила Виклику",
+
+  "text.autoconfig.simplyskills.option.berserker.signatureBerserkerRampageDuration" :                         "§6[Фірмова]§7 Тривалість Нестямності",
+  "text.autoconfig.simplyskills.option.berserker.signatureBerserkerRampageCooldown" :                         "§6[Фірмова]§7 Базова перезарядка Нестямності (у секундах)",
+  "text.autoconfig.simplyskills.option.berserker.signatureBerserkerRampageSubEffectDuration" :                "§6[Фірмова]§7 Тривалість підефекту Нестямності",
+  "text.autoconfig.simplyskills.option.berserker.signatureBerserkerRampageSubEffectMaxAmplifier" :            "§6[Фірмова]§7 Макс. сила підефекту Нестямності",
+  "text.autoconfig.simplyskills.option.berserker.signatureBerserkerBullrushDuration" :                        "§6[Фірмова]§7 Тривалість Бичачого ривка",
+  "text.autoconfig.simplyskills.option.berserker.signatureBerserkerBullrushVelocity" :                        "§6[Фірмова]§7 Швидкість Бичачого ривка",
+  "text.autoconfig.simplyskills.option.berserker.signatureBerserkerBullrushRadius" :                          "§6[Фірмова]§7 Радіус Бичачого ривка",
+  "text.autoconfig.simplyskills.option.berserker.signatureBerserkerBullrushDamageModifier" :                  "§6[Фірмова]§7 Модифікатор шкоди Бичачого ривка",
+  "text.autoconfig.simplyskills.option.berserker.signatureBerserkerBullrushHitFrequency" :                    "§6[Фірмова]§7 Частота ударів Бичачого ривка",
+  "text.autoconfig.simplyskills.option.berserker.signatureBerserkerBullrushImmobilizeDuration" :              "§6[Фірмова]§7 Тривалість Знерухомлення Бичачого ривка",
+  "text.autoconfig.simplyskills.option.berserker.signatureBerserkerBullrushRelentlessExhaustPerStrength" :    "§6[Фірмова]§7 Виснаження за Силу в Бичачому ривку",
+  "text.autoconfig.simplyskills.option.berserker.signatureBerserkerBullrushRelentlessDuration" :              "§6[Фірмова]§7 Тривалість Сили Бичачого ривка",
+  "text.autoconfig.simplyskills.option.berserker.signatureBerserkerBloodthirstyDuration" :                    "§6[Фірмова]§7 Тривалість Кровожерливості",
+  "text.autoconfig.simplyskills.option.berserker.signatureBerserkerBloodthirstyCooldown" :                    "§6[Фірмова]§7 Базова перезарядка Кровожерливості (у секундах)",
+  "text.autoconfig.simplyskills.option.berserker.signatureBerserkerBloodthirstyHealPercent" :                 "§6[Фірмова]§7 Відсоток зцілення Кровожерливості",
+  "text.autoconfig.simplyskills.option.berserker.signatureBerserkerBloodthirstyTirelessChance" :              "§6[Фірмова]§7 Шанс Невтомного в Кровожерливості",
+  "text.autoconfig.simplyskills.option.berserker.signatureBerserkerBloodthirstyTremorChance" :                "§6[Фірмова]§7 Шанс Поштовху землі в Кровожерливості",
+  "text.autoconfig.simplyskills.option.berserker.signatureBerserkerBloodthirstyMightyStacks" :                "§6[Фірмова]§7 Заряди Могутності Кровожерливості",
+  "text.autoconfig.simplyskills.option.berserker.signatureBerserkerBerserkingSacrificeAmount" :               "§6[Фірмова]§7 Обсяг жертви Шаленства",
+  "text.autoconfig.simplyskills.option.berserker.signatureBerserkerBerserkingCooldown" :                      "§6[Фірмова]§7 Базова перезарядка Шаленства (у секундах)",
+  "text.autoconfig.simplyskills.option.berserker.signatureBerserkerBerserkingSecondsPerSacrifice" :           "§6[Фірмова]§7 Секунд Шаленства за одиницю жертви",
+  "text.autoconfig.simplyskills.option.berserker.signatureBerserkerBerserkingSubEffectDuration" :             "§6[Фірмова]§7 Тривалість підефекту Шаленства",
+  "text.autoconfig.simplyskills.option.berserker.signatureBerserkerBerserkingSubEffectMaxAmplifier" :         "§6[Фірмова]§7 Макс. сила підефекту Шаленства",
+  "text.autoconfig.simplyskills.option.berserker.signatureBerserkerLeapSlamDuration" :                        "§6[Фірмова]§7 Тривалість Стрибкового удару",
+  "text.autoconfig.simplyskills.option.berserker.signatureBerserkerLeapSlamRadius" :                          "§6[Фірмова]§7 Радіус Стрибкового удару",
+  "text.autoconfig.simplyskills.option.berserker.signatureBerserkerLeapSlamVelocity" :                        "§6[Фірмова]§7 Швидкість Стрибкового удару",
+  "text.autoconfig.simplyskills.option.berserker.signatureBerserkerLeapSlamHeight" :                          "§6[Фірмова]§7 Висота Стрибкового удару",
+  "text.autoconfig.simplyskills.option.berserker.signatureBerserkerLeapSlamDescentVelocity" :                 "§6[Фірмова]§7 Швидкість падіння Стрибкового удару",
+  "text.autoconfig.simplyskills.option.berserker.signatureBerserkerLeapSlamDamageModifier" :                  "§6[Фірмова]§7 Модифікатор шкоди Стрибкового удару",
+  "text.autoconfig.simplyskills.option.berserker.signatureBerserkerLeapSlamImmobilizeDuration" :              "§6[Фірмова]§7 Тривалість Знерухомлення Стрибкового удару",
+
+  "text.autoconfig.simplyskills.option.crusader.enableCrusaderSpecialisation" :                               "Увімкнути спеціалізацію Хрестоносця",
+  "text.autoconfig.simplyskills.option.crusader.enableCrusaderSpecialisation.@Tooltip" :                      "Увімкнути/вимкнути можливість відкрити цю спеціалізацію.\nНе блокує спеціалізацію заднім числом, якщо вона вже відкрита.",
+  "text.autoconfig.simplyskills.option.crusader.enableCrusaderSpecialisation.@PrefixText" :                   "§aЗміна цих значень може спричинити нестабільність або збої гри. Використовуйте на власний ризик.§7",
+
+  "text.autoconfig.simplyskills.option.crusader.passiveCrusaderRetributionChance" :                           "§a[Пасивна]§7 Шанс Відплати",
+  "text.autoconfig.simplyskills.option.crusader.passiveCrusaderExhaustiveRecoveryChance" :                    "§a[Пасивна]§7 Шанс Виснажливого відновлення",
+  "text.autoconfig.simplyskills.option.crusader.passiveCrusaderExhaustiveRecoveryExhaustionStacks" :          "§a[Пасивна]§7 Заряди Виснаження Виснажливого відновлення",
+  "text.autoconfig.simplyskills.option.crusader.passiveCrusaderAegisFrequency" :                              "§a[Пасивна]§7 Частота Егіди",
+  "text.autoconfig.simplyskills.option.crusader.passiveCrusaderAegisStacksRemoved" :                          "§a[Пасивна]§7 Зняті заряди Егіди",
+
+  "text.autoconfig.simplyskills.option.crusader.signatureCrusaderHeavensmithsCallRange" :                     "§6[Фірмова]§7 Дальність Поклику Небесного Коваля",
+  "text.autoconfig.simplyskills.option.crusader.signatureCrusaderHeavensmithsCallDADuration" :                "§6[Фірмова]§7 Тривалість БВ Поклику Небесного Коваля",
+  "text.autoconfig.simplyskills.option.crusader.signatureCrusaderHeavensmithsCallTauntMarkDuration" :         "§6[Фірмова]§7 Тривалість Провокації та Мітки смерті Поклику Небесного Коваля",
+  "text.autoconfig.simplyskills.option.crusader.signatureCrusaderHeavensmithsCallDAFrequency" :               "§6[Фірмова]§7 Частота БВ Поклику Небесного Коваля",
+  "text.autoconfig.simplyskills.option.crusader.signatureCrusaderHeavensmithsCallDAChance" :                  "§6[Фірмова]§7 Шанс БВ Поклику Небесного Коваля",
+  "text.autoconfig.simplyskills.option.crusader.signatureCrusaderHeavensmithsCallDARadius" :                  "§6[Фірмова]§7 Радіус БВ Поклику Небесного Коваля",
+  "text.autoconfig.simplyskills.option.crusader.signatureCrusaderHeavensmithsCallDAExhaustStacks" :           "§6[Фірмова]§7 Зняті заряди Виснаження від БВ Поклику Небесного Коваля",
+  "text.autoconfig.simplyskills.option.crusader.signatureCrusaderHeavensmithsCallDAMightDuration" :           "§6[Фірмова]§7 Тривалість Могутності від БВ Поклику Небесного Коваля",
+  "text.autoconfig.simplyskills.option.crusader.signatureCrusaderHeavensmithsCallDAMightStacksMax" :          "§6[Фірмова]§7 Макс. зарядів Могутності від БВ Поклику Небесного Коваля",
+  "text.autoconfig.simplyskills.option.crusader.signatureCrusaderHeavensmithsCallCooldown" :                  "§6[Фірмова]§7 Перезарядка Поклику Небесного Коваля",
+  "text.autoconfig.simplyskills.option.crusader.signatureCrusaderSacredOnslaughtDashDuration" :               "§6[Фірмова]§7 Тривалість ривка Священного натиску",
+  "text.autoconfig.simplyskills.option.crusader.signatureCrusaderSacredOnslaughtDPDuration" :                 "§6[Фірмова]§7 Тривалість БЗ Священного натиску",
+  "text.autoconfig.simplyskills.option.crusader.signatureCrusaderSacredOnslaughtVelocity" :                   "§6[Фірмова]§7 Швидкість Священного натиску",
+  "text.autoconfig.simplyskills.option.crusader.signatureCrusaderSacredOnslaughtRadius" :                     "§6[Фірмова]§7 Радіус Священного натиску",
+  "text.autoconfig.simplyskills.option.crusader.signatureCrusaderSacredOnslaughtDMGMultiplier" :              "§6[Фірмова]§7 Множник шкоди Священного натиску",
+  "text.autoconfig.simplyskills.option.crusader.signatureCrusaderSacredOnslaughtStunDuration" :               "§6[Фірмова]§7 Тривалість оглушення Священного натиску",
+  "text.autoconfig.simplyskills.option.crusader.signatureCrusaderSacredOnslaughtCooldown" :                   "§6[Фірмова]§7 Перезарядка Священного натиску",
+  "text.autoconfig.simplyskills.option.crusader.signatureCrusaderConsecrationDuration" :                      "§6[Фірмова]§7 Тривалість Освячення",
+  "text.autoconfig.simplyskills.option.crusader.signatureCrusaderConsecrationExtendDuration" :                "§6[Фірмова]§7 Подовження тривалості Освячення",
+  "text.autoconfig.simplyskills.option.crusader.signatureCrusaderConsecrationRadius" :                        "§6[Фірмова]§7 Радіус Освячення",
+  "text.autoconfig.simplyskills.option.crusader.signatureCrusaderConsecrationDMGMultiplier" :                 "§6[Фірмова]§7 Множник шкоди Освячення",
+  "text.autoconfig.simplyskills.option.crusader.signatureCrusaderConsecrationHitFrequency" :                  "§6[Фірмова]§7 Частота Освячення",
+  "text.autoconfig.simplyskills.option.crusader.signatureCrusaderConsecrationMightStacks" :                   "§6[Фірмова]§7 Заряди Могутності Освячення",
+  "text.autoconfig.simplyskills.option.crusader.signatureCrusaderConsecrationMightStacksMax" :                "§6[Фірмова]§7 Макс. зарядів Могутності Освячення",
+  "text.autoconfig.simplyskills.option.crusader.signatureCrusaderConsecrationSpellforgedStacks" :             "§6[Фірмова]§7 Заряди Загартованого магією Освячення",
+  "text.autoconfig.simplyskills.option.crusader.signatureCrusaderConsecrationSpellforgedStacksMax" :          "§6[Фірмова]§7 Макс. зарядів Загартованого магією Освячення",
+  "text.autoconfig.simplyskills.option.crusader.signatureCrusaderConsecrationTauntDuration" :                 "§6[Фірмова]§7 Тривалість Провокації Освячення",
+  "text.autoconfig.simplyskills.option.crusader.signatureCrusaderConsecrationCooldown" :                      "§6[Фірмова]§7 Перезарядка Освячення",
+
+  "text.autoconfig.simplyskills.option.cleric.enableClericSpecialisation" :                                   "Увімкнути спеціалізацію Клірика",
+  "text.autoconfig.simplyskills.option.cleric.enableClericSpecialisation.@Tooltip" :                          "Увімкнути/вимкнути можливість відкрити цю спеціалізацію.\nНе блокує спеціалізацію заднім числом, якщо вона вже відкрита.",
+  "text.autoconfig.simplyskills.option.cleric.enableClericSpecialisation.@PrefixText" :                       "§aЗміна цих значень може спричинити нестабільність або збої гри. Використовуйте на власний ризик.§7",
+
+  "text.autoconfig.simplyskills.option.cleric.signatureClericDivineInterventionCooldown" :                    "§6[Фірмова]§7 Перезарядка Божественного втручання (у секундах)",
+  "text.autoconfig.simplyskills.option.cleric.signatureClericSacredOrbCooldown" :                             "§6[Фірмова]§7 Перезарядка Священної сфери (у секундах)",
+  "text.autoconfig.simplyskills.option.cleric.signatureClericAnointWeaponCooldown" :                          "§6[Фірмова]§7 Перезарядка Помазання зброї (у секундах)",
+
+  "text.autoconfig.simplyskills.option.necromancer.enableNecromancerSpecialisation" :                         "Увімкнути спеціалізацію Некроманта",
+  "text.autoconfig.simplyskills.option.necromancer.enableNecromancerSpecialisation.@Tooltip" :                "Увімкнути/вимкнути можливість відкрити цю спеціалізацію.\nНе блокує спеціалізацію заднім числом, якщо вона вже відкрита.",
+  "text.autoconfig.simplyskills.option.necromancer.enableNecromancerSpecialisation.@PrefixText" :             "§aЗміна цих значень може спричинити нестабільність або збої гри. Використовуйте на власний ризик.§7",
+
+  "text.autoconfig.simplyskills.option.necromancer.signatureNecromancerSummoningRitualCooldown" :             "§6[Фірмова]§7 Перезарядка Ритуалу прикликання (у секундах)",
+
+  "text.autoconfig.simplyskills.option.misc.promWarriorsDevotionAttackMulti" :                         "Множник шкоди атаки Хватки титана",
+  "text.autoconfig.simplyskills.option.misc.promWarriorsDevotionAttackMulti.@Tooltip" :                "Атрибут generic_attack_damage множиться на це число.\n1.0 = +100%",
+  "text.autoconfig.simplyskills.option.misc.promWarriorsDevotionAttackMulti.@PrefixText" :             "§aКонфігурація сумісності з Prominence§7",
+
+  "text.autoconfig.simplyskills.option.misc.promWarriorsDevotionAttackSpeedMulti" :             "Множник швидкості атаки Хватки титана",
+  "text.autoconfig.simplyskills.option.misc.promWarriorsDevotionAttackSpeedMulti.@Tooltip" :                "Атрибут generic_attack_speed множиться на це число зі знаком мінус.\n0.9 = -90% ПРИМІТКА: перевищення 0.9, схоже, ламає атаки Better Combat.",
+  "text.autoconfig.simplyskills.option.misc.promSkellaksCallPhysDmgMulti" :                           "Множник фізичної шкоди Поклику С'келлака",
+  "text.autoconfig.simplyskills.option.misc.promSkellaksCallPhysDmgMulti.@Tooltip" :            "Частка атрибута generic_attack_damage, що використовується як фізична шкода для Поклику С'келлака.\nОкрім цього параметра, здібність також завдає фіксованої шкоди вогняною магією.",
+  "text.autoconfig.simplyskills.option.misc.promCorruptionMax" :                           "Максимум Скверни",
+  "text.autoconfig.simplyskills.option.misc.promCorruptionMax.@Tooltip" :            "Максимальний рівень Скверни, від якого здібності отримують бонуси. Будь-яка Скверна вище цього рівня не даватиме додаткових переваг.",
+  "text.autoconfig.simplyskills.option.misc.promCorruptionMulti" :                           "Множник Скверни",
+  "text.autoconfig.simplyskills.option.misc.promCorruptionMulti.@Tooltip" :            "Зменшення цього множника зменшить бонуси, які здібності отримують від рівня Скверни.",
+
+  "text.skills.berserker_category.title":                                                                     "§7§bСпеціалізація Берсерка§7",
+  "text.skills.wizard_category.title":                                                                        "§7§bСпеціалізація Чарівника§7",
+  "text.skills.spellblade_category.title":                                                                    "§7§bСпеціалізація Чароклинка§7",
+  "text.skills.cleric_category.title":                                                                        "§7§bСпеціалізація Клірика§7",
+  "text.skills.crusader_category.title":                                                                      "§7§bСпеціалізація Хрестоносця§7",
+  "text.skills.ranger_category.title":                                                                        "§7§bСпеціалізація Слідопита§7",
+  "text.skills.rogue_category.title":                                                                         "§7§bСпеціалізація Розбійника§7",
+  "text.skills.necromancer_category.title":                                                                   "§7§bСпеціалізація Некроманта§7",
+  "text.skills.base_category.title":                                                                          "§7§aДерево навичок§7",
+  "text.skills.ascendancy_category.title":                                                                    "§7§6Дерево піднесення§7",
+  
+  "text.category.tree.title":                                                                                 "simply skills",
+  "text.skills.pathWayfarer.title":                                                                           "Шлях §bМандрівника",
+  "text.skills.pathWayfarer.description":                                                                     "§a+10% §f[+]§7 Швидкість руху",
+
+  "text.skills.initiate.title":                                                                               "Шлях §bПослушника§7",
+  "text.skills.initiate.description":                                                                         "§a+1§7 До всіх шкіл магії",
+
+  "text.skills.warrior.title":                                                                                "Шлях §bВоїна§7",
+  "text.skills.warrior.description":                                                                          "§a+10%§f [+] §7Шкода в ближньому бою",
+
+  "text.skills.spell_fire_damage_additive+1%.title":                                                          "§a+3%§f [+] §7Шкода вогняних заклять",
+  "text.skills.spell_fire_damage_multi+1%.title":                                                             "§a+5%§f [+] §7Шкода вогняних заклять",
+  "text.skills.spell_arcane_damage_additive+1%.title":                                                        "§a+3%§f [+] §7Шкода таємних заклять",
+  "text.skills.spell_arcane_damage_multi+1%.title":"§a+5%§f [+] §7Шкода таємних заклять",
+  "text.skills.spell_frost_damage_additive+1%.title":"§a+3% §f[+] §7Шкода крижаних заклять",
+  "text.skills.spell_frost_damage_multi+1%.title":"§a+5% §f[+] §7Шкода крижаних заклять",
+  "text.skills.spell_healing_power_additive+1%.title":"§a+3% §f[+] §7Сила лікування",
+  "text.skills.spell_healing_power_multi+1%.title":"§a+5% §f[+] §7Сила лікування",
+  "text.skills.spell_lightning_damage_additive+1%.title":"§a+3%§f [+] §7Шкода заклять блискавки",
+  "text.skills.spell_lightning_damage_multi+1%.title":"§a+5% §f[+] §7Шкода заклять блискавки",
+  "text.skills.spell_soul_damage_additive+1%.title":"§a+3% §f[+] §7Шкода заклять душ",
+  "text.skills.spell_soul_damage_multi+1%.title":"§a+5% §f[+] §7Шкода заклять душ",
+  "text.skills.spell_crit_damage_additive+1%.title":"§a+3% §f[+] §7Критична шкода заклять",
+  "text.skills.spell_crit_damage_multi+1%.title":"§a+5%§f [+] §7Критична шкода заклять",
+  "text.skills.spell_crit_chance_additive+1%.title":"§a+1% §f[+] §7Шанс критичного закляття",
+  "text.skills.spell_crit_chance_multi+1%.title":"§a+2% §f[+] §7Шанс критичного закляття",
+  "text.skills.spell_haste_additive+1%.title":"§a+3% §f[+] §7Прискорення заклять",
+  "text.skills.spell_haste_multi+1%.title":"§a+5% §f[+] §7Прискорення заклять",
+  "text.skills.health+2.title":"§a+10% §f[+] §7Макс. здоров'я",
+  "text.skills.resistance+1%.title":"§a+3% §f[+] §7Стійкість",
+  "text.skills.resistance_multi+2%.title":"§a+5% §f[+] §7Стійкість",
+  "text.skills.melee_damage+1%.title":"§a+2% §f[+] §7Шкода в ближньому бою",
+  "text.skills.melee_damage_multi+2%.title":"§a+3% §f[+] §7Шкода в ближньому бою",
+  "text.skills.ranged_damage+1%.title":"§a+3% §f[+] §7Шкода в дальньому бою",
+  "text.skills.ranged_damage_multi+2%.title":"§a+5% §f[+] §7Шкода в дальньому бою",
+  "text.skills.attack_speed+1%.title":"§a+2% §f[+] §7Швидкість атаки",
+  "text.skills.attack_speed_multi+2%.title":"§a+3% §f[+] §7Швидкість атаки",
+  "text.skills.movement_speed+1%.title":"§a+2% §f[+] §7Швидкість руху",
+  "text.skills.movement_speed_multi+1.5%.title":"§a+3% §f[+] §7Швидкість руху",
+  "text.skills.luck+0.25.title":"§a+0.25 §7Удача",
+  "text.skills.stamina+5%.title":"§a+3% §f[+] §7Витривалість",
+  "text.skills.stamina_multi+7%.title":"§a+5% §f[+] §7Витривалість",
+  "text.skills.healing+1%.title":"§a+1% §7Зцілення [ЗАСТАРІЛО]",
+  "text.skills.jump+1%.title":"§a+3% §f[+] §7Висота стрибка",
+  "text.skills.jump_multi+2%.title":"§a+5%§f [+] §7Висота стрибка",
+  "text.skills.spell_power_additive.title":"§a+3%§f [+] §7Уся шкода заклять",
+
+  "text.skills.spell_fire_damage_additive+0.8%.title": "§a+0.8%§f [+] §7Шкода вогняних заклять",
+  "text.skills.spell_arcane_damage_additive+0.8%.title" : "§a+0.8%§f [+] §7Шкода таємних заклять",
+  "text.skills.spell_frost_damage_additive+0.8%.title": "§a+0.8%§f [+] §7Шкода крижаних заклять",
+  "text.skills.spell_healing_power_additive+0.8%.title": "§a+0.8%§f [+] §7Сила лікування",
+  "text.skills.spell_lightning_damage_additive+0.8%.title": "§a+0.8%§f [+] §7Шкода заклять блискавки",
+  "text.skills.spell_soul_damage_additive+0.8%.title": "§a+0.8%§f [+] §7Шкода заклять душ",
+  "text.skills.spell_crit_damage_additive+0.5%.title": "§a+0.5%§f [+] §7Критична шкода заклять",
+  "text.skills.spell_crit_chance_additive+0.1%.title": "§a+0.1%§f [+] §7Шанс критичного закляття",
+  "text.skills.spell_haste_additive+0.5%.title": "§a+0.5%§f [+] §7Прискорення заклять",
+  "text.skills.spell_power_additive+0.5%.title": "§a+0.5%§f [+] §7Уся шкода заклять",
+  "text.skills.health+0.5%.title": "§a+0.5%§f [+] §7Макс. здоров'я",
+  "text.skills.resistance+0.5%.title": "§a+0.5%§f [+] §7Стійкість",
+  "text.skills.melee_damage+0.5%.title": "§a+0.5%§f [+] §7Шкода в ближньому бою",
+  "text.skills.ranged_damage+0.5%.title": "§a+0.5%§f [+] §7Шкода в дальньому бою",
+  "text.skills.attack_speed+0.3%.title": "§a+0.3%§f [+] §7Швидкість атаки",
+  "text.skills.movement_speed+0.2%.title": "§a+0.2%§f [+] §7Швидкість руху",
+  "text.skills.stamina+0.5%.title": "§a+0.5%§f [+] §7Витривалість",
+  "text.skills.jump+0.2%.title": "§a+0.2%§f [+] §7Висота стрибка",
+
+  "text.skills.hardy.title":"§7§a[Загартований]§7\nОтримуючи шкоду, ви отримуєте Регенерацію на тривалість, рівну отриманій шкоді.",
+  "text.skills.initiateSlowfall.title":"§7§a[Вроджене плавне падіння]§7",
+  "text.skills.initiateSlowfall.description":"§7Під час падіння з великої висоти ви отримуєте Плавне падіння.",
+
+  "text.skills.fervour.title":"§7§a[Завзяття]§7",
+  "text.skills.fervour.description":"§7Смертельний удар надає вам Квапливість на короткий час.",
+
+  "text.skills.wayfarerStealth.title":"§7§a[Непомітність]§7",
+  "text.skills.wayfarerStealth.description":"§7Надає Непомітність, коли ви присідаєте.\n\nВи не можете увійти в Непомітність, якщо стали ціллю мобів або гравців поруч.\n\n§f(Непомітність)§7 змушує вас злитися з тінями та повністю ховає від монстрів. Завдання або отримання шкоди знімає Непомітність.",
+  
+  "text.skills.wayfarerSneak.title":"§7§a[Підкрадання]§7",
+  "text.skills.wayfarerSneak.description":"§7Надає Швидкість під час присідання. Присідання під дією Непомітності поступово додає заряди Могутності.\n\n§f(Могутність)§7 надає §a+10% §f[x]§7 до шкоди атаки за заряд.",
+  
+  "text.skills.wayfarerReflexive.title":"§7§a[Рефлекс]§7",
+  "text.skills.wayfarerReflexive.description":"§7Коли вашу Непомітність примусово переривають, ви маєте шанс активувати пасивну навичку Розбійника «Майстерність ухилення» як фірмову здібність.\n\nКоли Непомітність переривається вашою атакою, ви отримуєте Могутність і Влучну стрільбу.\n\n§f(Влучна стрільба)§7 надає §a+10% §f[x]§7 до шкоди в дальньому бою за заряд.\n\n§f(Могутність)§7 надає §a+10% §f[x]§7 до шкоди атаки за заряд.",
+  
+  "text.skills.wayfarerUnseen.title":"§7§a[Непомічений]§7",
+  "text.skills.wayfarerUnseen.description":"§7Під час заряджання арбалета ви отримуєте короткочасну Непомітність.\nЯкщо ви вже маєте Непомітність, натомість отримуєте Влучну стрільбу.\n\n§f(Влучна стрільба)§7 надає §a+10% §f[x]§7 до шкоди в дальньому бою за заряд.",
+  
+  "text.skills.wayfarerGuarding.title":"§7§a[Варта]§7",
+  "text.skills.wayfarerGuarding.description":"§7Поки ви тримаєте арбалет у другорядній руці, ви періодично отримуєте Бар'єр.\n\n§f(Бар'єр)§7 Повністю поглинає наступну отриману шкоду.",
+  
+  "text.skills.wayfarerQuickfire.title":"§7§a[Швидкий вогонь]§7",
+  "text.skills.wayfarerQuickfire.description":"§7Швидка послідовна стрільба повністю натягнутими стрілами з лука надає заряди Влучної стрільби.\n\n§f(Влучна стрільба)§7 надає §a+10% §f[x]§7 до шкоди в дальньому бою за заряд.",
+  
+  "text.skills.initiateNullification.title":"§7§a[Нейтралізація]§7",
+  "text.skills.initiateNullification.description":"§7Періодично знімає підсилення з ворогів поруч.",
+  
+  "text.skills.initiateGambit.title":"§7§a[Гамбіт]",
+  "text.skills.initiateGambit.description":"§7Ваша шкода заклять зменшується на §c25% §f[x]§7, але критична шкода заклять збільшується на §a+75% §f[x]§7.",
+  
+  "text.skills.initiateEmpower.title":"§7§a[Підсилення]§7",
+  "text.skills.initiateEmpower.description":"§7Шанс під час накладання закляття отримати заряд Налаштування.\n\n§f(Налаштування)§7 Збільшує шкоду заклять певної школи магії на §a+2% §f[x]§7 за заряд.",
+  
+  "text.skills.initiateAttuned.title":"§7§a[Налаштований]§7",
+  "text.skills.initiateAttuned.description":"§7Коли ви маєте 5 або більше зарядів Налаштування, вони періодично перетворюються на заряди Влучності.\n\n§f(Влучність)§7 Збільшує критичну шкоду та шанс критичного закляття на §a+2% §f[x]§7 за заряд.",
+  
+  "text.skills.initiateLightningRod.title":"§7§a[Громовідвід]§7",
+  "text.skills.initiateLightningRod.description":"§7Перебуваючи під дією Шоку душ, ви періодично випускаєте електричний розряд, завдаючи шкоди та накладаючи Слабкість на ворогів поруч.\n\nПід час грози ви періодично отримуєте заряди Налаштування блискавки.\n\n§f(Налаштування блискавки)§7 Збільшує шкоду заклять блискавки на §a+2% §f[x]§7 за заряд.",
+  
+  "text.skills.initiateEldritchEnfeeblement.title":"§7§a[Потойбічне ослаблення]§7",
+  "text.skills.initiateEldritchEnfeeblement.description":"§7Ваша шкода заклять збільшується на §a+5% §f[x]§7, але швидкість руху зменшується на §c10% §f[x]§7.\n\nВи отримуєте шанс, рівний вашому шансу критичного закляття, відновити здоров'я під час накладання закляття.\nОбсяг відновлення залежить від вашої критичної шкоди заклять.",
+  
+  "text.skills.initiateHasty.title":"§7§a[Поквапливий]§7",
+  "text.skills.initiateHasty.description":"§7Ваша швидкість руху збільшується на §a+15% §f[x]§7, але отримуючи шкоду, ви §cзазнаєте Сповільнення§7.",
+  
+  "text.skills.initiatePerilousPrecision.title":"§7§a[Небезпечна точність]§7",
+  "text.skills.initiatePerilousPrecision.description":"§7Ваш шанс критичного закляття збільшується на §a+5% §f[x]§7, але макс. здоров'я зменшується на §c15% §f[x]§7.\n\nПід час накладання закляття ви маєте 50% шанс отримати Бар'єр, що накопичується.\nЦей шанс зменшується на відсоток, рівний вашому макс. здоров'ю.",
+  
+  "text.skills.cleric.title":"§7§a[Клірик]§7",
+  "text.skills.cleric.description":"§7Періодично очищає союзників поруч від негативних ефектів.",
+  
+  "text.skills.cleansing.title":"§7§a[Очищення]§7",
+  "text.skills.cleansing.description":"§7Періодично очищає вас від негативних ефектів.",
+
+  "text.skills.rangerReveal.title":"§7§a[Викриття]§7",
+  "text.skills.rangerReveal.description":"§7Періодично викриває непомітних ворогів поруч.",
+
+  "text.skills.rangerTamer.title":"§7§a[Приборкувач]§7",
+  "text.skills.rangerTamer.description":"§7Коли ваші улюбленці поруч із вами, вони отримують Регенерацію та Стійкість.",
+
+  "text.skills.rangerBonded.title":"§7§a[Спорідненість]§7",
+  "text.skills.rangerBonded.description":"§7Коли ваші улюбленці поруч і здоровіші за вас, вони діляться з вами своїм здоров'ям. Спрацьовує лише якщо в улюбленця понад 30% ОЗ.",
+
+  "text.skills.rangerTrained.title":"§7§a[Натренований]§7",
+  "text.skills.rangerTrained.description":"§7Коли ваші улюбленці поруч і мають щонайменше 70% ОЗ, вони отримують Силу та Швидкість.",
+
+  "text.skills.rangerIncognito.title":"§7§a[Інкогніто]§7",
+  "text.skills.rangerIncognito.description":"§7Коли ваші улюбленці поруч і ви отримуєте Непомітність, вони отримують Невидимість.",
+
+  "text.skills.rogueBackstab.title":"§7§a[Удар у спину]§7",
+  "text.skills.rogueBackstab.description":"§7Атака ворогів зі спини накладає на них Слабкість.\nТакож, перебуваючи поруч з ослабленими ворогами, ви маєте шанс отримати Непомітність на короткий час.",
+
+  "text.skills.warriorHeavyArmorMastery.title":"§7§a[Майстерність важкої броні]§7",
+  "text.skills.warriorHeavyArmorMastery.description":"§7Коли ваш показник броні перевищує 15, ви маєте шанс отримати Силу при отриманні удару.",
+
+  "text.skills.warriorMediumArmorMastery.title":"§7§a[Майстерність середньої броні]§7",
+  "text.skills.warriorMediumArmorMastery.description":"§7Коли ваш показник броні нижчий за 15, ви маєте шанс отримати Поглинання при отриманні удару.",
+
+  "text.skills.warriorSpellbreaker.title":"§7§a[Руйнівник заклять]§7",
+  "text.skills.warriorSpellbreaker.description":"§7Отримуючи шкоду, ви маєте шанс отримати Руйнування заклять на короткий час.\n\nКрім того, ваші удари в ближньому бою мають шанс надати вам Шалений спис на короткий час.\n\n§f(Руйнування заклять)§7 підриває ворожі снаряди заклять, коли вони наближаються до вас.\n\n§f(Шалений спис)§7 періодично кидає предмет із вашої руки у ворогів поруч.",
+
+  "text.skills.warriorGoliath.title":"§7§a[Голіаф]§7",
+  "text.skills.warriorGoliath.description":"§7Під час падіння з великої висоти ви отримуєте Струс землі.\n\n§f(Струс землі)§7 завдає шкоди та відкидає ворогів навколо під час приземлення. Шкода залежить від вашого показника броні.",
+
+  "text.skills.warriorHeavyWeight.title":"§7§a[Важка вага]§7",
+  "text.skills.warriorHeavyWeight.description":"§7Ефекти Струсу землі посилюються: що довше ви перебуваєте в повітрі, то більшу шкоду вони завдають.",
+  
+  "text.skills.warriorBound.title":"§7§a[Підскок]§7",
+  "text.skills.warriorBound.description":"§7Після активації Струсу землі ви отримуєте Стрибучість і Шалений спис на короткий час.\n\n§f(Шалений спис)§7 періодично кидає предмет із вашої руки у ворогів поруч.",
+
+  "text.skills.warriorDeathDefy.title":"§7§a[Подолання смерті]§7",
+  "text.skills.warriorDeathDefy.description":"§7За низького рівня ОЗ ви отримуєте Регенерацію та Виснаження відповідно до відсотка здоров'я, що залишилося.\n\n§f(Виснаження)§7 зменшує шкоду в ближньому бою, швидкість руху та швидкість атаки на §c1% §f[x]§7 за заряд.\n\nВи втрачаєте кілька зарядів Виснаження щосекунди залежно від вашої Витривалості.",
+
+  "text.skills.warriorFrenzy.title":"§7§a[Несамовитість]§7",
+  "text.skills.warriorFrenzy.description":"§7Збільшує шкоду в ближньому бою на 35%, але кожне влучання по ворогу накладає на вас заряд Виснаження.\n\n§f(Виснаження)§7 зменшує шкоду в ближньому бою, швидкість руху та швидкість атаки на §c1% §f[x]§7 за заряд.\n\nВи втрачаєте кілька зарядів Виснаження щосекунди залежно від вашої Витривалості.",
+
+  "text.skills.warriorCarnage.title":"§7§a[Різанина]§7",
+  "text.skills.warriorCarnage.description":"§7Маючи 75 або більше зарядів Люті чи Виснаження, ви отримуєте Приріст здоров'я та Ауру знерухомлення.\n\n§f(Аура знерухомлення)§7 періодично накладає Знерухомлення на ворогів поруч.\n\n§f(Знерухомлення)§7 сильно сповільнює жертву та завдає їй шкоди при спробі рухатися.",
+
+  "text.skills.warriorTwinstrike.title":"§7§a[Подвійний удар]§7",
+  "text.skills.warriorTwinstrike.description":"§7Ваші атаки в ближньому бою мають шанс завдати удару двічі.\nЦей шанс подвоюється під дією Приросту здоров'я.",
+
+  "text.skills.warriorSwordfall.title":"§7§a[Мечепад]§7",
+  "text.skills.warriorSwordfall.description":"§7Ваші атаки в ближньому бою мають шанс викликати з неба меч, який завдає шкоди цілі та всім ворогам поруч.\n\nЦей шанс подвоюється під дією Могутності.",
+
+  "text.skills.berserkerpath.title":"Шлях §bБерсерка§7",
+  "text.skills.berserkerpath.description":"\n§7§a[Безрозсудність]§7\nКоли ваше ОЗ перевищує 70%, на вас періодично накладається Слабкість.\n\nТакож, завдаючи або отримуючи шкоду, ви отримуєте заряд Люті.\n\n§f(Лють)§7 надає §a+0.5% §f[x]§7 до шкоди в ближньому бою, швидкості атаки та отримуваної шкоди за заряд, максимум до 100 зарядів.\nКоли у вас понад 25 зарядів Люті, ви швидко втрачаєте заряди Виснаження.§7\n\nУтримуйте §f[SHIFT] §7для детальнішої інформації:",
+  "text.skills.berserkerpath.extra_description":"\n§7§bБерсерком§7 керує невгамовна жага руйнування та повна зневага до власної безпеки. Це майстер §aближнього бою§7, який упивається нищівною шкодою, навіть якщо доводиться §aставити на кін власне життя§7.",
+
+  "text.skills.berserkerSwordMastery.title":"§7§a[Майстерність меча]§7",
+  "text.skills.berserkerSwordMastery.description":"§7Періодично надає Швидкість, коли ви тримаєте меч в основній руці.",
+
+  "text.skills.berserkerSwordMasteryProficient.title":"§7§a[Майстерність меча +]§7",
+  "text.skills.berserkerSwordMasteryProficient.description":"§7Періодично надає посилену Швидкість, коли ви тримаєте меч в основній руці.",
+
+  "text.skills.berserkerSwordMasterySkilled.title":"§7§a[Майстерність меча ++]§7",
+  "text.skills.berserkerSwordMasterySkilled.description":"§7Якщо ви не використовуєте парну зброю, періодично надає Могутність.\n\n§f(Могутність)§7 надає §a+10% §f[x]§7 до шкоди атаки за заряд.",
+
+  "text.skills.berserkerAxeMastery.title":"§7§a[Майстерність сокири]§7",
+  "text.skills.berserkerAxeMastery.description":"§7Періодично надає Силу, коли ви тримаєте сокиру в основній руці.",
+
+  "text.skills.berserkerAxeMasteryProficient.title":"§7§a[Майстерність сокири +]§7",
+  "text.skills.berserkerAxeMasteryProficient.description":"§7Періодично надає посилену Силу, коли ви тримаєте сокиру в основній руці.",
+
+  "text.skills.berserkerAxeMasterySkilled.title":"§7§a[Майстерність сокири ++]§7",
+  "text.skills.berserkerAxeMasterySkilled.description":"§7Періодично надає посилену Силу, коли ви тримаєте сокиру в основній руці.",
+
+  "text.skills.berserkerIgnorePain.title":"§7§a[Нечутливість до болю]§7",
+  "text.skills.berserkerIgnorePain.description":"§7Коли ваше ОЗ падає нижче 40%, ви періодично отримуєте Стійкість.",
+
+  "text.skills.berserkerIgnorePainProficient.title":"§7§a[Нечутливість до болю +]§7",
+  "text.skills.berserkerIgnorePainProficient.description":"§7Коли ваше ОЗ падає нижче 40%, ви періодично отримуєте посилену Стійкість.",
+
+  "text.skills.berserkerIgnorePainSkilled.title":"§7§a[Нечутливість до болю ++]§7",
+  "text.skills.berserkerIgnorePainSkilled.description":"§7Коли ваше ОЗ падає нижче 40%, ви періодично отримуєте посилену Стійкість.",
+
+  "text.skills.berserkerRecklessness.title":"§7§a[Безрозсудність]§7",
+  "text.skills.berserkerRecklessness.description":"§7Коли ваше ОЗ перевищує 70%, на вас періодично накладається Слабкість.\n\nТакож, завдаючи або отримуючи шкоду, ви отримуєте заряд Люті.\n\n§f(Лють)§7 надає §a+0.5% §f[x]§7 до шкоди в ближньому бою, швидкості атаки та отримуваної шкоди за заряд, максимум до 100 зарядів.\nКоли у вас понад 25 зарядів Люті, ви швидко втрачаєте заряди Виснаження.",
+
+  "text.skills.berserkerChallenge.title":"§7§a[Виклик]§7",
+  "text.skills.berserkerChallenge.description":"§7Надає заряд Квапливості за кожного ворога поруч.",
+
+  "text.skills.berserkerExploit.title":"§7§a[Слабке місце]§7",
+  "text.skills.berserkerExploit.description":"§7Удари по знерухомлених ворогах накладають на них Слабкість.",
+
+  "text.skills.bulwarkPath.title":"Шлях §bОплоту§7",
+
+  "text.skills.bulwarkShieldMastery.title":"§7§a[Майстерність щита]§7",
+  "text.skills.bulwarkShieldMastery.description":"§7Надає Слабкість і Стійкість під час використання щита.",
+
+  "text.skills.bulwarkShieldMasteryProficient.title":"§7§a[Майстерність щита +]§7",
+  "text.skills.bulwarkShieldMasteryProficient.description":"§7Надає Слабкість і посилену Стійкість під час використання щита.",
+
+  "text.skills.bulwarkShieldMasterySkilled.title":"§7§a[Майстерність щита ++]§7",
+  "text.skills.bulwarkShieldMasterySkilled.description":"§7Надає Слабкість і посилену Стійкість під час використання щита.",
+
+  "text.skills.bulwarkRebuke.title":"§7§a[Відсіч]§7",
+  "text.skills.bulwarkRebuke.description":"§725% шанс під час блокування накласти на нападника Слабкість.",
+
+  "text.skills.wayfarerSlender.title":"§7§a[Витончений]§7",
+  "text.skills.wayfarerSlender.description":"§7Надає Спритність. Що менше на вас броні, то більше зарядів Спритності ви отримуєте.\n\n§f(Спритність)§7 надає §a+5% §f[x]§7 до швидкості атаки, швидкості руху, прискорення заклять і шкоди в дальньому бою за заряд.",
+
+  "text.skills.roguePath.title":"Шлях §bРозбійника§7",
+  "text.skills.roguePath.description":"§7\n§7§a[Витончений]§7\n§7Надає Спритність. Що менше на вас броні, то більше зарядів Спритності ви отримуєте.\n\n§f(Спритність)§7 надає §a+5% §f[x]§7 до швидкості атаки, швидкості руху, прискорення заклять і шкоди в дальньому бою за заряд.§7\n\nУтримуйте §f[SHIFT] §7для детальнішої інформації:",
+  "text.skills.roguePath.extra_description":"\n§7§bРозбійник§7 — майстер §aнепомітності§7 та хитрощів. Він почувається як удома в тінях, використовуючи виняткові навички, щоб залишатися непоміченим і заставати ворогів зненацька §aвлучними ударами§7. Якщо ж його викрито, він цілком здатен §aухилятися§7 від ворожих атак і знову зникати в безпеці тіней.",
+
+  "text.skills.rogueSmokeBomb.title":"§7§a[Димова бомба]§7",
+  "text.skills.rogueSmokeBomb.description":"§7Шанс засліпити ворогів поруч та отримати Ауру знерухомлення при отриманні удару.\n\n§f(Аура знерухомлення)§7 періодично накладає Знерухомлення на ворогів поруч.",
+
+  "text.skills.rogueOpportunisticMastery.title":"§7§a[Майстерність підступності]§7",
+  "text.skills.rogueOpportunisticMastery.description":"§7Атака під дією Непомітності отруює вашу ціль на короткий час.",
+
+  "text.skills.rogueOpportunisticMasteryProficient.title":"§7§a[Майстерність підступності +]§7",
+  "text.skills.rogueOpportunisticMasteryProficient.description":"§7Атака під дією Непомітності отруює вашу ціль на помірний час.",
+
+  "text.skills.rogueOpportunisticMasterySkilled.title":"§7§a[Майстерність підступності ++]§7",
+  "text.skills.rogueOpportunisticMasterySkilled.description":"§7Атака під дією Непомітності отруює вашу ціль на тривалий час.",
+
+  "text.skills.rogueEvasionMastery.title":"§7§a[Майстерність ухилення]§7",
+  "text.skills.rogueEvasionMastery.description":"§7Поки ви маєте щонайменше 1 заряд Спритності, ви маєте 15% шанс повністю уникнути вхідної шкоди.",
+
+  "text.skills.rogueEvasionMasteryProficient.title":"§7§a[Майстерність ухилення +]§7",
+  "text.skills.rogueEvasionMasteryProficient.description":"§7Поки ви маєте щонайменше 1 заряд Спритності, ви маєте 20% шанс повністю уникнути вхідної шкоди.",
+
+  "text.skills.rogueEvasionMasterySkilled.title":"§7§a[Майстерність ухилення ++]§7",
+  "text.skills.rogueEvasionMasterySkilled.description":"§7Поки ви маєте щонайменше 1 заряд Спритності, ви маєте 25% шанс повністю уникнути вхідної шкоди.",
+
+  "text.skills.rogueExploitation.title":"§7§a[Експлуатація]§7",
+  "text.skills.rogueExploitation.description":"§7Під дією Непомітності ваші удари в спину накладають Мітку смерті.\n\n§f(Мітка смерті)§7 зменшує Стійкість і зцілення жертви на §c+25% §f[x]§7 за заряд.",
+
+  "text.skills.rogueRecovery.title":"§7§a[Відновлення]§7",
+  "text.skills.rogueRecovery.description":"§7Коли ви отримуєте Непомітність, ви також отримуєте Регенерацію.",
+
+  "text.skills.rogueShadowVeil.title":"§7§a[Тіньова завіса]§7",
+  "text.skills.rogueShadowVeil.description":"§7Перебуваючи під дією Непомітності, ви періодично отримуєте зростаючу Стійкість.",
+
+  "text.skills.rogueDeflection.title":"§7§a[Відбиття]§7",
+  "text.skills.rogueDeflection.description":"§7Коли ви тримаєте парну зброю §f(сокири не враховуються)§7, базовий шанс ухилення пасивної навички «Майстерність ухилення» зростає на 10%.",
+
+  "text.skills.rogueFleetfooted.title":"§7§a[Прудконогий]§7",
+  "text.skills.rogueFleetfooted.description":"§7Коли вашу Непомітність примусово знімають, ви отримуєте миттєву Швидкість.",
+
+  "text.skills.rangerPath.title":"Шлях §bСлідопита§7",
+  "text.skills.rangerPath.description":"\n§7§a[Витончений]§7 \n§7Надає Спритність. Що менше на вас броні, то більше зарядів Спритності ви отримуєте.\n\n§f(Спритність)§7 надає §a+5% §f[x]§7 до швидкості атаки, швидкості руху, прискорення заклять і шкоди в дальньому бою за заряд.§7\n\nУтримуйте §f[SHIFT] §7для детальнішої інформації:",
+  "text.skills.rangerPath.extra_description":"\n§7§bСлідопит§7 славиться неперевершеним §aволодінням луком§7 та унікальним умінням насичувати свої дистанційні атаки §aстихійною магією§7. Також він має глибокий симбіотичний зв'язок зі своїми §aсупутниками-тваринами§7, що робить його грізною силою на полі бою.",
+
+  "text.skills.initiateFrail.title":"§7§a[Тендітний]§7",
+  "text.skills.initiateFrail.description":"§7Ви не можете ефективно користуватися зброєю із силою атаки понад 6.\n\nНадає Спритність. Що менше на вас броні, то більше зарядів Спритності ви отримуєте.\n\n§f(Спритність)§7 надає §a+5% §f[x]§7 до швидкості атаки, швидкості руху, прискорення заклять і шкоди в дальньому бою за заряд.",
+
+  "text.skills.initiateWhisperedWizardry.title":"§7§a[Пошепне чаклунство]§7",
+  "text.skills.initiateWhisperedWizardry.description":"§7Накладання закляття під дією Непомітності надає вам кілька зарядів ефекту «Загартований магією» на кілька секунд.\n\n§f(Загартований магією)§7 надає §a+0.25 §f[x]§7 Сили заклять за заряд.",
+
+  "text.skills.initiateSpellcloak.title":"§7§a[Плащ заклять]§7",
+  "text.skills.initiateSpellcloak.description":"§7Накладання закляття надає вам короткочасну Непомітність, якщо на вас немає ефекту Викриття.\n\n§f(Непомітність)§7 змушує вас злитися з тінями та повністю ховає від монстрів. Завдання або отримання шкоди знімає Непомітність.",
+
+  "text.skills.initiateOverload.title":"§7§a[Перевантаження]§7",
+  "text.skills.initiateOverload.description":"§7Накладання закляття надає вам заряд Перевантаження на короткий час.\n\n§f(Перевантаження)§7 надає §a+45% §f[x]§7 критичної шкоди заклять та §a+10% §f[x]§7 шансу критичного закляття за заряд.\nПеревищивши 5 зарядів, ви перевантажуєтесь і завдаєте §cзначної магічної шкоди собі§7 та ворогам поруч.\n\nШкода, завдана ворогам, залежить від вашого макс. ОЗ та Сили заклять душ.",
+
+  "text.skills.crusaderPath.title":"Шлях §bХрестоносця§7",
+  "text.skills.crusaderPath.description":"\nНадає §a+1§7 до Сили лікувальних заклять\n§e[Потрібен встановлений мод §nPaladins & Priests§r§e]§7\n\nУтримуйте §f[SHIFT] §7для детальнішої інформації:",
+  "text.skills.crusaderPath.extra_description":"\n§7Шлях §bХрестоносця§7 зазвичай обирають ті, хто не задовольняється лише §aзахистом союзників§7, а й прагне бути маяком надії на полі бою. Вони поєднують завзяття §aцілителя§7 з міццю §aвоїна§7, стаючи грізними чемпіонами як у §aнападі, так і в обороні§7.",
+
+  "text.skills.frostguardPath.title":"Шлях §bКригостража§7",
+  "text.skills.frostguardPath.description":"\n§eЩЕ НЕ РЕАЛІЗОВАНО§7",
+  "text.skills.frostguardPath.extra_description":"\n§eЩЕ НЕ РЕАЛІЗОВАНО§7",
+
+  "text.skills.spellbladePath.title":"Шлях §bЧароклинка§7",
+  "text.skills.spellbladePath.description":"\nУтримуйте §f[SHIFT] §7для детальнішої інформації:",
+  "text.skills.spellbladePath.extra_description":"\n§7§bЧароклинок§7 — універсальний і грізний воїн, який бездоганно поєднує силу магії з бойовим мистецтвом. Його відмінною рисою є злиття §aзаклять§7 та §aударів ближнього бою§7, що робить його винятковою силою на полі бою.",
+
+  "text.skills.spellbladeWeaponExpert.title":"§7§a[Знавець зброї]§7",
+  "text.skills.spellbladeWeaponExpert.description":"§7Під час накладання закляття ви отримуєте заряд Могутності. Іноді також надає заряд ефекту «Загартований магією».\n\n§f(Могутність)§7 надає §a+10% §f[x]§7 до шкоди атаки за заряд.\n\n§f(Загартований магією)§7 надає §a+0.25§7 Сили заклять за заряд.",
+
+  "text.skills.spellbladeSpellweaving.title":"§7§a[Плетіння заклять]§7",
+  "text.skills.spellbladeSpellweaving.description":"§7Тепер ви маєте 15% шанс викликати випадкове закляття під час влучання по ворогу.",
+
+  "text.skills.spellbladeSignatureElementalSurge.title":"Фірмова здібність: §6[Стихійний сплеск]§7",
+  "text.skills.spellbladeSignatureElementalSurge.description":"\nНадає Стихійний сплеск на 15 с.\n\n§f(Стихійний сплеск)§7 змушує вас періодично випускати стихійні нови.\n\n§aПерезарядка: 30 с§7",
+
+  "text.skills.spellbladeSignatureElementalSurgeNoFrost.title":"§f[Прибрати лід]",
+  "text.skills.spellbladeSignatureElementalSurgeNoFrost.description":"§7Прибирає Крижані нови з пулу заклять §6[Стихійного сплеску]§7.\nЯкщо в пулі не залишиться жодної стихії, Стихійний сплеск випускатиме Таємні нови.",
+
+  "text.skills.spellbladeSignatureElementalSurgeNoFire.title":"§f[Прибрати вогонь]",
+  "text.skills.spellbladeSignatureElementalSurgeNoFire.description":"§7Прибирає Вогняні нови з пулу заклять §6[Стихійного сплеску]§7.\nЯкщо в пулі не залишиться жодної стихії, Стихійний сплеск випускатиме Таємні нови.",
+
+  "text.skills.spellbladeSignatureElementalSurgeRenewal.title":"§f[Оновлення]",
+  "text.skills.spellbladeSignatureElementalSurgeRenewal.description":"§7Влучання по ворогах під дією §6[Стихійного сплеску]§7 мають 15% шанс подовжити його тривалість на 3 секунди.",
+
+  "text.skills.spellbladeSignatureElementalSurgeNoLightning.title":"§f[Прибрати блискавку]",
+  "text.skills.spellbladeSignatureElementalSurgeNoLightning.description":"§7Прибирає Нови блискавки з пулу заклять §6[Стихійного сплеску]§7.\nЯкщо в пулі не залишиться жодної стихії, Стихійний сплеск випускатиме Таємні нови.",
+
+  "text.skills.spellbladeSignatureElementalImpact.title":"Фірмова здібність: §6[Стихійний натиск]§7",
+  "text.skills.spellbladeSignatureElementalImpact.description":"\nВи робите потужний ривок уперед, створюючи стихійні вибухи на своєму шляху.\n\n§aПерезарядка: 30 с§7",
+
+  "text.skills.spellbladeSignatureElementalImpactMagnet.title":"§f[Магніт]",
+  "text.skills.spellbladeSignatureElementalImpactMagnet.description":"§7Ваш §6[Стихійний натиск]§7 тепер притягує ворогів поруч на лінію удару.",
+
+  "text.skills.spellbladeSignatureElementalImpactResistance.title":"§f[Стійкість]",
+  "text.skills.spellbladeSignatureElementalImpactResistance.description":"§7Ваш §6[Стихійний натиск]§7 тепер також надає вам короткочасну Стійкість.",
+
+  "text.skills.spellbladeSignatureSpellweaver.title":"Фірмова здібність: §6[Ткач заклять]§7",
+  "text.skills.spellbladeSignatureSpellweaver.description":"\nПодвоює шанс спрацювання пасивної навички «Плетіння заклять» на 25 с.\n\nПід дією Ткача заклять до пулу Плетіння заклять додаються додаткові закляття.\n\n§aПерезарядка: 40 с§7",
+
+  "text.skills.spellbladeSignatureSpellweaverHaste.title":"§f[Квапливість]",
+  "text.skills.spellbladeSignatureSpellweaverHaste.description":"§7Спрацювання Плетіння заклять тепер надають вам 5 с Квапливості (накопичується до 5 разів).",
+
+  "text.skills.spellbladeSignatureSpellweaverRegeneration.title":"§f[Регенерація]",
+  "text.skills.spellbladeSignatureSpellweaverRegeneration.description":"§7Спрацювання Плетіння заклять тепер мають 50% шанс надати вам Регенерацію на 5 с.",
+  
+  "text.skills.wizardPath.title":"Шлях §bЧарівника§7",
+  "text.skills.wizardPath.description":"\n§7§a[Тендітний]§7\n§7Ви не можете ефективно користуватися зброєю із силою атаки понад 6.\n\nНадає Спритність. Що менше на вас броні, то більше зарядів Спритності ви отримуєте.\n\n§f(Спритність)§7 надає §a+5% §f[x]§7 до швидкості атаки, швидкості руху, прискорення заклять і шкоди в дальньому бою за заряд.§7\n\nУтримуйте §f[SHIFT] §7для детальнішої інформації:",
+  "text.skills.wizardPath.extra_description":"\n§7Спеціалізація §bЧарівника§7 призначена для тих, хто прагне підкорити силу магії. Це невпинні й нищівні §aчаклуни§7, здатні обрушити на ворогів катаклізмічну магічну енергію. Проте жага таємної могутності змушує їх §aнехтувати власним тілом§7, ослаблюючи захист і фізичний бій.",
+  
+  "text.skills.shamanPath.title":"Шлях §bШамана§7",
+  "text.skills.shamanPath.description":"\n§eЩЕ НЕ РЕАЛІЗОВАНО§7",
+  "text.skills.shamanPath.extra_description":"\n§eЩЕ НЕ РЕАЛІЗОВАНО§7",
+  
+  "text.skills.clericPath.title":"Шлях §bКлірика§7",
+  "text.skills.clericPath.description":"\nНадає §a+1§7 до Сили лікувальних заклять\n§e[Потрібен встановлений мод §nPaladins & Priests§r§e]§7\n\nУтримуйте §f[SHIFT] §7для детальнішої інформації:",
+  "text.skills.clericPath.extra_description":"\n§7Прибічники спеціалізації §bКлірика§7 відомі непохитною відданістю захисту й підтримці союзників. Вони володіють унікальним поєднанням §aзцілення§7, §aпідтримки§7 та здатності §aбрати на себе тягар§7 тих, кого боронять.",
+  
+  "text.skills.necromancerPath.title":"Шлях §bНекроманта§7",
+  "text.skills.necromancerPath.description":"\n§7Утримуйте §f[SHIFT] §7для детальнішої інформації:",
+  "text.skills.necromancerPath.extra_description":"\n§7Послідовники спеціалізації §bНекроманта§7 вдаються до нечестивого некромантського чаклунства, створюючи §aприслужників-нежить§7 із плоті й кісток.\n\nСпеціалізуючись на Силі крижаних заклять та заклять душ, вони здатні завдавати значної шкоди опосередковано через своїх прислужників і стримувати саму смерть.",
+
+  "text.skills.wizardPassiveSpellEcho.title":"§7§a[Відлуння заклять]§7",
+  "text.skills.wizardPassiveSpellEcho.description":"§7Влучання ваших заклять мають шанс відлунитися, наклавши додаткове випадкове закляття на ціль.",
+  
+  "text.skills.wizardSignatureMeteorShower.title":"Фірмова здібність: §6[Метеоритний дощ]§7",
+  "text.skills.wizardSignatureMeteorShower.description":"§7\nОбрушує метеори на ворогів поруч.\n\n§8[Потрібні цілі поруч]\n\n§aПерезарядка: 40 с§7",
+  
+  "text.skills.wizardSignatureMeteorShowerGreater.title":"§f[Великий]§7",
+  "text.skills.wizardSignatureMeteorShowerGreater.description":"§7§6[Метеоритний дощ]§7 тепер прикликає один величезний метеор, який завдає значно більшої шкоди на більшій площі.\n\n§8[Потрібна ціль]",
+  
+  "text.skills.wizardSignatureMeteorShowerWrath.title":"§f[Гнів]",
+  "text.skills.wizardSignatureMeteorShowerWrath.description":"§7Використання §6[Метеоритного дощу]§7 тепер надає вам 10 зарядів Метеоритного гніву.\n\n§f(Метеоритний гнів)§7 періодично прикликає метеори над ворогами поруч.",
+  
+  "text.skills.wizardSignatureMeteorShowerRenewingWrath.title":"§f[Оновлення]",
+  "text.skills.wizardSignatureMeteorShowerRenewingWrath.description":"§7Під час спрацювання Метеоритного гніву є 10% шанс не витратити заряд.",
+  
+  "text.skills.wizardSignatureMeteorShowerRenewingWrath++.title":"§f[Оновлення +]",
+  "text.skills.wizardSignatureMeteorShowerRenewingWrath++.description":"§7Під час спрацювання Метеоритного гніву є 30% шанс не витратити заряд.",
+  
+  "text.skills.wizardSignatureMeteorShowerRenewingWrath+++.title":"§f[Оновлення ++]",
+  "text.skills.wizardSignatureMeteorShowerRenewingWrath+++.description":"§7Під час спрацювання Метеоритного гніву є 50% шанс не витратити заряд.",
+
+  "text.skills.wizardSignatureIceComet.title":"Фірмова здібність: §6[Крижана комета]§7",
+  "text.skills.wizardSignatureIceComet.description":"§7\nОбрушує Крижану комету, яка завдає шкоди та сповільнює ворогів у великому радіусі.\n\n§aПерезарядка: 30 с§7",
+  
+  "text.skills.wizardSignatureIceCometLeap.title":"§f[Стрибок]",
+  "text.skills.wizardSignatureIceCometLeap.description":"§7Використання §6[Крижаної комети]§7 тепер відкидає вас назад у стрибку й надає короткочасне Плавне падіння.",
+  
+  "text.skills.wizardSignatureIceCometVolley.title":"§f[Залп]",
+  "text.skills.wizardSignatureIceCometVolley.description":"§7Використання §6[Крижаної комети]§7 тепер надає вам 6 зарядів Крижаного залпу.\n\n§f(Крижаний залп)§7 періодично прикликає крижані снаряди у ворогів поруч або у вибрану ціль.",
+  
+  "text.skills.wizardSignatureIceCometDamage.title":"§f[Велика]",
+  "text.skills.wizardSignatureIceCometDamage.description":"§7§6[Крижана комета]§7 стає більшою та завдає більше шкоди й відкидання.",
+  
+  "text.skills.wizardSignatureIceCometDamage++.title":"§f[Велика +]",
+  "text.skills.wizardSignatureIceCometDamage++.description":"§7§6[Крижана комета]§7 стає більшою та завдає набагато більше шкоди й відкидання.",
+  
+  "text.skills.wizardSignatureIceCometDamage+++.title":"§f[Велика ++]",
+  "text.skills.wizardSignatureIceCometDamage+++.description":"§7§6[Крижана комета]§7 стає більшою та завдає значно більше шкоди й відкидання.",
+  
+  "text.skills.wizardSignatureStaticDischarge.title":"Фірмова здібність: §6[Статичний розряд]§7",
+  "text.skills.wizardSignatureStaticDischarge.description":"§7\nВипускає потужний електричний розряд у вашу ціль, накладаючи Слабкість.\n\n§8[Потрібна ціль]\n\n§aПерезарядка: 16 с§7",
+  
+  "text.skills.wizardSignatureStaticDischargeLightningBall.title":"§f[Кульова блискавка]",
+  "text.skills.wizardSignatureStaticDischargeLightningBall.description":"§6[Статичний розряд]§7 більше не перескакує, а натомість прикликає повільну кульову блискавку, яка періодично вражає струмом ворогів поруч.\n\nУсі пасивні ефекти, що зазвичай активуються під час перескакування, тепер активуються, коли Кульова блискавка влучає у ворогів.",
+  
+  "text.skills.wizardSignatureStaticDischargeLeap.title":"§f[Відскок]",
+  "text.skills.wizardSignatureStaticDischargeLeap.description":"§7Ваш §6[Статичний розряд]§7 тепер може перескакувати між ворогами поруч.",
+  
+  "text.skills.wizardSignatureStaticDischargeLeap++.title":"§f[Відскок +]",
+  "text.skills.wizardSignatureStaticDischargeLeap++.description":"§7Ваш §6[Статичний розряд]§7 отримує додаткові відскоки перед згасанням.",
+  
+  "text.skills.wizardSignatureStaticDischargeLeap+++.title":"§f[Відскок ++]",
+  "text.skills.wizardSignatureStaticDischargeLeap+++.description":"§7Ваш §6[Статичний розряд]§7 отримує значно більше відскоків перед згасанням.",
+  
+  "text.skills.wizardSignatureStaticDischargeSpeed.title":"§f[Швидкість]",
+  "text.skills.wizardSignatureStaticDischargeSpeed.description":"§7Щоразу, коли §6[Статичний розряд]§7 перескакує або застосовується, ви маєте 5% шанс отримати Швидкість.",
+  
+  "text.skills.wizardSignatureStaticDischargeSpeed++.title":"§f[Швидкість +]",
+  "text.skills.wizardSignatureStaticDischargeSpeed++.description":"§7Щоразу, коли §6[Статичний розряд]§7 перескакує або застосовується, ви маєте 10% шанс отримати Швидкість.",
+  
+  "text.skills.wizardSignatureStaticDischargeSpeed+++.title":"§f[Швидкість ++]",
+  "text.skills.wizardSignatureStaticDischargeSpeed+++.description":"§7Щоразу, коли §6[Статичний розряд]§7 перескакує або застосовується, ви маєте 15% шанс отримати Швидкість.",
+  
+  "text.skills.wizardSignatureStaticDischargeLightningOrb.title":"§f[Сфера блискавки]",
+  "text.skills.wizardSignatureStaticDischargeLightningOrb.description":"§7Окрім отримання Швидкості, ви також маєте шанс прикликати Сферу блискавки, яка хаотично кружляє навколо вас, завдаючи шкоди ворогам на своєму шляху.\n\nЗа кожну Сферу блискавки поруч ви отримуєте заряд Шоку душ.\n\n§f(Шок душ)§7 надає §a+1 §f[x]§7 до Сили заклять душ та блискавки за заряд.",
+  
+  "text.skills.wizardSignatureStaticDischargeLightningOrbOnHit.title":"§f[При влучанні]",
+  "text.skills.wizardSignatureStaticDischargeLightningOrbOnHit.description":"§7Влучання вашої Сфери блискавки тепер можуть активувати ефекти, що спрацьовують при накладанні заклять, як-от Відлуння заклять.",
+  
+  "text.skills.wizardSignatureArcaneBolt.title":"Фірмова здібність: §6[Таємний снаряд]§7",
+  "text.skills.wizardSignatureArcaneBolt.description":"§7\nВипускає концентрований снаряд таємної енергії у вашу ціль.\n\n§aПерезарядка: 35 с§7",
+  
+  "text.skills.wizardSignatureArcaneBoltLesser.title":"§f[Малий]",
+  "text.skills.wizardSignatureArcaneBoltLesser.description":"§7Ваш §6[Таємний снаряд]§7 тепер випускає Малий таємний снаряд, який завдає менше шкоди, але спричиняє ланцюгові реакції.",
+  
+  "text.skills.wizardSignatureArcaneBoltVolley.title":"§f[Залп]",
+  "text.skills.wizardSignatureArcaneBoltVolley.description":"§7Використання §6[Таємного снаряда]§7 тепер надає вам 10 зарядів Таємного залпу. \n \n§f(Таємний залп)§7 змушує вас швидко випускати Малі таємні снаряди у вибраних ворогів.",
+  
+  "text.skills.wizardSignatureArcaneBoltGreater.title":"§f[Великий]",
+  "text.skills.wizardSignatureArcaneBoltGreater.description":"§7Тепер ви випускаєте §6[Великий таємний снаряд]§7, який завдає підвищеної шкоди та пробиває цілі наскрізь.",
+  
+  "text.skills.shamanSignatureAstralTotem.title":"Фірмова здібність: §6[Астральний тотем]§7",
+  "text.skills.shamanSignatureAstralTotem.description":"§7Прикликає тотем, який періодично обрушує стихійні комети на ворогів поруч.\n\n§aПерезарядка: 30 с§7",
+  
+  "text.skills.shamanSignatureNovaTotem.title":"Фірмова здібність: §6[Тотем нови]§7",
+  "text.skills.shamanSignatureNovaTotemdescription":"§7Прикликає тотем, який періодично випускає стихійні нови.\n\n§aПерезарядка: 30 с§7",
+  
+  "text.skills.shamanSignatureBoltTotem.title":"Фірмова здібність: §6[Тотем снарядів]§7",
+  "text.skills.shamanSignatureBoltTotem.description":"§7Прикликає тотем, який періодично випускає стихійні снаряди у ворогів поруч.\n\n§aПерезарядка: 30 с§7",
+  
+  "text.skills.rogueSignatureEvasion.title":"Фірмова здібність: §6[Ухилення]§7",
+  "text.skills.rogueSignatureEvasion.description":"§7\nПодвоює дію пасивної навички «Майстерність ухилення» на 8 с.\n\n§aПерезарядка: 25 с§7",
+  
+  "text.skills.rogueSignatureEvasionFanOfBlades.title":"§f[Віяло клинків]",
+  "text.skills.rogueSignatureEvasionFanOfBlades.description":"§7§6[Ухилення]§7 тепер також надає вам 10 зарядів Віяла клинків.\n\n§f(Віяло клинків)§7 змушує вас кидати кинджали у ворогів перед вами.\n\n§8[Потрібна ціль]",
+  
+  "text.skills.rogueSignatureEvasionFanOfBladesDisenchantment.title":"§f[Розвіювання чарів]",
+  "text.skills.rogueSignatureEvasionFanOfBladesDisenchantment.description":"§7Ваше Віяло клинків тепер також накладає на ворогів Розвіювання чарів.\n\n§f(Розвіювання чарів)§7 періодично знімає підсилення з жертви.",
+  
+  "text.skills.rogueSignatureEvasionFanOfBladesAssault.title":"§f[Штурм]",
+  "text.skills.rogueSignatureEvasionFanOfBladesAssault.description":"§7Тепер ви отримуєте 20 зарядів Віяла клинків зі збільшеною частотою кидків, але меншою шкодою.",
+  
+  "text.skills.rogueSignatureEvasionFanOfBladesRenewal.title":"§f[Оновлення]",
+  "text.skills.rogueSignatureEvasionFanOfBladesRenewal.description":"§7Надає два заряди Віяла клинків за вбивство.",
+  
+  "text.skills.rogueSignatureEvasionFanOfBladesBladestorm.title":"§f[Буря клинків]",
+  "text.skills.rogueSignatureEvasionFanOfBladesBladestorm.description":"§7За кожного ворога, ураженого Віялом клинків, ви отримуєте заряд Бурі клинків (до 20 зарядів).\n\n§f(Буря клинків)§7 змушує кинджали обертатися навколо вас, завдаючи шкоди ворогам поруч.\nКожен заряд Бурі клинків підвищує частоту їхніх атак і надає +1% додаткового шансу ухилення.",
+  
+  "text.skills.rogueSignatureEvasionFanOfBladesBladestormSiphon.title":"§f[Висмоктування]",
+  "text.skills.rogueSignatureEvasionFanOfBladesBladestormSiphon.description":"§7Буря клинків тепер має шанс висмоктувати здоров'я при влучанні.\n\n§f(Буря клинків)§7 змушує кинджали обертатися навколо вас, завдаючи шкоди ворогам поруч.\nКожен заряд Бурі клинків підвищує частоту їхніх атак і надає +1% додаткового шансу ухилення.",
+  
+  "text.skills.rogueSignaturePreparation.title":"Фірмова здібність: §6[Підготовка]§7",
+  "text.skills.rogueSignaturePreparation.description":"§7\nНадає Непомітність і Швидкість 3 на 4 с.\n\n§aПерезарядка: 15 с§7",
+  
+  "text.skills.rogueSignaturePreparationShadowstrike.title":"§f[Тіньовий удар]",
+  "text.skills.rogueSignaturePreparationShadowstrike.description":"§7§6[Підготовка]§7 тепер змушує вас миттєво рвонути вперед із блискавичною швидкістю, завдаючи шкоди зброєю в основній руці всім ворогам на шляху.",
+  
+  "text.skills.rogueSignaturePreparationShadowstrikeVampire.title":"§f[Вампір]",
+  "text.skills.rogueSignaturePreparationShadowstrikeVampire.description":"§7Ви викрадаєте підсилення у ворогів, які потрапили на шлях вашого ривка, та накладаєте на них Мітку смерті.\n\n§f(Мітка смерті)§7 зменшує Стійкість і зцілення жертви на §c+25% §f[x]§7 за заряд.",
+  
+  "text.skills.rogueSignaturePreparationShadowstrikeShield.title":"§f[Щит]",
+  "text.skills.rogueSignaturePreparationShadowstrikeShield.description":"§7§6[Підготовка]§7 тепер надає вам короткочасний Бар'єр та очищає всі заряди Викриття.\n\n§f(Бар'єр)§7 Повністю поглинає наступну отриману шкоду.",
+  
+  "text.skills.rogueSignatureSiphoningStrikes.title":"Фірмова здібність: §6[Висмоктувальні удари]§7",
+  "text.skills.rogueSignatureSiphoningStrikes.description":"§7\nНадає 10 зарядів Висмоктувальних ударів.\n\n§f(Висмоктувальні удари)§7 дозволяють висмоктувати здоров'я та знімати підсилення з ворогів при влучанні.\n\n§aПерезарядка: 25 с§7",
+  
+  "text.skills.rogueSignatureSiphoningStrikesMighty.title":"§f[Могутній]",
+  "text.skills.rogueSignatureSiphoningStrikesMighty.description":"§7Отримуючи §6[Висмоктувальні удари]§7, ви також отримуєте Могутність.\n\n§f(Могутність)§7 надає §a+10% §f[x]§7 до шкоди атаки за заряд.",
+  
+  "text.skills.rogueSignatureSiphoningStrikesAura.title":"§f[Аура]",
+  "text.skills.rogueSignatureSiphoningStrikesAura.description":"§7Отримуючи §6[Висмоктувальні удари]§7, ви також отримуєте Ауру знерухомлення.\n\n§f(Аура знерухомлення)§7 періодично накладає Знерухомлення на ворогів поруч.",
+  
+  "text.skills.rogueSignatureSiphoningStrikesVanish.title":"§f[Зникнення]",
+  "text.skills.rogueSignatureSiphoningStrikesVanish.description":"§7Ваші §6[Висмоктувальні удари]§7 також очищають вас від усіх зарядів Викриття при влучанні.",
+  
+  "text.skills.rangerSignatureArrowRain.title":"Фірмова здібність: §6[Злива стріл]§7",
+  "text.skills.rangerSignatureArrowRain.description":"§7\nНадає один заряд Зливи стріл. \n \n§f(Злива стріл)§7 змушує вашу наступну повністю натягнуту атаку з лука викликати зливу стріл у вибраній області.\n\n§aПерезарядка: 14 с§7",
+  
+  "text.skills.rangerSignatureArrowRainElemental.title":"§f[Стихійна]",
+  "text.skills.rangerSignatureArrowRainElemental.description":"§7Ваша §6[Злива стріл]§7 тепер посилена стихіями й завдає додаткової стихійної шкоди.\nЦей ефект слабшає, коли вороги перебувають упритул.",
+  
+  "text.skills.rangerSignatureArrowRainElementalArtillery.title":"§f[Артилерія]",
+  "text.skills.rangerSignatureArrowRainElementalArtillery.description":"§7Ваша §6[Злива стріл]§7 тепер створює додаткові стихійні стріли, що самонаводяться на ворогів поблизу місця удару.",
+  
+  "text.skills.rangerSignatureArrowRainEplosive.title":"§f[Мінне поле]",
+  "text.skills.rangerSignatureArrowRainEplosive.description":"§7Ваша §6[Злива стріл]§7 тепер залишає по собі вибухові стріли з датчиком наближення.",
+  
+  "text.skills.rangerSignatureArrowRainVolley+.title":"§f[Залп]",
+  "text.skills.rangerSignatureArrowRainVolley+.description":"§7Ваша §6[Злива стріл]§7 тепер випускає на один залп більше.",
+  
+  "text.skills.rangerSignatureArrowRainVolley++.title":"§f[Залп +]",
+  "text.skills.rangerSignatureArrowRainVolley++.description":"§7Ваша §6[Злива стріл]§7 тепер випускає на два залпи більше.",
+  
+  "text.skills.rangerSignatureArrowRainVolley+++.title":"§f[Залп ++]",
+  "text.skills.rangerSignatureArrowRainVolley+++.description":"§7Ваша §6[Злива стріл]§7 тепер випускає на три залпи більше.",
+  
+  "text.skills.rangerSignatureArrowRainRadius+.title":"§f[Радіус]",
+  "text.skills.rangerSignatureArrowRainRadius+.description":"§7Радіус вашої §6[Зливи стріл]§7 збільшено на +1.",
+  
+  "text.skills.rangerSignatureArrowRainRadius++.title":"§f[Радіус +]",
+  "text.skills.rangerSignatureArrowRainRadius++.description":"§7Радіус вашої §6[Зливи стріл]§7 збільшено на +2.",
+  
+  "text.skills.rangerSignatureArrowRainRadius+++.title":"§f[Радіус ++]",
+  "text.skills.rangerSignatureArrowRainRadius+++.description":"§7Радіус вашої §6[Зливи стріл]§7 збільшено на +3.",
+  
+  "text.skills.rangerSignatureDisengage.title":"Фірмова здібність: §6[Відскок]§7",
+  "text.skills.rangerSignatureDisengage.description":"§7\nСповільнює ворогів поруч і відкидає вас назад у стрибку.\n\n§aПерезарядка: 15 с§7",
+  
+  "text.skills.rangerSignatureDisengageRecuperate.title":"§f[Зцілення]",
+  "text.skills.rangerSignatureDisengageRecuperate.description":"§7§6[Відскок]§7 тепер повністю зцілює всіх ваших улюбленців поруч.",
+  
+  "text.skills.rangerSignatureDisengageExploitation.title":"§f[Аура]",
+  "text.skills.rangerSignatureDisengageExploitation.description":"§7§6[Відскок]§7 тепер надає всім улюбленцям поруч Ауру знерухомлення на короткий час. \n\n§f(Аура знерухомлення)§7 періодично накладає Знерухомлення на ворогів поруч.",
+  
+  "text.skills.rangerSignatureDisengageMarksman.title":"§f[Стрілець]",
+  "text.skills.rangerSignatureDisengageMarksman.description":"§7Активація §6[Відскоку]§7 з луком в основній руці тепер надає ефект Стрільця. Інакше надає Бар'єр.\n\n§f(Бар'єр)§7 Повністю поглинає наступну отриману шкоду.\n\n§f(Стрілець)§7 змушує вашу наступну повністю натягнуту дальню атаку випустити влучну стрілу, що завдає великої шкоди й накладає на ціль Мітку смерті. \n\n§f(Мітка смерті)§7 зменшує Стійкість і зцілення жертви на §c+25% §f[x]§7 за заряд.",
+  
+  "text.skills.rangerSignatureElementalArrows.title":"Фірмова здібність: §6[Стихійні стріли]§7",
+  "text.skills.rangerSignatureElementalArrows.description":"§7\nНадає 5 зарядів Стихійних стріл.\n\n§f(Стихійні стріли)§7 змушують вашу наступну повністю натягнуту дальню атаку випустити кілька стихійних стріл у ворогів у вибраній області.\n\n§aПерезарядка: 40 с§7",
+  
+  "text.skills.rangerSignatureElementalArrowsFrostAttuned.title":"§f[Стихія льоду]",
+  "text.skills.rangerSignatureElementalArrowsFrostAttuned.description":"§7Ваші §6[Стихійні стріли]§7 завжди налаштовані на лід.",
+
+  "text.skills.rangerSignatureElementalArrowsFireAttuned.title":"§f[Стихія вогню]",
+  "text.skills.rangerSignatureElementalArrowsFireAttuned.description":"§7Ваші §6[Стихійні стріли]§7 завжди налаштовані на вогонь.",
+  
+  "text.skills.rangerSignatureElementalArrowsLightningAttuned.title":"§f[Стихія блискавки]",
+  "text.skills.rangerSignatureElementalArrowsLightningAttuned.description":"§7Ваші §6[Стихійні стріли]§7 завжди налаштовані на блискавку.",
+  
+  "text.skills.rangerSignatureElementalArrowsRadius+.title":"§f[Радіус]",
+  "text.skills.rangerSignatureElementalArrowsRadius+.description":"§7Радіус ваших §6[Стихійних стріл]§7 збільшено на 2.",
+  
+  "text.skills.rangerSignatureElementalArrowsRadius++.title":"§f[Радіус +]",
+  "text.skills.rangerSignatureElementalArrowsRadius++.description":"§7Радіус ваших §6[Стихійних стріл]§7 збільшено на 4.",
+  
+  "text.skills.rangerSignatureElementalArrowsRadius+++.title":"§f[Радіус ++]",
+  "text.skills.rangerSignatureElementalArrowsRadius+++.description":"§7Радіус ваших §6[Стихійних стріл]§7 збільшено на 6.",
+  
+  "text.skills.rangerSignatureElementalArrowsStacks+.title":"§f[Кількість]",
+  "text.skills.rangerSignatureElementalArrowsStacks+.description":"§7Ви отримуєте на один заряд §6[Стихійних стріл]§7 більше.",
+  
+  "text.skills.rangerSignatureElementalArrowsStacks++.title":"§f[Кількість +]",
+  "text.skills.rangerSignatureElementalArrowsStacks++.description":"§7Ви отримуєте на два заряди §6[Стихійних стріл]§7 більше.",
+  
+  "text.skills.rangerSignatureElementalArrowsStacks+++.title":"§f[Кількість ++]",
+  "text.skills.rangerSignatureElementalArrowsStacks+++.description":"§7Ви отримуєте на три заряди §6[Стихійних стріл]§7 більше.",
+  
+  "text.skills.rangerSignatureElementalArrowsRenewal.title":"§f[Оновлення]",
+  "text.skills.rangerSignatureElementalArrowsRenewal.description":"§7Ви маєте 35% шанс за вбивство отримати заряд §6[Стихійних стріл]§7.",
+  
+  "text.skills.necromancerSignatureEnrage.title":"Фірмова здібність: §6[Оскаженіння]§7",
+  "text.skills.necromancerSignatureEnrage.description":"§7\nВводить прислужників поруч у нестямність, надаючи їм Швидкість, Силу та Стійкість.\n\n§aПерезарядка: 30 с§7",
+  
+  "text.skills.necromancerSignatureSacrifice.title":"Фірмова здібність: §6[Жертвоприношення]§7",
+  "text.skills.necromancerSignatureSacrifice.description":"§7\nПриносить у жертву прислужників поруч, надаючи заряд Сили, Квапливості та Стійкості за кожного принесеного в жертву.\n\n§aПерезарядка: 30 с§7",
+  
+  "text.skills.necromancerSignatureSpectralGrasp.title":"Фірмова здібність: §6[Примарна хватка]§7",
+  "text.skills.necromancerSignatureSpectralGrasp.description":"§7\nЗавдає шкоди цілі та притягує її до вас, накладаючи Сповільнення та Утому.\n\n§aПерезарядка: 30 с§7",
+  
+  "text.skills.frostguardSignatureConjuringStrikes.title":"Фірмова здібність: §6[Чаклунські удари]§7",
+  "text.skills.frostguardSignatureConjuringStrikes.description":"§7\nНадає 6 зарядів Чаклунських ударів.\n\n§aПерезарядка: 30 с§7",
+  
+  "text.skills.frostguardSignatureFrostNova.title":"Фірмова здібність: §6[Крижана нова]§7",
+  "text.skills.frostguardSignatureFrostNova.description":"§7\nВипускає Крижану нову, завдаючи шкоди та сповільнюючи ворогів поруч.\n\n§aПерезарядка: 30 с§7",
+  
+  "text.skills.frostguardSignatureIceBlock.title":"Фірмова здібність: §6[Крижана брила]§7",
+  "text.skills.frostguardSignatureIceBlock.description":"§7\nНадає Крижану брилу на 6 с.\n\n§aПерезарядка: 30 с§7",
+  
+  "text.skills.crusaderAegis.title":"§7§a[Егіда]§7",
+  "text.skills.crusaderAegis.description":"§7Періодично витрачає заряди Виснаження, щоб надати заряд Божественного захисту.",
+  
+  "text.skills.crusaderRetribution.title":"§7§a[Відплата]§7",
+  "text.skills.crusaderRetribution.description":"§7Шанс під час блокування щитом накласти Суд на нападника.",
+  
+  "text.skills.crusaderExhaustiveRecovery.title":"§7§a[Виснажливе відновлення]§7",
+  "text.skills.crusaderExhaustiveRecovery.description":"§7Шанс під час блокування щитом миттєво застосувати Швидке зцілення на себе та отримати кілька зарядів Виснаження.\n\n§f(Виснаження)§7 зменшує шкоду в ближньому бою, швидкість руху та швидкість атаки на §c1% §f[x]§7 за заряд.\n\nВи втрачаєте кілька зарядів Виснаження щосекунди залежно від вашої Витривалості.",
+  
+  "text.skills.crusaderSignatureConsecration.title":"Фірмова здібність: §6[Освячення]§7",
+  "text.skills.crusaderSignatureConsecration.description":"§7\nНадає Освячення на 15 с.\n\n§f(Освячення)§7 освячує землю під вашими ногами, завдаючи шкоди ворогам і лікуючи союзників. Шкода та зцілення залежать від Сили лікувальних заклять.\n\n§aПерезарядка: 30 с§7",
+  
+  "text.skills.crusaderSignatureConsecrationDuration.title":"§f[Тривалість]",
+  "text.skills.crusaderSignatureConsecrationDuration.description":"Ваше §6[Освячення]§7 тепер триває довше.",
+  
+  "text.skills.crusaderSignatureConsecrationWard.title":"§f[Оберіг]",
+  "text.skills.crusaderSignatureConsecrationWard.description":"Ваше §6[Освячення]§7 тепер відганяє ворожу нежить.",
+  
+  "text.skills.crusaderSignatureConsecrationTaunt.title":"§f[Провокація]",
+  "text.skills.crusaderSignatureConsecrationTaunt.description":"Ваше §6[Освячення]§7 тепер провокує уражених ворогів.\n\n§f(Спровокований)§7 спровоковані вороги змушені атакувати того, хто їх спровокував.",
+  
+  "text.skills.crusaderSignatureConsecrationMighty.title":"§f[Могутній]",
+  "text.skills.crusaderSignatureConsecrationMighty.description":"Ваше §6[Освячення]§7 тепер періодично надає союзникам поруч Могутність.\n\n§f(Могутність)§7 надає §a+10% §f[x]§7 до шкоди атаки за заряд.",
+  
+  "text.skills.crusaderSignatureConsecrationSpellforged.title":"§f[Загартований магією]",
+  "text.skills.crusaderSignatureConsecrationSpellforged.description":"Ваше §6[Освячення]§7 тепер періодично надає союзникам поруч ефект «Загартований магією».\n\n§f(Загартований магією)§7 надає §a+0.25 §f[x]§7 Сили заклять за заряд.",
+  
+  "text.skills.crusaderSignatureSacredOnslaught.title":"Фірмова здібність: §6[Священний натиск]§7",
+  "text.skills.crusaderSignatureSacredOnslaught.description":"§7\nРивок уперед. Якщо ви блокуєте щитом під час ривка, ви завдаєте шкоди залежно від показника броні та відкидаєте ворогів.\n\n§aПерезарядка: 15 с§7",
+  
+  "text.skills.crusaderSignatureSacredOnslaughtHeal.title":"§f[Зцілення]",
+  "text.skills.crusaderSignatureSacredOnslaughtHeal.description":"Ваш §6[Священний натиск]§7 лікує союзників, крізь яких ви проходите, та надає їм Божественний захист.\n\nЗцілення залежить від Сили лікувальних заклять",
+  
+  "text.skills.crusaderSignatureSacredOnslaughtDefend.title":"§f[Захист]",
+  "text.skills.crusaderSignatureSacredOnslaughtDefend.description":"Ваш §6[Священний натиск]§7 також надає вам Божественний захист на певний час.",
+  
+  "text.skills.crusaderSignatureSacredOnslaughtMighty.title":"§f[Могутній]",
+  "text.skills.crusaderSignatureSacredOnslaughtMighty.description":"Ваш §6[Священний натиск]§7 також надає вам Могутність на певний час.",
+  
+  "text.skills.crusaderSignatureSacredOnslaughtStun.title":"§f[Оглушення]",
+  "text.skills.crusaderSignatureSacredOnslaughtStun.description":"Ваш §6[Священний натиск]§7 також оглушує ворогів, доки ви тримаєте блок під час руху вперед.",
+  
+  "text.skills.crusaderSignatureHeavensmithsCall.title":"Фірмова здібність: §6[Поклик Небесного Коваля]§7",
+  "text.skills.crusaderSignatureHeavensmithsCall.description":"§7\nОбрушує ковадло з небес, щоб розчавити ворогів.\n\n§aПерезарядка: 55 с§7",
+  
+  "text.skills.crusaderSignatureHeavensmithsCallTaunt.title":"§f[Провокація]",
+  "text.skills.crusaderSignatureHeavensmithsCallTaunt.description":"§6[Поклик Небесного Коваля]§7 тепер провокує основну ціль.§7\n\n§f(Спровокований)§7 спровоковані вороги змушені атакувати того, хто їх спровокував.",
+  
+  "text.skills.crusaderSignatureHeavensmithsCallMark.title":"§f[Мітка смерті]",
+  "text.skills.crusaderSignatureHeavensmithsCallMark.description":"§6[Поклик Небесного Коваля]§7 тепер накладає на основну ціль Мітку смерті.\n\n§f(Мітка смерті)§7 зменшує Стійкість і зцілення жертви на §c+25% §f[x]§7 за заряд.",
+  
+  "text.skills.crusaderSignatureHeavensmithsCallEffect.title":"§f[Божественний вирок]",
+  "text.skills.crusaderSignatureHeavensmithsCallEffect.description":"§6[Поклик Небесного Коваля]§7 тепер надає вам Божественний вирок на певний час.§7\n\n§f(Божественний вирок)§7 періодично накладає Суд на ворогів поруч.",
+  
+  "text.skills.crusaderSignatureHeavensmithsCallEffectExhaust.title":"§f[Очищення]",
+  "text.skills.crusaderSignatureHeavensmithsCallEffectExhaust.description":"§7Божественний вирок, наданий §6[Покликом Небесного Коваля]§7, тепер знімає з вас заряди Виснаження під час спрацювання.",
+  
+  "text.skills.crusaderSignatureHeavensmithsCallEffectMighty.title":"§f[Могутній]",
+  "text.skills.crusaderSignatureHeavensmithsCallEffectMighty.description":"§7Божественний вирок, наданий §6[Покликом Небесного Коваля]§7, тепер надає вам заряди Могутності під час спрацювання.",
+  
+  "text.skills.clericAltruism.title":"§7§a[Альтруїзм]§7",
+  "text.skills.clericAltruism.description":"§7Коли ви носите менше 10 одиниць броні, ви періодично отримуєте заряди ефекту «Загартований магією».\n\n§f(Загартований магією)§7 надає §a+0.25 §f[x]§7 Сили заклять за заряд.",
+  
+  "text.skills.clericMutualMending.title":"§7§a[Взаємне зцілення]§7",
+  "text.skills.clericMutualMending.description":"§7Накладаючи лікувальне закляття, ви маєте шанс застосувати його також на себе.",
+  
+  "text.skills.clericHealingWard.title":"§7§a[Цілюща варта]§7",
+  "text.skills.clericHealingWard.description":"§7Накладаючи лікувальне закляття, ви надаєте цілі Бар'єр.\n\n§f(Бар'єр)§7 Повністю поглинає наступну отриману шкоду.",
+  
+  "text.skills.clericSignatureSacredOrb.title":"Фірмова здібність: §6[Священна сфера]§7",
+  "text.skills.clericSignatureSacredOrb.description":"§7\nВипускає сферу святої енергії, яка летить уперед і шукає союзника поруч.\nЗустрівши союзника, вона зцілює його й накладає на вас обох Узи життя.\n\n§f(Узи життя)§7 вирівнюють ОЗ обох істот на час дії ефекту.\n\n§aПерезарядка: 30 с§7",
+  
+  "text.skills.clericSignatureSacredOrbSpeed.title":"§f[Швидкість]",
+  "text.skills.clericSignatureSacredOrbSpeed.description":"§7Узи життя від §6[Священної сфери]§7 тепер також підвищують отримувачу швидкість атаки та руху, але накладають на вас Утому.",
+  
+  "text.skills.clericSignatureSacredOrbDebuffs.title":"§f[Співчуття]",
+  "text.skills.clericSignatureSacredOrbDebuffs.description":"§7Узи життя від §6[Священної сфери]§7 тепер періодично переносять негативні ефекти отримувача на вас.",
+  
+  "text.skills.clericSignatureSacredOrbBuffs.title":"§f[Доброзичливість]",
+  "text.skills.clericSignatureSacredOrbBuffs.description":"§7Узи життя від §6[Священної сфери]§7 тепер періодично передають копії ваших підсилень отримувачу.",
+  
+  "text.skills.clericSignatureDivineIntervention.title":"Фірмова здібність: §6[Божественне втручання]§7",
+  "text.skills.clericSignatureDivineIntervention.description":"§7\nОбрушує промінь небесної енергії, зцілюючи ціль і надаючи їй Безсмертя.\n\n§8[Потрібна ціль]\n\n§f(Безсмертя)§7 Просякнута небесною енергією істота не може померти.\nОднак якщо після завершення ефекту в неї менше 60% ОЗ, вона отримає смертельну шкоду.\n\n§aПерезарядка: 45 с§7",
+  
+  "text.skills.clericSignatureDivineInterventionFireResistance.title":"§f[Вогнестійкість]",
+  "text.skills.clericSignatureDivineInterventionFireResistance.description":"§7Ваше §6[Божественне втручання]§7 також надає цілі Вогнестійкість на час своєї дії.",
+  
+  "text.skills.clericSignatureDivineInterventionMight.title":"§f[Могутній]",
+  "text.skills.clericSignatureDivineInterventionMight.description":"§7Ваше §6[Божественне втручання]§7 також надає цілі Могутність на час своєї дії.\n\n§f(Могутність)§7 надає §a+10% §f[x]§7 до шкоди атаки за заряд.",
+  
+  "text.skills.clericSignatureDivineInterventionSpellforged.title":"§f[Загартований магією]",
+  "text.skills.clericSignatureDivineInterventionSpellforged.description":"§7Ваше §6[Божественне втручання]§7 також надає цілі ефект «Загартований магією» на час своєї дії.\n\n§f(Загартований магією)§7 надає §a+0.25 §f[x]§7 Сили заклять за заряд.",
+  
+  "text.skills.clericSignatureAnointWeapon.title":"Фірмова здібність: §6[Помазання зброї]§7",
+  "text.skills.clericSignatureAnointWeapon.description":"§7\nПомазує вашу зброю священним елеєм.\n\n§f(Помазання зброї)§7 змушує ваші атаки завдавати святої шкоди по площі та періодично зцілювати союзників поруч.\nШкода по площі залежить від Сили лікування.\n\n§aПерезарядка: 35 с§7",
+  
+  "text.skills.clericSignatureAnointWeaponResistance.title":"§f[Стійкість]",
+  "text.skills.clericSignatureAnointWeaponResistance.description":"§7Ваше §6[Помазання зброї]§7 тепер також надає вам Стійкість при влучаннях.",
+  
+  "text.skills.clericSignatureAnointWeaponUndying.title":"§f[Безсмертя]",
+  "text.skills.clericSignatureAnointWeaponUndying.description":"§7Поки діє §6[Помазання зброї]§7, отримання шкоди за рівня ОЗ нижче 30% має шанс надати вам Безсмертя.\n\n§f(Безсмертя)§7 Просякнута небесною енергією істота не може померти.\nОднак якщо після завершення ефекту в неї менше 60% ОЗ, вона отримає смертельну шкоду.",
+  
+  "text.skills.clericSignatureAnointWeaponCleanse.title":"§f[Очищення]",
+  "text.skills.clericSignatureAnointWeaponCleanse.description":"§7Поки діє §6[Помазання зброї]§7, ви періодично очищаєтеся від негативних ефектів.",
+  
+  "text.skills.berserkerSignatureRampage.title":"Фірмова здібність: §6[Нестямність]§7",
+  "text.skills.berserkerSignatureRampage.description":"§7\nНадає Нестямність на 15 с.\n\n§f(Нестямність)§7 надає випадкові підсилення щоразу, коли ви отримуєте шкоду.\n\n§aПерезарядка: 30 с§7",
+  
+  "text.skills.berserkerSignatureRampageCharge.title":"§f[Ривок]",
+  "text.skills.berserkerSignatureRampageCharge.description":"§7§6[Нестямність]§7 тепер одразу надає Регенерацію та Стійкість і кидає вас уперед, завдаючи шкоди та відкидаючи ворогів.",
+  
+  "text.skills.berserkerSignatureRampageChargeRelentless.title":"§f[Нещадний]",
+  "text.skills.berserkerSignatureRampageChargeRelentless.description":"§7Коли ваш ривок завдає шкоди, ви перетворюєте заряди Виснаження на Силу.",
+  
+  "text.skills.berserkerSignatureRampageChargeImmob.title":"§f[Знерухомлення]",
+  "text.skills.berserkerSignatureRampageChargeImmob.description":"§7На ворогів, уражених вашим ривком, також накладається Знерухомлення. \n\n§f(Знерухомлення)§7 сильно сповільнює жертву та завдає їй шкоди при спробі рухатися.",
+  
+  "text.skills.berserkerSignatureBloodthirsty.title":"Фірмова здібність: §6[Кровожерливість]§7",
+  "text.skills.berserkerSignatureBloodthirsty.description":"§7\nНадає Кровожерливість на 20 с.\n\n§f(Кровожерливість)§7 відновлює 25% макс. здоров'я щоразу, коли ви перемагаєте ворога.\n\n§aПерезарядка: 25 с§7",
+  
+  "text.skills.berserkerSignatureBloodthirstyMighty.title":"§f[Могутній]",
+  "text.skills.berserkerSignatureBloodthirstyMighty.description":"§7§6[Кровожерливість]§7 тепер надає Могутність при використанні.\n\n§f(Могутність)§7 надає §a+10% §f[x]§7 до шкоди атаки за заряд.",
+  
+  "text.skills.berserkerSignatureBloodthirstyTireless.title":"§f[Невтомний]",
+  "text.skills.berserkerSignatureBloodthirstyTireless.description":"§7Поки діє §6[Кровожерливість]§7, ви маєте шанс знімати заряди Виснаження при влучанні.",
+  
+  "text.skills.berserkerSignatureBloodthirstyTremor.title":"§f[Поштовх землі]",
+  "text.skills.berserkerSignatureBloodthirstyTremor.description":"§7Поки діє §6[Кровожерливість]§7, ви маєте шанс отримати Струс землі при влучанні.\n\n§f(Струс землі)§7 завдає шкоди та відкидає ворогів навколо під час приземлення. Шкода залежить від вашого показника броні.",
+  
+  "text.skills.berserkerSignatureBerserking.title":"Фірмова здібність: §6[Шаленство]§7",
+  "text.skills.berserkerSignatureBerserking.description":"§7\nЖертвує 30% від загального ОЗ. Надає Шаленство на тривалість, рівну кількості втрачених сердець.\n\n§f(Шаленство)§7 надає наступальні підсилення, що накопичуються, за кожне влучання по ворогу.\n\n§aПерезарядка: 25 с§7",
+  
+  "text.skills.berserkerSignatureBerserkingLeap.title":"§f[Стрибковий удар]",
+  "text.skills.berserkerSignatureBerserkingLeap.description":"§7§6[Шаленство]§7 тепер змушує вас здійснити стрибковий удар уперед, завдаючи шкоди та відкидаючи ворогів у точці приземлення.",
+  
+  "text.skills.berserkerSignatureBerserkingLeapImmob.title":"§f[Знерухомлення]",
+  "text.skills.berserkerSignatureBerserkingLeapImmob.description":"§7Стрибковий удар тепер також накладає на ворогів Знерухомлення.\n\n§f(Знерухомлення)§7 сильно сповільнює жертву та завдає їй шкоди при спробі рухатися.",
+  
+  "text.skills.berserkerSignatureBerserkingLeapPull.title":"§f[Магніт]",
+  "text.skills.berserkerSignatureBerserkingLeapPull.description":"§7Стрибковий удар тепер притягує ворогів поруч замість того, щоб відкидати їх.",
+
+  "text.skills.necromancerSignatureSummoningRitual.title":"Фірмова здібність: §6[Ритуал прикликання]§7",
+  "text.skills.necromancerSignatureSummoningRitual.description":"§7\nПроводить ритуал, щоб прикликати прислужника-нежить.\n\nЗа замовчуванням ця здібність прикликає §fЖахозора§7 — летючого прислужника, який атакує ворогів роєм, завдаючи фізичної шкоди в ближньому бою та використовуючи дальні звукові атаки.\n\nШкода прислужників залежить від вашої Сили заклять душ. Вони успадковують частину вашого макс. здоров'я.\n\nПрислужники зникають через 120 с, після чого їх потрібно прикликати знову.\n\n§aПерезарядка: 120 с§7",
+
+  "text.skills.necromancerNecroticFortification.title":"§f[Некротичне зміцнення]",
+  "text.skills.necromancerNecroticFortification.description":"§7Прислужники тепер успадковують половину ваших атрибутів Броні та Міцності броні.",
+
+  "text.skills.necromancerUndeadLegion.title":"§f[Легіон нежиті]",
+  "text.skills.necromancerUndeadLegion.description":"§7Ваш §6[Ритуал прикликання]§7 тепер прикликає одного додаткового прислужника.",
+
+  "text.skills.necromancerSummonWraith.title":"§f[Прикликання примари]",
+  "text.skills.necromancerSummonWraith.description":"§7Ваш §6[Ритуал прикликання]§7 тепер також має шанс прикликати прислужника-§fПримару§7. Це летючий прислужник, який слідує за вами й застосовує закляття душ по ворогах поруч.\n\nЗакляття, накладені вашими §fПримарами§7, вважаються закляттями гравця та активують усі відповідні пасивні навички.",
+
+  "text.skills.necromancerWitherWraiths.title":"§f[Примари висушування]",
+  "text.skills.necromancerWitherWraiths.description":"§7Ваші §fПримари§7 тепер накладають Висушування при влучанні заклять.",
+
+  "text.skills.necromancerFrostWraiths.title":"§f[Крижані примари]",
+  "text.skills.necromancerFrostWraiths.description":"§7Ваші §fПримари§7 тепер накладають Сповільнення при влучанні заклять.",
+
+  "text.skills.necromancerBloodHarvest.title":"§f[Криваві жнива]",
+  "text.skills.necromancerBloodHarvest.description":"§7Ваші Жахозори тепер викрадають здоров'я під час атак по ворогах. Частина викраденого здоров'я також повертається вам.\n\nЦей ефект подвоюється для §fВеликих жахозорів§7.",
+
+  "text.skills.necromancerGreaterDreadglare.title":"§f[Великий жахозор]",
+  "text.skills.necromancerGreaterDreadglare.description":"§7Ваш §6[Ритуал прикликання]§7 більше не прикликає кількох прислужників, а натомість викликає одного §fВеликого жахозора§7.\n\n§fВеликий жахозор§7 отримує бонус до успадкування всіх атрибутів, провокує ворогів при ударі та отримує Могутність за кожен негативний ефект на собі.",
+
+  "text.skills.necromancerDeathEssence.title":"§f[Есенція смерті]",
+  "text.skills.necromancerDeathEssence.description":"§7Щоразу, коли гине прислужник, ви отримуєте заряд Кістяної броні.\n\n§f(Кістяна броня)§7 захищає вас шаром кісток, надаючи +1 до Броні та +10% до Міцності броні за кожну кістку.\nОтримання шкоди знімає один шар.",
+
+  "text.skills.necromancerDeathWarden.title":"§f[Вартовий смерті]",
+  "text.skills.necromancerDeathWarden.description":"§7Отримуючи шкоду за рівня ОЗ нижче 50%, ви висмоктуєте здоров'я з прислужників поруч для відновлення.",
+
+  "text.skills.necromancerEnrage.title":"§f[Оскаженіння]",
+  "text.skills.necromancerEnrage.description":"§7Коли один із ваших прислужників гине, усі інші прислужники поруч отримують Силу та Стійкість.",
+
+  "text.skills.necromancerWinterborn.title":"§f[Народжений зимою]",
+  "text.skills.necromancerWinterborn.description":"§7За кожну 1 одиницю вашої Сили крижаних заклять ви отримуєте заряд Шоку душ.\n\n§f(Шок душ)§7 надає §a+1 §f[x]§7 до Сили заклять душ та блискавки за заряд.",
+
+  "text.skills.necromancerPlague.title":"§f[Чума]",
+  "text.skills.necromancerPlague.description":"§7Усі негативні ефекти, накладені на вас, періодично переносяться на прислужників поруч.",
+
+  "text.skills.necromancerPestilence.title":"§f[Пошесть]",
+  "text.skills.necromancerPestilence.description":"§7Коли ваші прислужники завдають удару в ближньому бою, вони переносять один негативний ефект із себе на ціль.",
+
+  "text.skills.necromancerDelightfulSuffering.title":"§f[Солодкі страждання]",
+  "text.skills.necromancerDelightfulSuffering.description":"§7Під час накладання заклять §cна вас накладаються негативні ефекти§7.\n\nВаш ліміт прислужників також збільшується на 1.",
+
+  "text.skills.necromancerShadowAura.title":"§f[Тіньова аура]",
+  "text.skills.necromancerShadowAura.description":"§7Ваші прислужники отримують Тіньову ауру — ефект, що змушує тіні вириватися назовні та завдавати шкоди душами цілям поруч, але також §cвиснажує здоров'я прислужника§7.\n\nЦей ефект потроюється для §fВеликих жахозорів§7.",
+
+  "text.skills.necromancerShadowCombust.title":"§f[Тіньове займання]",
+  "text.skills.necromancerShadowCombust.description":"§7Помираючи, ваші прислужники вибухають темним спалахом, завдаючи значної шкоди душами цілям поруч.\n\nЦей ефект подвоюється для §fВеликих жахозорів§7",
+
+  "text.skills.necromancerEndlessServitude.title":"§f[Нескінченне служіння]",
+  "text.skills.necromancerEndlessServitude.description":"§7Після загибелі ваші прислужники мають 20% шанс повторно прикликати себе.\n\nЦей шанс зростає на 5% за кожен негативний ефект на прислужнику в момент смерті.\nМаксимум — 60%.",
+
+  "text.skills.necromancerWraithLegion.title":"§f[Легіон примар]",
+  "text.skills.necromancerWraithLegion.description":"§7Виключає Жахозорів із пулу прикликання, дозволяючи викликати лише Примар.\n\nВаш ліміт прислужників також збільшується на 1.\n\nКрім того, закляття ваших §fПримар§7 мають 5% шанс за кожен негативний ефект на них накласти на ціль Агонію.\n\n§f(Агонія)§7 змушує істоту отримувати додаткову шкоду щоразу, коли в неї влучає снаряд закляття.",
+
+  "text.skills.portalSapphire.title":"§7§6[Перехрестя: §fСапфір§6]§7",
+  "text.skills.portalSapphire.description":"§7\nВідкриває вузли перехрестя такого ж типу, полегшуючи переміщення деревом навичок.",
+  
+  "text.skills.portalRuby.title":"§7§6[Перехрестя: §fРубін§6]§7",
+  "text.skills.portalRuby.description":"§7\nВідкриває вузли перехрестя такого ж типу, полегшуючи переміщення деревом навичок.",
+
+
+  "text.skills.ascendancyRighteousHammers.title": "Здібність піднесення: §6[Праведні молоти]§7",
+  "text.skills.ascendancyRighteousHammers.description": "§7\nПрикликає молоти, що обертаються навколо вас певний час, завдаючи шкоди в ближньому бою ворогам поруч і збільшуючи вашу шкоду в ближньому бою на 2% за кожен молот.\n\n§6[За кожні 10 Піднесення]§7\nПрикликає один додатковий молот.\n\n§6[Від 30+ Піднесення]§7\nПеріодично створює додаткові молоти, які шукають і вражають цілі поруч.\n\n§aПерезарядка: 60 с§7",
+
+  "text.skills.ascendancyBoneArmor.title": "Здібність піднесення: §6[Кістяна броня]§7",
+  "text.skills.ascendancyBoneArmor.description": "§7\nЗахищає вас шаром кісток, надаючи +1 до Броні та +10% до Міцності броні за кожну кістку.\nОтримання шкоди знімає один шар.\n\n§6[За кожні 10 Піднесення]§7\nПрикликає одну додаткову кістку.\n\n§6[Від 30+ Піднесення]§7\nКоли зникає останній шар Кістяної броні, ви отримуєте Безсмертя та Регенерацію на 8 с.\n\n§aПерезарядка: 70 с§7\n\n§f(Безсмертя)§7 Просякнута небесною енергією істота не може померти.\nОднак якщо після завершення ефекту в неї менше 60% ОЗ, вона отримає смертельну шкоду.",
+
+  "text.skills.ascendancyCyclonicCleave.title": "Здібність піднесення: §6[Циклонний розмах]§7",
+  "text.skills.ascendancyCyclonicCleave.description": "§7\nВи люто розкручуєте зброю навколо себе, рухаючись уперед і завдаючи шкоди ворогам поруч.\nЦя атака масштабується від найвищого з ваших атрибутів атаки або заклять.\n\n§6[За кожну 1 одиницю Піднесення]§7\nЗбільшує шкоду здібності.\n\n§6[Від 30+ Піднесення]§7\nЦиклонний розмах тепер притягує уражених ворогів до вас.\n\n§aПерезарядка: 15 с§7",
+
+  "text.skills.ascendancyMagicCircle.title": "Здібність піднесення: §6[Магічне коло]§7",
+  "text.skills.ascendancyMagicCircle.description": "§7\nВи знерухомлюєте себе, щоб створити під ногами магічне коло, яке збільшує всю Силу заклять на 30% протягом 12 с.\n\n§6[За кожну 1 одиницю Піднесення]§7\nЗбільшує тривалість ефекту.\n\n§6[Від 30+ Піднесення]§7\nМагічне коло тепер також надає пасивну навичку Чарівника «Відлуння заклять».\nЯкщо «Відлуння заклять» уже відкрито, збільшує шанс її спрацювання на 10%.\n\n§aПерезарядка: 40 с§7",
+
+  "text.skills.ascendancyArcaneSlash.title": "Здібність піднесення: §6[Таємний розріз]§7",
+  "text.skills.ascendancyArcaneSlash.description": "§7\nЗосереджує таємну енергію в клинку й виконує розріз уперед, випускаючи таємний снаряд, який пробиває до 5 цілей.\nТаємний розріз має 80% шанс спрацювати повторно.\n\n§6[За кожні 10 Піднесення]§7\nНадає +1 заряд Таємного налаштування при використанні.\n\n§6[Від 30+ Піднесення]§7\nТаємний розріз стає більшим, завдає більше шкоди та пробиває до 10 цілей.\n\n§aПерезарядка: 10 с§7",
+
+  "text.skills.ascendancyAgony.title": "Здібність піднесення: §6[Агонія]§7",
+  "text.skills.ascendancyAgony.description": "§7\nПроклинає найближчого ворога Агонією, змушуючи його отримувати додаткову шкоду щоразу, коли в нього влучає снаряд закляття.\nТриває 8 с.\n\n§6[За кожну 1 одиницю Піднесення]§7\nЗбільшує тривалість ефекту.\n\n§6[Від 30+ Піднесення]§7\nКоли Агонія спрацьовує, вона також лікує чаклуна, що її активував.\nЗцілення залежить від вашої Сили лікувальних заклять.\n\n§aПерезарядка: 40 с§7",
+
+  "text.skills.ascendancyTorment.title": "Здібність піднесення: §6[Мука]§7",
+  "text.skills.ascendancyTorment.description": "§7\nПроклинає найближчого ворога Мукою.\nПоки ворог потерпає від Муки, уся шкода, яку він мав би завдати вам, перенаправляється назад у нього.\nТриває 8 с.\n\n§6[За кожну 1 одиницю Піднесення]§7\nЗбільшує тривалість ефекту.\n\n§6[Від 30+ Піднесення]§7\nОкрім накладання Муки, ви також провокуєте ворога.\n\n§aПерезарядка: 40 с§7",
+
+  "text.skills.ascendancyRapidfire.title": "Здібність піднесення: §6[Швидкостріл]§7",
+  "text.skills.ascendancyRapidfire.description": "§7\nВи займаєте стійку стрільця й випускаєте шквал стріл.\nУ цій стійці можна вільно рухатися, але не можна виконувати інші дії.\nПотрібен лук або арбалет в основній руці.\nТриває 6 с.\n\n§6[За кожну 1 одиницю Піднесення]§7\nЗбільшує тривалість ефекту.\n\n§6[Від 30+ Піднесення]§7\nКожна третя випущена стріла тепер надає вам заряд Влучної стрільби.\n\n§aПерезарядка: 30 с§7",
+
+  "text.skills.ascendancyCataclysm.title": "Здібність піднесення: §6[Катаклізм]§7",
+  "text.skills.ascendancyCataclysm.description": "§7\nВи завмираєте на місці, щоб направити могутнє закляття, яке обрушує кілька комет уздовж лінії перед вами.\n\nМасштабується від найвищого з показників Сили крижаних або вогняних заклять.\nТриває 3.5 с.\n\n§6[За кожну 1 одиницю Піднесення]§7\nЗбільшує частоту падіння комет, дозволяючи прикликати більше комет за одне застосування.\n\n§6[Від 30+ Піднесення]§7\nЗа кожну прикликану комету ви отримуєте заряд ефекту «Загартований магією».\n\n§aПерезарядка: 60 с§7",
+
+  "text.skills.ascendancyGhostwalk.title": "Здібність піднесення: §6[Примарна хода]§7",
+  "text.skills.ascendancyGhostwalk.description": "§7\nВи переходите в примарну форму й прямуєте вперед, стаючи невразливим до шкоди та спрямовуючи душі в атаку на ворогів поруч. \n\nШкода залежить від Сили заклять душ.\nТриває 3.0 с.\n\n§6[За кожні 10 Піднесення]§7\nНадає +1 заряд Шоку душ при використанні.\n\n§6[Від 30+ Піднесення]§7\nТепер ви зцілюєтеся на половину шкоди, завданої Примарною ходою.\n\n§aПерезарядка: 30 с§7",
+
+  "text.skills.ascendancySkywardSunder.title": "Здібність піднесення: §6[Небесний розкол]§7",
+  "text.skills.ascendancySkywardSunder.description": "§7\nВи отримуєте по заряду Бар'єра за кожен заряд Могутності та кидаєтеся вперед, відкидаючи ворогів і виконуючи удар знизу вгору, що підкидає вас і цілі в повітря, а потім вганяє їх назад у землю.\n\nЦя атака масштабується від найвищого з ваших атрибутів атаки або заклять.\nТриває 3.0 с.\n\n§6[За кожну 1 одиницю Піднесення]§7\nЗбільшує шкоду здібності.\n\n§6[Від 30+ Піднесення]§7\nНебесний розкол тепер накладає Мітку смерті на ворогів, уражених під час фази ривка.\n\n§aПерезарядка: 16 с§7",
+
+  "text.skills.ascendancyRighteousShield.title": "Здібність піднесення: §6[Праведний щит]§7",
+  "text.skills.ascendancyRighteousShield.description": "§7\nПоки ця здібність вибрана, ви отримуєте заряд §aЗолотої егіди§7 щоразу, коли блокуєте атаку. §aЗолота егіда§7 збільшує Силу лікувальних заклять, Броню та Міцність броні на 1% за заряд. Макс. 15 зарядів.\n\nАктивація здібності витрачає всі заряди §aЗолотої егіди§7, створюючи щит святої енергії, який можна кинути з різними ефектами залежно від кількості витрачених зарядів.\n\n§7§bМенше 5 зарядів:§7 щит завдає шкоди ворогам і рикошетить 2 рази.\n§b5 зарядів:§7 щит завдає підвищеної шкоди ворогам і рикошетить 5 разів.\n§b10 зарядів:§7 щит більше не завдає шкоди ворогам і не рикошетить, а натомість пробиває та лікує союзників на своєму шляху.\n§b15 зарядів:§7 щит стає більшим, завдає значно більше шкоди та накладає Мітку смерті, але більше не рикошетить.§7\n\n§6[За кожні 10 Піднесення]§7\nЗбільшує макс. кількість зарядів §aЗолотої егіди§7 на 1.\n\n§6[Від 30+ Піднесення]§7\nПоки ця здібність вибрана, вона пасивно накопичує заряди §aЗолотої егіди§7.\n\nШкода залежить від Сили лікувальних заклять.\n\n§aПерезарядка: 6 с§7",
+
+  "text.skills.ascendancyChainbreaker.title": "Здібність піднесення: §6[Розривач ланцюгів]§7",
+  "text.skills.ascendancyChainbreaker.description": "§7\nМиттєво очищає вас від усіх негативних ефектів і надає Могутність та Влучну стрільбу.\n\n§6[За кожні 10 Піднесення]§7\n+ 1 заряд Могутності та Влучної стрільби.\n\n§6[Від 30+ Піднесення]§7\nТепер також надає Безсмертя.\n\n§aПерезарядка: 35 с§7\n\n§f(Безсмертя)§7 Просякнута небесною енергією істота не може померти.\nОднак якщо після завершення ефекту в неї менше 60% ОЗ, вона отримає смертельну шкоду."
+}
